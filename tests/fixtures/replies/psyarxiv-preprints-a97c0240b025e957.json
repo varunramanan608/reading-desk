@@ -1,0 +1,1 @@
+{"total": 0, "page": 1, "perPage": 50, "results": [], "interpreted": "\"compulsiv\"* OR \"obsessive-compulsive\" OR \"ocd\"", "links": {"self": "/api/v1/preprints?from=2026-11-15&per_page=50&q=compulsiv*+or+%22obsessive-compulsive%22+or+ocd&sort=newest&page=1"}}

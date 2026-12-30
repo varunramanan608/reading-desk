@@ -1,0 +1,364 @@
+/* Reading Desk: classics.css
+ *
+ * The Classics screen, the question pages, the shelves, the guides, the weekly
+ * classic on Today and the memory line. Screen rules first, print rules last.
+ *
+ * Colours are the page's own (desk.css names them --ink, --mute, --rule, --link,
+ * --btn, --btnline). The same values stand behind them here, light and dark,
+ * so that these screens stay readable if one of those names ever changes.
+ */
+
+:root {
+  --cl-ink: #1d1c1a;
+  --cl-mute: #5e5a53;
+  --cl-rule: #e2ded5;
+  --cl-link: #0f5b66;
+  --cl-btn: #fff;
+  --cl-btnline: #c8c2b6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --cl-ink: #ebe7df;
+    --cl-mute: #a8a297;
+    --cl-rule: #35322d;
+    --cl-link: #86c8d0;
+    --cl-btn: #211f1c;
+    --cl-btnline: #4b473f;
+  }
+}
+/* The page can be told which look to use ("?theme=dark" in the address, for tests). */
+:root[data-theme="light"] {
+  --cl-ink: #1d1c1a;
+  --cl-mute: #5e5a53;
+  --cl-rule: #e2ded5;
+  --cl-link: #0f5b66;
+  --cl-btn: #fff;
+  --cl-btnline: #c8c2b6;
+}
+:root[data-theme="dark"] {
+  --cl-ink: #ebe7df;
+  --cl-mute: #a8a297;
+  --cl-rule: #35322d;
+  --cl-link: #86c8d0;
+  --cl-btn: #211f1c;
+  --cl-btnline: #4b473f;
+}
+
+/* ------------------------------------------------------------ every classics screen */
+
+.cl {
+  grid-column: 1 / -1;            /* if the page lays main out in columns, these screens take them all */
+  padding: 14px 0 8px;
+  color: var(--ink, var(--cl-ink));
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+/* A long DOI or gene name wraps and never makes the page wider than the screen. */
+.cl, .classic, .memory { overflow-wrap: anywhere; }
+.cl [hidden], .memory [hidden], .memory[hidden] { display: none !important; }
+.cl a, .classic a, .memory a { color: var(--link, var(--cl-link)); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.cl :focus-visible, .classic :focus-visible, .memory :focus-visible { outline: 2px solid var(--link, var(--cl-link)); outline-offset: 2px; }
+.cl p { margin: 0; }
+/* A link inside a sentence: the line keeps its height, and the place to press is 44 px high. */
+.cl .cl-note a, .memory .cl-note a, .classic .cl-first a, .cl-trials a, .cl-bare a {
+  display: inline-block; max-width: 100%; padding: 13px 0; margin: -13px 0; overflow-wrap: anywhere;
+}
+/* An author and year, or a PubMed ID, inside written text. It flows with the words around it,
+   so that a bracket is never left alone at the end of a line; it is 44 px high to press all the same. */
+.cl a.cl-cite, .classic a.cl-cite, .memory a.cl-cite { padding: 15px 0; }
+.cl sup, .cl sub, .classic sup, .classic sub { line-height: 0; }
+
+.cl h2 { margin: 26px 0 4px; font: 600 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.cl h2.cl-title { margin: 2px 0 10px; max-width: 30em; font: 600 26px/1.25 ui-serif, "New York", Georgia, serif; text-wrap: balance; }
+.cl .cl-h { margin: 0 0 2px; font: 600 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.cl .cl-h4 { margin: 12px 0 2px; font: 600 18px/1.3 ui-serif, "New York", Georgia, serif; text-wrap: pretty; }
+.cl .cl-sec { padding: 16px 0 16px; border-top: 1px solid var(--rule, var(--cl-rule)); }
+
+.cl .cl-crumb { margin: 0 0 10px; color: var(--mute, var(--cl-mute)); font-size: 14px; }
+.cl .cl-crumb a { padding: 14px 0; }        /* the line keeps its height; the place to press is 44 px high, on every line the link runs over */
+.cl .cl-wait, .cl .cl-none { padding: 14px 0; color: var(--mute, var(--cl-mute)); max-width: 70ch; }
+
+/* The mark on text an AI wrote, and other small print. */
+.cl .cl-by, .memory .cl-by, .classic .cl-by { margin: 2px 0 8px; max-width: 80ch; color: var(--mute, var(--cl-mute)); font-size: 14px; }
+.cl .cl-st, .cl .cl-ng, .cl .cl-k { color: var(--mute, var(--cl-mute)); }
+.cl p.cl-st { font-size: 14px; }
+.cl .cl-note, .classic .cl-note, .memory .cl-note { margin: 8px 0 0; font-size: 15px; }
+.cl .fix, .classic .fix { margin: 6px 0 0; font-size: 15px; font-weight: 600; }
+.cl .cl-comment { margin: 6px 0 0; max-width: 80ch; color: var(--mute, var(--cl-mute)); font-size: 14px; }
+
+/* Buttons: the page's own shape, at least 44 px high. */
+.cl .act, .memory .act { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0 0; }
+.cl .act a, .cl .act button, .memory .act button {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px;
+  border: 1px solid var(--btnline, var(--cl-btnline)); border-radius: 7px;
+  background: var(--btn, var(--cl-btn)); color: var(--ink, var(--cl-ink));
+  font: 500 15px system-ui, -apple-system, "Segoe UI", sans-serif; text-decoration: none; cursor: pointer;
+}
+.cl .act a:hover, .cl .act button:hover, .memory .act button:hover { border-color: var(--ink, var(--cl-ink)); }
+
+/* A row of plain links, and buttons that read as links. */
+.cl .go, .classic .go { display: flex; flex-wrap: wrap; gap: 0 18px; margin: 6px 0 0; font-size: 15px; }
+.cl .go a, .cl .go button, .classic .go a, .classic .go button { display: inline-flex; align-items: center; min-height: 44px; }
+.classic .go button, .cl .go button, .cl-link, .cl-mem-open {
+  padding: 0; border: 0; border-radius: 0; background: none; color: var(--link, var(--cl-link));
+  font: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; cursor: pointer;
+}
+.cl-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+
+/* ------------------------------------------------------------ this week's classic (also on Today) */
+
+.classic h2 { margin: 0; font: 600 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.classic h3 { margin: 5px 0 0; font: 600 18px/1.3 ui-serif, "New York", Georgia, serif; text-wrap: pretty; }
+.classic p { margin: 6px 0 0; font-size: 15px; }
+.classic .src { color: var(--mute, var(--cl-mute)); font-size: 14px; }
+.classic .cl-first { color: var(--mute, var(--cl-mute)); font-size: 14px; }
+.cl .classic { padding: 20px 0 14px; border-bottom: 1px solid var(--rule, var(--cl-rule)); }
+
+/* ------------------------------------------------------------ the memory line (on Today) */
+
+.memory { padding: 6px 0; font-size: 15px; }
+.memory p { margin: 0; }
+.cl-mem-open { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.cl-mem-open span { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.cl-mem-open::before { content: "\25B8"; flex: none; width: 1.1em; }       /* a small triangle: closed */
+.cl-mem-open[aria-expanded="true"]::before { content: "\25BE"; }          /* open */
+.cl-mem-body { padding: 0 0 12px; max-width: 66ch; }
+.cl-mem-q { font: 600 17px/1.35 ui-serif, "New York", Georgia, serif; }
+.memory .cl-mem-a { margin: 10px 0 0; }
+
+/* ------------------------------------------------------------ #classics */
+
+@media (min-width: 1000px) {
+  .cl-home { display: grid; grid-template-columns: minmax(0, 700px) minmax(0, 396px); column-gap: 56px; align-items: start; }
+}
+.cl-home .cl-main > h2:first-child { margin-top: 12px; }
+.cl-offer { margin: 6px 0 4px; padding: 0 0 16px; border-bottom: 1px solid var(--rule, var(--cl-rule)); max-width: 66ch; }
+
+.cl-qs, .cl-shelves, .cl-now { margin: 0; padding: 0 0 0 1.7em; }
+.cl-shelves { list-style: none; padding-left: 0; }
+.cl-qs li, .cl-shelves li, .cl-now li { padding: 2px 0 8px; border-bottom: 1px solid var(--rule, var(--cl-rule)); }
+.cl-qs li::marker, .cl-now li::marker { color: var(--mute, var(--cl-mute)); font-size: 14px; }
+.cl a.cl-qlink { display: inline-flex; align-items: center; min-height: 44px; padding: 4px 0; color: var(--ink, var(--cl-ink)); text-decoration: none; font: 600 18px/1.3 ui-serif, "New York", Georgia, serif; text-wrap: pretty; }
+.cl a.cl-qlink:hover { text-decoration: underline; }
+.cl .cl-sides-line { color: var(--mute, var(--cl-mute)); font-size: 14px; line-height: 1.4; max-width: 70ch; }
+.cl .cl-or { font-style: italic; }
+.cl-now li { padding-top: 8px; }
+.cl .cl-now .cl-wt { font: 400 15px/1.38 system-ui, -apple-system, "Segoe UI", sans-serif; }
+
+.cl-set { padding: 16px 0 6px; border-bottom: 1px solid var(--rule, var(--cl-rule)); }
+.cl-set label { display: block; font: 600 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.cl-select {
+  display: block; width: 100%; min-height: 44px; margin: 6px 0 6px; padding: 0 10px;
+  border: 1px solid var(--btnline, var(--cl-btnline)); border-radius: 7px;
+  background: var(--btn, var(--cl-btn)); color: var(--ink, var(--cl-ink));
+  font: 16px system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.cl-set label.cl-tick { display: flex; align-items: center; gap: 12px; min-height: 44px; cursor: pointer; }
+.cl-tick input, .cl-ticks input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--link, var(--cl-link)); }
+.cl .cl-foot { padding: 4px 0; font-size: 15px; }
+.cl .cl-foot a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* The first-use list */
+.cl-first-list > p { max-width: 66ch; }
+.cl-first-list .cl-h { margin: 22px 0 2px; font: 600 18px/1.3 ui-serif, "New York", Georgia, serif; }
+.cl-ticks { list-style: none; margin: 0; padding: 0; }
+.cl-ticks li { padding: 4px 0 8px; border-bottom: 1px solid var(--rule, var(--cl-rule)); }
+.cl-ticks label { display: flex; align-items: center; gap: 12px; min-height: 44px; cursor: pointer; line-height: 1.35; }
+.cl-ticks label span, .cl-tick span { min-width: 0; }
+.cl-ticks .cl-ws { margin-left: 34px; }
+
+/* ------------------------------------------------------------ lists of works */
+
+.cl-works { margin: 0; padding: 0 0 0 1.7em; }
+ul.cl-works { list-style: none; padding-left: 0; }
+.cl-work { padding: 10px 0 11px; border-bottom: 1px solid var(--rule, var(--cl-rule)); }
+.cl-work::marker { color: var(--mute, var(--cl-mute)); font-size: 14px; }
+.cl .cl-wt { font: 600 17px/1.32 ui-serif, "New York", Georgia, serif; text-wrap: pretty; }
+.cl .cl-wt a { display: block; padding: 12px 0; margin: -12px 0; color: var(--ink, var(--cl-ink)); text-decoration: none; }
+.cl .cl-wt a:hover { text-decoration: underline; }
+.cl .cl-ws { margin-top: 3px; color: var(--mute, var(--cl-mute)); font-size: 14px; }
+.cl .cl-ws b { color: var(--ink, var(--cl-ink)); font-weight: 600; }
+.cl .cl-wl { margin-top: 4px; max-width: 72ch; font-size: 15px; }
+.cl-shelf .cl-h { margin: 22px 0 0; }
+.cl-shelf, .cl-guide, .cl-first-list { max-width: 800px; }
+
+/* ------------------------------------------------------------ a question page */
+
+.cl-q .cl-tools { margin: 0 0 16px; }
+.cl-sides { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px 44px; }
+@media (min-width: 760px) { .cl-sides { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.cl .cl-case { margin: 4px 0 0; max-width: 68ch; }
+.cl .cl-refs { color: var(--mute, var(--cl-mute)); font-size: 14px; }
+.cl-q .cl-reading .cl-h4 { margin-top: 18px; font: 600 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.cl-q .cl-core { max-width: 800px; }
+/* The long tail of a question's reading list runs in two columns on a wide screen. */
+@media (min-width: 1000px) {
+  .cl-q .cl-rest { columns: 2; column-gap: 56px; }
+  .cl-q .cl-rest .cl-work { break-inside: avoid; }
+}
+
+.cl-table-wrap { margin: 6px 0 0; }
+/* The columns have set shares of the width, so that no cell can push the table off the screen.
+   Words stay whole; only a word longer than its column is broken. Both kinds of table have the
+   same seven columns: name, target or signal, n, two results, what counted, one yes or no. */
+.cl-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 14px; line-height: 1.4; overflow-wrap: break-word; }
+.cl-table th:nth-child(1) { width: 19%; }
+.cl-table th:nth-child(2) { width: 14%; }
+.cl-table th:nth-child(3) { width: 5%; }
+.cl-table th:nth-child(4) { width: 22%; }
+.cl-table th:nth-child(5) { width: 18%; }
+.cl-table th:nth-child(6) { width: 13%; }
+.cl-table th:nth-child(7) { width: 9%; }
+.cl-table th, .cl-table td { padding: 8px 14px 8px 0; border-bottom: 1px solid var(--rule, var(--cl-rule)); text-align: left; vertical-align: top; }
+.cl-table thead th { color: var(--mute, var(--cl-mute)); font-size: 13px; font-weight: 600; vertical-align: bottom; }
+.cl-table tbody th { font-weight: 600; }
+.cl-table .cl-design { display: block; margin-top: 2px; color: var(--mute, var(--cl-mute)); font-size: 13px; font-weight: 400; }
+
+/* On a phone the table becomes one block a trial, with the two results side by side.
+   ("screen", because a printed page is narrower than this too, and there the table stays a table.) */
+@media screen and (max-width: 759px) {
+  .cl-table, .cl-table tbody { display: block; }
+  .cl-table th:nth-child(n) { width: auto; }
+  .cl-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .cl-table tbody tr { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 16px; padding: 14px 0; border-bottom: 1px solid var(--rule, var(--cl-rule)); }
+  .cl-table tbody th, .cl-table tbody td { display: block; min-width: 0; padding: 0; border: 0; grid-column: 1 / -1; }
+  .cl-table tbody td::before { content: attr(data-label); display: block; color: var(--mute, var(--cl-mute)); font-size: 12.5px; }
+  /* the target (long) takes three quarters of the line and the number of patients (short) the rest; the two results share a line */
+  .cl-table td.cl-c-target, .cl-table td.cl-c-signal { grid-column: span 3; min-width: 0; }
+  .cl-table td.cl-c-n { grid-column: span 1; min-width: 0; }
+  .cl-table td.cl-c-blinded, .cl-table td.cl-c-open_label,
+  .cl-table td.cl-c-found_in, .cl-table td.cl-c-held_out { grid-column: span 2; min-width: 0; }
+}
+
+.cl-notes { margin: 10px 0 0; padding: 0 0 0 1.2em; color: var(--mute, var(--cl-mute)); font-size: 14px; max-width: 86ch; }
+.cl .cl-left { margin: 10px 0 0; font-size: 15px; }
+.cl-words, .cl-old { margin: 4px 0 0; font-size: 14px; }
+.cl .cl-words, .cl .cl-old { padding: 0; }
+.cl-words summary, .cl-old summary { min-height: 44px; padding: 11px 0; cursor: pointer; }
+.cl-words ul { margin: 0; padding: 0 0 0 1.2em; max-width: 86ch; }
+.cl-words li { padding: 3px 0; }
+.cl-evidence .cl-h4 { margin-top: 18px; font: 600 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+
+.cl .cl-on-paper { display: none; }       /* a sentence that is printed and not shown */
+.cl-earlier { padding: 0; font-size: 15px; }
+.cl-earlier summary { min-height: 44px; padding: 11px 0; cursor: pointer; }
+.cl-papers { list-style: none; margin: 0; padding: 0; }
+.cl-papers > li { font-size: 15px; line-height: 1.38; }
+.cl-papers > li.cl-bare { padding: 12px 0; }
+.cl-papers small, .cl-trials small { color: var(--mute, var(--cl-mute)); font-size: 13.5px; }
+.cl-trials { margin: 4px 0 0; padding: 0 0 0 1.2em; font-size: 15px; }
+.cl-trials li { padding: 4px 0; }
+
+.cl-area {
+  display: block; width: 100%; max-width: 72ch; min-height: 9em; margin: 4px 0 0; padding: 10px 12px;
+  border: 1px solid var(--btnline, var(--cl-btnline)); border-radius: 7px;
+  background: var(--btn, var(--cl-btn)); color: var(--ink, var(--cl-ink));
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.cl .cl-ans-text { max-width: 72ch; white-space: pre-wrap; }
+.cl-paper { display: none; }          /* the copy of the answer that goes on paper */
+
+/* ------------------------------------------------------------ a guide */
+
+.cl-guide .src { color: var(--mute, var(--cl-mute)); font-size: 14px; }
+.cl-guide > .cl-by { margin: 8px 0 16px; }
+.cl .cl-text { max-width: 68ch; }
+.cl .cl-text + .cl-text { margin-top: 6px; }
+.cl-actions { padding: 6px 0 0; }
+.cl-guide .cl-none { border-top: 1px solid var(--rule, var(--cl-rule)); }
+
+/* ------------------------------------------------------------ print
+ * A question page goes on one sheet, front and back, whatever it holds: an evidence table of
+ * ten long rows, twenty classics, eight new papers, eight trials. So on paper: small type,
+ * tight margins, no navigation, the two sides next to each other, the reading list one line
+ * a work (its notes stay on the screen), and a table whose columns share the width by how
+ * much each holds. Never cut: the question, the two cases, what separates them, what would
+ * settle it, the numbers in the table, the trials, the room for the reader's answer.
+ */
+
+@page { margin: 8mm 9mm; }
+
+@media print {
+  html:has(.cl), body:has(.cl) { background: #fff !important; }
+  body:has(.cl) header, body:has(.cl) footer, body:has(.cl) nav { display: none !important; }
+  body:has(.cl) main { display: block !important; max-width: none !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important; }
+
+  .cl { padding: 0; color: #000; font: 7.5pt/1.2 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .cl * { color: #000 !important; }
+  .cl a { display: inline !important; margin: 0 !important; padding: 0 !important; text-decoration: none !important; }
+  .cl .cl-crumb, .cl .cl-tools, .cl .act, .cl .go, .cl button, .cl textarea, .cl select,
+  .cl .cl-words, .cl .cl-old, .cl .cl-offer, .cl .cl-set, .cl .cl-foot, .cl .cl-st, .cl .cl-ng, .cl .classic { display: none !important; }
+
+  /* On paper a link cannot be followed, so the PubMed ID is printed after each name. */
+  .cl a.cl-cite[data-pmid]:not(.cl-num)::after { content: " (PMID " attr(data-pmid) ")"; font-size: 6pt; }
+  .cl .cl-refs a.cl-cite[data-pmid]:not(.cl-num)::after { content: ", PMID " attr(data-pmid); }      /* inside brackets already */
+
+  .cl h2.cl-title { margin: 0 0 2pt; max-width: none; font: 600 12.5pt/1.15 ui-serif, "New York", Georgia, serif; }
+  .cl .cl-h { display: inline; margin: 0 5pt 0 0; font: 700 7.5pt/1.2 system-ui, -apple-system, "Segoe UI", sans-serif; text-transform: uppercase; letter-spacing: 0.03em; }
+  .cl .cl-h4 { margin: 1.5pt 0 0; font: 700 8pt/1.15 ui-serif, "New York", Georgia, serif; }
+  .cl .cl-by { display: inline; margin: 0; max-width: none; font-size: 6pt; }
+  .cl .cl-sec { padding: 2pt 0 2pt; border-top: 0.5pt solid #888; break-inside: avoid; }
+  .cl .cl-sec.cl-reading, .cl .cl-sec.cl-evidence { break-inside: auto; }      /* long ones may run on; their parts keep together */
+  .cl .cl-h, .cl .cl-h4 { break-after: avoid; }
+  .cl .cl-case, .cl .cl-text, .cl .cl-wl, .cl .cl-ans-text { max-width: none; margin-top: 1pt; }
+  .cl .cl-refs, .cl .cl-ws, .cl .cl-wl, .cl .fix, .cl .cl-left, .cl .cl-note { margin-top: 0; font-size: inherit; }
+
+  .cl-sides { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 12pt; }
+
+  /* The reading list of a question, one line a work: author, year and PubMed ID, its part in
+     the argument, then as much of the title as fits. The core works get the full width; the
+     rest run in two columns. The one-line notes are left to the screen. */
+  .cl-works { padding-left: 1.7em; }
+  .cl-work { padding: 1pt 0; border: 0; break-inside: avoid; }
+  .cl-work::marker { font-size: inherit; }
+  .cl .cl-wt { display: inline; font: 600 7.5pt/1.2 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .cl .cl-ws { display: inline; margin: 0; }
+  .cl .cl-ws::before { content: " "; }
+  .cl-q .cl-works { font-size: 6.9pt; }
+  .cl-q .cl-works.cl-core { max-width: none; padding-left: 2.6em; }
+  .cl-q .cl-works.cl-rest { columns: 2; column-gap: 12pt; padding-left: 2.6em; }
+  .cl-q .cl-work { padding: 0.4pt 0; }
+  .cl-q .cl-work .cl-wl, .cl-q .cl-work .cl-j { display: none; }
+  .cl-q .cl-work .cl-line { display: flex; gap: 4pt; align-items: baseline; }
+  .cl-q .cl-work .cl-ws { order: -1; flex: none; white-space: nowrap; font-size: inherit; }
+  .cl-q .cl-work .cl-ws::before { content: none; }
+  .cl-q .cl-work .cl-wt { display: block; flex: 1 1 0; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+    font: 400 6.9pt/1.2 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  /* a notice about a work (corrected, retracted) keeps its first line */
+  .cl-q .cl-work .fix { white-space: normal; overflow: visible; font-size: 6.3pt; }  /* a notice about a retraction or a correction is never cut short on paper */
+  .cl-q .cl-reading .cl-h4 { display: none; }          /* "Then": on paper the numbers run on and say it */
+  .cl-q .cl-reading .cl-h4 + ul.cl-works { border-top: 0.5pt dotted #888; margin-top: 1pt; padding-top: 1pt; }
+
+  /* The evidence table stays a table. Its columns take their widths from what they hold, so
+     that a long "target" does not make a tall, narrow column. A row is never split over two sheets. */
+  .cl-table-wrap { margin: 1.5pt 0 0; }
+  .cl-table { table-layout: auto; font-size: 6.3pt; line-height: 1.13; }
+  .cl-table th:nth-child(n) { width: auto; }
+  .cl-table th, .cl-table td { padding: 0.8pt 4pt 0.8pt 0; border-bottom: 0.5pt solid #aaa; }
+  .cl-table th:last-child, .cl-table td:last-child { padding-right: 0; }
+  .cl-table thead th { font-size: 6pt; }
+  .cl-table tbody th { min-width: 9em; }
+  .cl-table .cl-design { display: none; }
+  .cl-table tr { break-inside: avoid; }
+  .cl-table thead { display: table-header-group; }
+  .cl-notes { margin: 1.5pt 0 0; padding-left: 1.6em; font-size: 6pt; max-width: none; }
+  .cl-notes li:not(.cl-key) { display: none; }          /* on paper: only the notes that say where a row's numbers come from */
+  .cl-evidence .cl-earlier { display: none; }          /* older trials not in the table: on the screen */
+  .cl .cl-on-paper { display: inline; }
+  .cl-evidence .cl-h4 { display: inline; margin: 0 5pt 0 0; font: 700 7.5pt/1.2 system-ui, -apple-system, "Segoe UI", sans-serif; }
+
+  .cl-papers { columns: 2; column-gap: 12pt; font-size: 6.6pt; }
+  /* one line a paper: the start of its title is enough to find it again */
+  .cl-papers > li { overflow: hidden; margin: 0.4pt 0; padding: 0; font-size: inherit; line-height: 1.2; break-inside: avoid; }
+  .cl-papers > li *, .cl-trials small { font-size: inherit !important; line-height: inherit !important; }
+  .cl-papers > li > button { display: block !important; width: 100%; min-height: 0 !important; margin: 0 !important; padding: 0 !important;
+    border: 0 !important; background: none !important; font: inherit !important; text-align: left; }
+  .cl-papers > li > button > * { display: block !important; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .cl-papers > li > button[hidden] { display: block !important; }               /* a card left open on screen prints as its title */
+  .cl-papers > li > article { display: none !important; }
+  .cl-trials { margin: 1pt 0 0; padding-left: 1.6em; font-size: 6.6pt; columns: 2; column-gap: 12pt; }
+  .cl-trials li { padding: 0; break-inside: avoid; }
+
+  .cl-paper { display: block; }
+  .cl-rule { height: 22mm; margin-top: 2pt; padding: 2pt 4pt; border: 0.5pt solid #888; font-size: 6pt; }
+  .cl-answer { break-inside: avoid; }
+}

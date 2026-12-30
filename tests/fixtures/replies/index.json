@@ -1,0 +1,3160 @@
+{
+ "biorxiv-json-010e52afcd55e35f": {
+  "file": "biorxiv-json-010e52afcd55e35f.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/biorxiv/2027-10-04/2027-10-18/0/json?category=neuroscience"
+ },
+ "biorxiv-json-0685ab702aabb27d": {
+  "file": "biorxiv-json-0685ab702aabb27d.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/biorxiv/2026-12-12/2026-12-26/0/json?category=neuroscience"
+ },
+ "biorxiv-json-07c5b128bb2ea45a": {
+  "file": "biorxiv-json-07c5b128bb2ea45a.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2027-10-04/2027-10-18/0/json?category=neurology"
+ },
+ "biorxiv-json-1bca9a872ecc0c42": {
+  "file": "biorxiv-json-1bca9a872ecc0c42.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2027-01-07/2027-01-21/0/json?category=genetic_and_genomic_medicine"
+ },
+ "biorxiv-json-251cf90a62bde403": {
+  "file": "biorxiv-json-251cf90a62bde403.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2027-10-04/2027-10-18/0/json?category=genetic_and_genomic_medicine"
+ },
+ "biorxiv-json-29a21831c2bafe94": {
+  "file": "biorxiv-json-29a21831c2bafe94.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/biorxiv/2026-12-14/2026-12-24/0/json?category=neuroscience"
+ },
+ "biorxiv-json-30ed85ae563b22f3": {
+  "file": "biorxiv-json-30ed85ae563b22f3.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2026-12-14/2026-12-24/0/json?category=neurology"
+ },
+ "biorxiv-json-3abf1bbe9e550bb9": {
+  "file": "biorxiv-json-3abf1bbe9e550bb9.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2026-12-10/2026-12-24/0/json?category=genetic_and_genomic_medicine"
+ },
+ "biorxiv-json-4681965341c5f4fb": {
+  "file": "biorxiv-json-4681965341c5f4fb.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/biorxiv/2027-01-07/2027-01-21/0/json?category=neuroscience"
+ },
+ "biorxiv-json-470ecf04bb3813dc": {
+  "file": "biorxiv-json-470ecf04bb3813dc.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2026-12-12/2026-12-26/0/json?category=addiction_medicine"
+ },
+ "biorxiv-json-4af127edbced0bb3": {
+  "file": "biorxiv-json-4af127edbced0bb3.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2026-12-12/2026-12-26/0/json?category=psychiatry_and_clinical_psychology"
+ },
+ "biorxiv-json-4cca35fe3eabf4bd": {
+  "file": "biorxiv-json-4cca35fe3eabf4bd.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2027-01-07/2027-01-21/0/json?category=addiction_medicine"
+ },
+ "biorxiv-json-610f9c005d5df827": {
+  "file": "biorxiv-json-610f9c005d5df827.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2026-12-12/2026-12-26/0/json?category=neurology"
+ },
+ "biorxiv-json-6cc63cfa243cbfef": {
+  "file": "biorxiv-json-6cc63cfa243cbfef.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2027-01-07/2027-01-21/0/json?category=psychiatry_and_clinical_psychology"
+ },
+ "biorxiv-json-70d676f0562e84e3": {
+  "file": "biorxiv-json-70d676f0562e84e3.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/biorxiv/2026-12-10/2026-12-24/0/json?category=neuroscience"
+ },
+ "biorxiv-json-7367b8718fbc9e3d": {
+  "file": "biorxiv-json-7367b8718fbc9e3d.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2026-12-12/2026-12-26/0/json?category=genetic_and_genomic_medicine"
+ },
+ "biorxiv-json-88d777793e08c2e3": {
+  "file": "biorxiv-json-88d777793e08c2e3.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2026-12-14/2026-12-24/0/json?category=genetic_and_genomic_medicine"
+ },
+ "biorxiv-json-8b7aaf4bd0241618": {
+  "file": "biorxiv-json-8b7aaf4bd0241618.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2026-12-10/2026-12-24/0/json?category=psychiatry_and_clinical_psychology"
+ },
+ "biorxiv-json-9b5a72e32926a5a7": {
+  "file": "biorxiv-json-9b5a72e32926a5a7.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2026-12-10/2026-12-24/0/json?category=neurology"
+ },
+ "biorxiv-json-9eaaff84941b7a18": {
+  "file": "biorxiv-json-9eaaff84941b7a18.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2027-01-07/2027-01-21/0/json?category=neurology"
+ },
+ "biorxiv-json-b2712bcf252694fd": {
+  "file": "biorxiv-json-b2712bcf252694fd.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2027-10-04/2027-10-18/0/json?category=psychiatry_and_clinical_psychology"
+ },
+ "biorxiv-json-bc624b093af3c053": {
+  "file": "biorxiv-json-bc624b093af3c053.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2026-12-19/2026-12-24/0/json?category=psychiatry_and_clinical_psychology"
+ },
+ "biorxiv-json-d39cffd1c79669cf": {
+  "file": "biorxiv-json-d39cffd1c79669cf.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2027-10-04/2027-10-18/0/json?category=addiction_medicine"
+ },
+ "biorxiv-json-eea0e74d0891b91d": {
+  "file": "biorxiv-json-eea0e74d0891b91d.json",
+  "params": {},
+  "post": false,
+  "source": "biorxiv",
+  "url": "https://api.biorxiv.org/details/medrxiv/2026-12-10/2026-12-24/0/json?category=addiction_medicine"
+ },
+ "crossref-17512433-2026-2781701-e533d3c09d0572ea": {
+  "file": "crossref-17512433-2026-2781701-e533d3c09d0572ea.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1080/17512433.2026.2781701"
+ },
+ "crossref-2026-12-18-26370924-da3943b612050588": {
+  "file": "crossref-2026-12-18-26370924-da3943b612050588.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.64898/2026.12.18.26370924"
+ },
+ "crossref-add-70771-d1bcc7c545bb5d07": {
+  "file": "crossref-add-70771-d1bcc7c545bb5d07.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1111/add.70771"
+ },
+ "crossref-aep-2312-82568b5207094447": {
+  "file": "crossref-aep-2312-82568b5207094447.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.62641/aep.2312"
+ },
+ "crossref-awag454-a73020df34370432": {
+  "file": "crossref-awag454-a73020df34370432.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1093/brain/awag454"
+ },
+ "crossref-awag455-2b9ba058b541bcba": {
+  "file": "crossref-awag455-2b9ba058b541bcba.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1093/brain/awag455"
+ },
+ "crossref-cns-71334-94f5337f1cdaab22": {
+  "file": "crossref-cns-71334-94f5337f1cdaab22.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1002/cns.71334"
+ },
+ "crossref-ejihpe16120193-7f6cc811ab39d774": {
+  "file": "crossref-ejihpe16120193-7f6cc811ab39d774.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.3390/ejihpe16120193"
+ },
+ "crossref-embc60369-2026-11837012-09e048bf42c3111c": {
+  "file": "crossref-embc60369-2026-11837012-09e048bf42c3111c.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1109/embc60369.2026.11837012"
+ },
+ "crossref-fcag485-13321f7eb7900a5d": {
+  "file": "crossref-fcag485-13321f7eb7900a5d.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1093/braincomms/fcag485"
+ },
+ "crossref-j-biopsych-2026-12-008-600239d02e54380f": {
+  "file": "crossref-j-biopsych-2026-12-008-600239d02e54380f.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1016/j.biopsych.2026.12.008"
+ },
+ "crossref-j-bpsc-2026-12-003-ddd4df297e808b47": {
+  "file": "crossref-j-bpsc-2026-12-003-ddd4df297e808b47.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1016/j.bpsc.2026.12.003"
+ },
+ "crossref-j-brs-2026-103285-61d033d2b6315a42": {
+  "file": "crossref-j-brs-2026-103285-61d033d2b6315a42.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1016/j.brs.2026.103285"
+ },
+ "crossref-j-brs-2026-103288-68238bb793368a93": {
+  "file": "crossref-j-brs-2026-103288-68238bb793368a93.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1016/j.brs.2026.103288"
+ },
+ "crossref-j-brs-2026-103290-ac1e52e42682598f": {
+  "file": "crossref-j-brs-2026-103290-ac1e52e42682598f.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1016/j.brs.2026.103290"
+ },
+ "crossref-j-brs-2026-103291-339aa05bfc491448": {
+  "file": "crossref-j-brs-2026-103291-339aa05bfc491448.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1016/j.brs.2026.103291"
+ },
+ "crossref-j-inpsyc-2026-100334-6092e1a3a5c692d8": {
+  "file": "crossref-j-inpsyc-2026-100334-6092e1a3a5c692d8.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1016/j.inpsyc.2026.100334"
+ },
+ "crossref-j-josat-2026-210181-2bb65cf1d8e45477": {
+  "file": "crossref-j-josat-2026-210181-2bb65cf1d8e45477.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1016/j.josat.2026.210181"
+ },
+ "crossref-j-neubiorev-2026-107152-f27811e1f1052035": {
+  "file": "crossref-j-neubiorev-2026-107152-f27811e1f1052035.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1016/j.neubiorev.2026.107152"
+ },
+ "crossref-j-nicl-2026-104105-98013bf5954a5c73": {
+  "file": "crossref-j-nicl-2026-104105-98013bf5954a5c73.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1016/j.nicl.2026.104105"
+ },
+ "crossref-j-sleep-2026-109460-6c43d8636e291474": {
+  "file": "crossref-j-sleep-2026-109460-6c43d8636e291474.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1016/j.sleep.2026.109460"
+ },
+ "crossref-revneuro-2026-0087-1c39650e69a67f7e": {
+  "file": "crossref-revneuro-2026-0087-1c39650e69a67f7e.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1515/revneuro-2026-0087"
+ },
+ "crossref-s12888-026-08996-w-2b5f84c7a7866870": {
+  "file": "crossref-s12888-026-08996-w-2b5f84c7a7866870.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1186/s12888-026-08996-w"
+ },
+ "crossref-s41467-026-79118-z-f064a400b4998317": {
+  "file": "crossref-s41467-026-79118-z-f064a400b4998317.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1038/s41467-026-79118-z"
+ },
+ "crossref-s44220-026-00725-2-4e360aaa4fbe33dc": {
+  "file": "crossref-s44220-026-00725-2-4e360aaa4fbe33dc.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1038/s44220-026-00725-2"
+ },
+ "crossref-s44220-026-00758-7-e0411b7aef6b9898": {
+  "file": "crossref-s44220-026-00758-7-e0411b7aef6b9898.json",
+  "params": {},
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works/10.1038/s44220-026-00758-7"
+ },
+ "crossref-works-00c8ffd43e489d95": {
+  "file": "crossref-works-00c8ffd43e489d95.json",
+  "params": {
+   "cursor": "*",
+   "filter": "issn:2451-9022,from-created-date:2026-10-23,until-created-date:2026-12-22,type:journal-article",
+   "rows": "1000",
+   "select": "DOI,title,created"
+  },
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works"
+ },
+ "crossref-works-1be46bae1620b026": {
+  "file": "crossref-works-1be46bae1620b026.json",
+  "params": {
+   "cursor": "*",
+   "filter": "issn:2451-9022,from-created-date:2026-09-25,until-created-date:2026-11-24,type:journal-article",
+   "rows": "1000",
+   "select": "DOI,title,created"
+  },
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works"
+ },
+ "crossref-works-43860216d0244c3d": {
+  "file": "crossref-works-43860216d0244c3d.json",
+  "params": {
+   "cursor": "*",
+   "filter": "issn:1935-861X,from-created-date:2026-09-25,until-created-date:2026-11-24,type:journal-article",
+   "rows": "1000",
+   "select": "DOI,title,created"
+  },
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works"
+ },
+ "crossref-works-490d9bfc766503de": {
+  "file": "crossref-works-490d9bfc766503de.json",
+  "params": {
+   "cursor": "*",
+   "filter": "issn:1935-861X,from-created-date:2026-10-23,until-created-date:2026-12-22,type:journal-article",
+   "rows": "1000",
+   "select": "DOI,title,created"
+  },
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works"
+ },
+ "crossref-works-49e3c4289f8342c9": {
+  "file": "crossref-works-49e3c4289f8342c9.json",
+  "params": {
+   "cursor": "*",
+   "filter": "issn:0006-3223,from-created-date:2026-09-27,until-created-date:2026-11-26,type:journal-article",
+   "rows": "1000",
+   "select": "DOI,title,created"
+  },
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works"
+ },
+ "crossref-works-642a5af99e66af6c": {
+  "file": "crossref-works-642a5af99e66af6c.json",
+  "params": {
+   "cursor": "*",
+   "filter": "issn:1935-861X,from-created-date:2026-09-27,until-created-date:2026-11-26,type:journal-article",
+   "rows": "1000",
+   "select": "DOI,title,created"
+  },
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works"
+ },
+ "crossref-works-766fcee0111189cc": {
+  "file": "crossref-works-766fcee0111189cc.json",
+  "params": {
+   "cursor": "*",
+   "filter": "issn:2731-6076,issn:2211-3649,issn:3050-5291,issn:2949-6691,issn:2731-0574,issn:2468-1717,issn:2666-9153,issn:2196-2952,issn:2196-2979,issn:2196-3061,issn:2731-4251,issn:2948-1570,issn:1094-7159,issn: ... (cut short)",
+   "rows": "1000",
+   "select": "DOI,title,author,container-title,created,published,volume,issue,page,references-count,abstract,ISSN,relation,update-to"
+  },
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works"
+ },
+ "crossref-works-7a4e814bcdf3f46e": {
+  "file": "crossref-works-7a4e814bcdf3f46e.json",
+  "params": {
+   "cursor": "*",
+   "filter": "issn:2451-9022,from-created-date:2026-09-27,until-created-date:2026-11-26,type:journal-article",
+   "rows": "1000",
+   "select": "DOI,title,created"
+  },
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works"
+ },
+ "crossref-works-7d2777081c0ade56": {
+  "file": "crossref-works-7d2777081c0ade56.json",
+  "params": {
+   "cursor": "*",
+   "filter": "issn:0006-3223,from-created-date:2026-09-25,until-created-date:2026-11-24,type:journal-article",
+   "rows": "1000",
+   "select": "DOI,title,created"
+  },
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works"
+ },
+ "crossref-works-abb26d273b980dbb": {
+  "file": "crossref-works-abb26d273b980dbb.json",
+  "params": {
+   "cursor": "*",
+   "filter": "issn:2731-6076,issn:2211-3649,issn:3050-5291,issn:2949-6691,issn:2731-0574,issn:2468-1717,issn:2666-9153,issn:2196-2952,issn:2196-2979,issn:2196-3061,issn:2731-4251,issn:2948-1570,issn:1094-7159,issn: ... (cut short)",
+   "rows": "1000",
+   "select": "DOI,title,author,container-title,created,published,volume,issue,page,references-count,abstract,ISSN,relation,update-to"
+  },
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works"
+ },
+ "crossref-works-f3ae4e951756d8d6": {
+  "file": "crossref-works-f3ae4e951756d8d6.json",
+  "params": {
+   "cursor": "*",
+   "filter": "issn:0006-3223,from-created-date:2026-10-23,until-created-date:2026-12-22,type:journal-article",
+   "rows": "1000",
+   "select": "DOI,title,created"
+  },
+  "post": false,
+  "source": "crossref",
+  "url": "https://api.crossref.org/works"
+ },
+ "europepmc-searchpost-2c649a1146e924c9": {
+  "file": "europepmc-searchpost-2c649a1146e924c9.json",
+  "params": {
+   "cursorMark": "*",
+   "format": "json",
+   "pageSize": "1000",
+   "query": "SRC:PPR AND FIRST_PDATE:[2026-12-07 TO 2027-01-21] AND (((TITLE_ABS:\"deep brain stimulation\" OR TITLE_ABS:\"electroconvulsive therapy\" OR TITLE_ABS:\"capsulotomy\" OR TITLE_ABS:\"responsive neurostimulati ... (cut short)",
+   "resultType": "core"
+  },
+  "post": true,
+  "source": "europepmc",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/searchPOST"
+ },
+ "europepmc-searchpost-78e64e8125798b07": {
+  "file": "europepmc-searchpost-78e64e8125798b07.json",
+  "params": {
+   "cursorMark": "*",
+   "format": "json",
+   "pageSize": "1000",
+   "query": "SRC:PPR AND FIRST_PDATE:[2027-09-03 TO 2027-10-18] AND (((TITLE_ABS:\"deep brain stimulation\" OR TITLE_ABS:\"electroconvulsive therapy\" OR TITLE_ABS:\"capsulotomy\" OR TITLE_ABS:\"responsive neurostimulati ... (cut short)",
+   "resultType": "core"
+  },
+  "post": true,
+  "source": "europepmc",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/searchPOST"
+ },
+ "europepmc-searchpost-fac9271f171d3948": {
+  "file": "europepmc-searchpost-fac9271f171d3948.json",
+  "params": {
+   "cursorMark": "*",
+   "format": "json",
+   "pageSize": "1000",
+   "query": "SRC:PPR AND FIRST_PDATE:[2026-11-11 TO 2026-12-26] AND (((TITLE_ABS:\"deep brain stimulation\" OR TITLE_ABS:\"electroconvulsive therapy\" OR TITLE_ABS:\"capsulotomy\" OR TITLE_ABS:\"responsive neurostimulati ... (cut short)",
+   "resultType": "core"
+  },
+  "post": true,
+  "source": "europepmc",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/searchPOST"
+ },
+ "europepmc-searchpost-ffc59ca8e029cb7f": {
+  "file": "europepmc-searchpost-ffc59ca8e029cb7f.json",
+  "params": {
+   "cursorMark": "*",
+   "format": "json",
+   "pageSize": "1000",
+   "query": "SRC:PPR AND FIRST_PDATE:[2026-11-09 TO 2026-12-24] AND (((TITLE_ABS:\"deep brain stimulation\" OR TITLE_ABS:\"electroconvulsive therapy\" OR TITLE_ABS:\"capsulotomy\" OR TITLE_ABS:\"responsive neurostimulati ... (cut short)",
+   "resultType": "core"
+  },
+  "post": true,
+  "source": "europepmc",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/searchPOST"
+ },
+ "psyarxiv-preprints-08df504e612061d4": {
+  "file": "psyarxiv-preprints-08df504e612061d4.json",
+  "params": {},
+  "post": false,
+  "source": "psyarxiv",
+  "url": "https://www.psyarxiv.org/api/v1/preprints?q=%22computational+psychiatry%22&from=2027-09-03&sort=newest&per_page=50"
+ },
+ "psyarxiv-preprints-0a9ee7fb38a9f188": {
+  "file": "psyarxiv-preprints-0a9ee7fb38a9f188.json",
+  "params": {},
+  "post": false,
+  "source": "psyarxiv",
+  "url": "https://www.psyarxiv.org/api/v1/preprints?q=%22deep+brain+stimulation%22+OR+%22transcranial+magnetic+stimulation%22+OR+neuromodulation&from=2026-11-09&sort=newest&per_page=50"
+ },
+ "psyarxiv-preprints-12a5e1f9fcaa1aef": {
+  "file": "psyarxiv-preprints-12a5e1f9fcaa1aef.json",
+  "params": {},
+  "post": false,
+  "source": "psyarxiv",
+  "url": "https://www.psyarxiv.org/api/v1/preprints?q=%22computational+psychiatry%22&from=2026-11-11&sort=newest&per_page=50"
+ },
+ "psyarxiv-preprints-24b8a948a0aa1a9a": {
+  "file": "psyarxiv-preprints-24b8a948a0aa1a9a.json",
+  "params": {},
+  "post": false,
+  "source": "psyarxiv",
+  "url": "https://www.psyarxiv.org/api/v1/preprints?q=compulsiv%2A+OR+%22obsessive-compulsive%22+OR+OCD&from=2026-11-11&sort=newest&per_page=50"
+ },
+ "psyarxiv-preprints-4d179c968c1700b6": {
+  "file": "psyarxiv-preprints-4d179c968c1700b6.json",
+  "params": {},
+  "post": false,
+  "source": "psyarxiv",
+  "url": "https://www.psyarxiv.org/api/v1/preprints?q=compulsiv%2A+OR+%22obsessive-compulsive%22+OR+OCD&from=2026-11-09&sort=newest&per_page=50"
+ },
+ "psyarxiv-preprints-72b2993567ee1626": {
+  "file": "psyarxiv-preprints-72b2993567ee1626.json",
+  "params": {},
+  "post": false,
+  "source": "psyarxiv",
+  "url": "https://www.psyarxiv.org/api/v1/preprints?q=%22deep+brain+stimulation%22+OR+%22transcranial+magnetic+stimulation%22+OR+neuromodulation&from=2026-12-07&sort=newest&per_page=50"
+ },
+ "psyarxiv-preprints-7cee792bc0884a8e": {
+  "file": "psyarxiv-preprints-7cee792bc0884a8e.json",
+  "params": {},
+  "post": false,
+  "source": "psyarxiv",
+  "url": "https://www.psyarxiv.org/api/v1/preprints?q=compulsiv%2A+OR+%22obsessive-compulsive%22+OR+OCD&from=2026-12-07&sort=newest&per_page=50"
+ },
+ "psyarxiv-preprints-80b8a4a09e227494": {
+  "file": "psyarxiv-preprints-80b8a4a09e227494.json",
+  "params": {},
+  "post": false,
+  "source": "psyarxiv",
+  "url": "https://www.psyarxiv.org/api/v1/preprints?q=%22deep+brain+stimulation%22+OR+%22transcranial+magnetic+stimulation%22+OR+neuromodulation&from=2026-11-11&sort=newest&per_page=50"
+ },
+ "psyarxiv-preprints-a97c0240b025e957": {
+  "file": "psyarxiv-preprints-a97c0240b025e957.json",
+  "params": {},
+  "post": false,
+  "source": "psyarxiv",
+  "url": "https://www.psyarxiv.org/api/v1/preprints?q=compulsiv%2A+OR+%22obsessive-compulsive%22+OR+OCD&from=2027-09-03&sort=newest&per_page=50"
+ },
+ "psyarxiv-preprints-cd0b8ab1e96b5cdc": {
+  "file": "psyarxiv-preprints-cd0b8ab1e96b5cdc.json",
+  "params": {},
+  "post": false,
+  "source": "psyarxiv",
+  "url": "https://www.psyarxiv.org/api/v1/preprints?q=%22computational+psychiatry%22&from=2026-11-09&sort=newest&per_page=50"
+ },
+ "psyarxiv-preprints-df95f99227c044c9": {
+  "file": "psyarxiv-preprints-df95f99227c044c9.json",
+  "params": {},
+  "post": false,
+  "source": "psyarxiv",
+  "url": "https://www.psyarxiv.org/api/v1/preprints?q=%22deep+brain+stimulation%22+OR+%22transcranial+magnetic+stimulation%22+OR+neuromodulation&from=2027-09-03&sort=newest&per_page=50"
+ },
+ "psyarxiv-preprints-fc27575fdf775e68": {
+  "file": "psyarxiv-preprints-fc27575fdf775e68.json",
+  "params": {},
+  "post": false,
+  "source": "psyarxiv",
+  "url": "https://www.psyarxiv.org/api/v1/preprints?q=%22computational+psychiatry%22&from=2026-12-07&sort=newest&per_page=50"
+ },
+ "pubmed-efetch-fcgi-30c7efd43f692a62": {
+  "file": "pubmed-efetch-fcgi-30c7efd43f692a62.xml",
+  "params": {
+   "db": "pubmed",
+   "id": "43222470,43229614,43230127,43230142,43231260,43231582,43231693,43231818,43234192,43234226,43234291,43234834,43234891,43235916,43237098,43238118,43240427,43240565,43240859,43241340,43241709,43241792,43 ... (cut short)",
+   "retmode": "xml"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+ },
+ "pubmed-efetch-fcgi-58962241ad5fee4a": {
+  "file": "pubmed-efetch-fcgi-58962241ad5fee4a.xml",
+  "params": {
+   "db": "pubmed",
+   "id": "43186734,43148807,43219637,39814019,43122220,43222470,43103436,43231818,43118762,43154659,99999999",
+   "retmode": "xml"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+ },
+ "pubmed-efetch-fcgi-5cfce721ec4de39b": {
+  "file": "pubmed-efetch-fcgi-5cfce721ec4de39b.xml",
+  "params": {
+   "db": "pubmed",
+   "id": "43222470,43229614,43230127,43230142,43231260,43231582,43231693,43231818,43234192,43234291,43234834,43234891,43235916,43237098,43238118,43240427,43240565",
+   "retmode": "xml"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+ },
+ "pubmed-efetch-fcgi-5d11ec5a0758134f": {
+  "file": "pubmed-efetch-fcgi-5d11ec5a0758134f.xml",
+  "params": {
+   "db": "pubmed",
+   "id": "43222470,43229614,43230127,43230142,43231582,43231693,43231818,43234192,43234226,43234291,43234834,43234891,43235916,43237098,43238118,43240427,43240565,43240859",
+   "retmode": "xml"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+ },
+ "pubmed-efetch-fcgi-7824784fdf53d8eb": {
+  "file": "pubmed-efetch-fcgi-7824784fdf53d8eb.xml",
+  "params": {
+   "db": "pubmed",
+   "id": "43222470,43229614,43230127,43230142,43231260,43231582,43231693,43231818,43234192,43234226,43234834,43234891,43235916,43237098,43238118,43240427,43240565,43240859",
+   "retmode": "xml"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+ },
+ "pubmed-efetch-fcgi-7b1f2023f63a8f22": {
+  "file": "pubmed-efetch-fcgi-7b1f2023f63a8f22.xml",
+  "params": {
+   "db": "pubmed",
+   "id": "43222470,43229614,43230127,43230142,43231260,43231582,43231693,43231818,43234192,43234226,43234291,43234834,43234891,43237098,43238118,43240427,43240565,43240859",
+   "retmode": "xml"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+ },
+ "pubmed-efetch-fcgi-869339b8cd42b8aa": {
+  "file": "pubmed-efetch-fcgi-869339b8cd42b8aa.xml",
+  "params": {
+   "db": "pubmed",
+   "id": "43222470,43229614,43230127,43230142,43231260,43231582,43231693,43231818,43234192,43234226,43234291,43234834,43234891,43235916,43237098,43238118,43240427,43240565,43240859",
+   "retmode": "xml"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+ },
+ "pubmed-efetch-fcgi-abbbb29fd68b1cfe": {
+  "file": "pubmed-efetch-fcgi-abbbb29fd68b1cfe.xml",
+  "params": {
+   "db": "pubmed",
+   "id": "43222470,43229614,43230127,43230142,43231260,43231582,43231693,43231818,43234192,43234226,43234291,43234834,43234891,43235916,43237098,43238118,43240427,43240565,43240859,43241340,43241709,43241792,43 ... (cut short)",
+   "retmode": "xml"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+ },
+ "pubmed-efetch-fcgi-bea92be93710127b": {
+  "file": "pubmed-efetch-fcgi-bea92be93710127b.xml",
+  "params": {
+   "db": "pubmed",
+   "id": "43222470",
+   "retmode": "xml"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+ },
+ "pubmed-efetch-fcgi-ded8164f375ce0aa": {
+  "file": "pubmed-efetch-fcgi-ded8164f375ce0aa.xml",
+  "params": {
+   "db": "pubmed",
+   "id": "16251991,16943402,19005196,21434843,22019881,22177032,23434914,25054836,26878891,27918562,29116093,29726344,35296861,36127157,36223114,37131072,37414064,38997607,39396736,40175553,40854479,41639440,41 ... (cut short)",
+   "retmode": "xml"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+ },
+ "pubmed-efetch-fcgi-e5b85dd69d4350c7": {
+  "file": "pubmed-efetch-fcgi-e5b85dd69d4350c7.xml",
+  "params": {
+   "db": "pubmed",
+   "id": "43222470,43229614,43231260,43231582,43231693,43231818,43234192,43234226,43234291,43234834,43234891,43235916,43237098,43238118,43240427,43240565,43240859",
+   "retmode": "xml"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+ },
+ "pubmed-esearch-fcgi-017af4df5019b85c": {
+  "file": "pubmed-esearch-fcgi-017af4df5019b85c.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/04/06",
+   "mindate": "2027/03/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-018a18e966062c82": {
+  "file": "pubmed-esearch-fcgi-018a18e966062c82.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/03/07",
+   "mindate": "2027/02/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-03282d8bf3782f31": {
+  "file": "pubmed-esearch-fcgi-03282d8bf3782f31.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/26",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-059ac671e2951cf3": {
+  "file": "pubmed-esearch-fcgi-059ac671e2951cf3.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/05/06",
+   "mindate": "2027/04/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-0793d2e28ccab360": {
+  "file": "pubmed-esearch-fcgi-0793d2e28ccab360.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((1156114[uid] OR 1514872[uid] OR 2684084[uid] OR 3085570[uid] OR 3329873[uid] OR 8039375[uid] OR 8279930[uid] OR 8401595[uid] OR 8598908[uid] OR 9054347[uid] OR 9126741[uid] OR 10327898[uid] OR 10551 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-08330ab4cb5c7ad8": {
+  "file": "pubmed-esearch-fcgi-08330ab4cb5c7ad8.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((1156114[uid] OR 1514872[uid] OR 2684084[uid] OR 3085570[uid] OR 3329873[uid] OR 8039375[uid] OR 8279930[uid] OR 8401595[uid] OR 8598908[uid] OR 9054347[uid] OR 9126741[uid] OR 10327898[uid] OR 10551 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-09ae7895b82252c6": {
+  "file": "pubmed-esearch-fcgi-09ae7895b82252c6.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/10",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-0d363350e26b2803": {
+  "file": "pubmed-esearch-fcgi-0d363350e26b2803.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/09/26",
+   "mindate": "2026/07/29",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"2451-9022\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-0d521fbbec258846": {
+  "file": "pubmed-esearch-fcgi-0d521fbbec258846.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/10",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-1319ca70e0244cc8": {
+  "file": "pubmed-esearch-fcgi-1319ca70e0244cc8.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-13728a3fec064fed": {
+  "file": "pubmed-esearch-fcgi-13728a3fec064fed.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-13999a386d0bd7e7": {
+  "file": "pubmed-esearch-fcgi-13999a386d0bd7e7.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-148abcf900e825d1": {
+  "file": "pubmed-esearch-fcgi-148abcf900e825d1.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/11/24",
+   "mindate": "2026/09/25",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"2451-9022\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-15cc71aa1c7bf0eb": {
+  "file": "pubmed-esearch-fcgi-15cc71aa1c7bf0eb.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/06",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-16f12ab5f0df706d": {
+  "file": "pubmed-esearch-fcgi-16f12ab5f0df706d.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/26",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-19fb58b2fa903733": {
+  "file": "pubmed-esearch-fcgi-19fb58b2fa903733.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/07/05",
+   "mindate": "2027/06/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-1a72dadb8d47a091": {
+  "file": "pubmed-esearch-fcgi-1a72dadb8d47a091.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/09/26",
+   "mindate": "2026/07/29",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"0006-3223\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-1aa8b5302db2d9b5": {
+  "file": "pubmed-esearch-fcgi-1aa8b5302db2d9b5.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/06/05",
+   "mindate": "2027/05/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-1c57a453bffc33ec": {
+  "file": "pubmed-esearch-fcgi-1c57a453bffc33ec.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/06",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-1c93f16bee86b71d": {
+  "file": "pubmed-esearch-fcgi-1c93f16bee86b71d.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/04/06",
+   "mindate": "2027/03/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-1de3f47de8819142": {
+  "file": "pubmed-esearch-fcgi-1de3f47de8819142.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((1156114[uid] OR 1514872[uid] OR 2684084[uid] OR 3085570[uid] OR 3329873[uid] OR 8039375[uid] OR 8279930[uid] OR 8401595[uid] OR 8598908[uid] OR 9054347[uid] OR 9126741[uid] OR 10327898[uid] OR 10551 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-1f1535618269476b": {
+  "file": "pubmed-esearch-fcgi-1f1535618269476b.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/03/07",
+   "mindate": "2027/02/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-2113ba0fb21abe3b": {
+  "file": "pubmed-esearch-fcgi-2113ba0fb21abe3b.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/05/06",
+   "mindate": "2027/04/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-21ec6630056892ed": {
+  "file": "pubmed-esearch-fcgi-21ec6630056892ed.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/18",
+   "mindate": "2027/10/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-22a44f37e3c2de96": {
+  "file": "pubmed-esearch-fcgi-22a44f37e3c2de96.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/02/05",
+   "mindate": "2027/01/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-263e36cd91917b24": {
+  "file": "pubmed-esearch-fcgi-263e36cd91917b24.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"10.1038/s44220-026-00725-2\"[aid] OR \"10.1038/s44220-026-00758-7\"[aid] OR \"10.1038/s41398-026-04610-5\"[aid] OR \"10.1186/s12888-026-08996-w\"[aid] OR \"10.1038/s44220-026-00767-6\"[aid] OR \"10.1038/s4422 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-26dab7c83b190df5": {
+  "file": "pubmed-esearch-fcgi-26dab7c83b190df5.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/05/06",
+   "mindate": "2027/04/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-2a5e7aa577b18efd": {
+  "file": "pubmed-esearch-fcgi-2a5e7aa577b18efd.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/21",
+   "mindate": "2022/01/22",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(43234192[uid] OR \"10.1001/archpsyc.1989.01810110048007\"[aid] OR \"10.1001/jamapsychiatry.2014.1193\"[aid] OR \"10.1016/j.biopsych.2017.11.034\"[aid] OR \"10.1016/j.biopsych.2024.08.015\"[aid] OR \"10.1016/j ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-2b69fa39986f8fdb": {
+  "file": "pubmed-esearch-fcgi-2b69fa39986f8fdb.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/18",
+   "mindate": "2027/10/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-2c98ff8e1ceefc42": {
+  "file": "pubmed-esearch-fcgi-2c98ff8e1ceefc42.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/03/07",
+   "mindate": "2027/02/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-2d168a68b3c44aab": {
+  "file": "pubmed-esearch-fcgi-2d168a68b3c44aab.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/06/05",
+   "mindate": "2027/05/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-2f1321eec1db7134": {
+  "file": "pubmed-esearch-fcgi-2f1321eec1db7134.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/09/24",
+   "mindate": "2026/07/27",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"0006-3223\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-3047f88656aec37d": {
+  "file": "pubmed-esearch-fcgi-3047f88656aec37d.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/11/26",
+   "mindate": "2026/09/27",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"0006-3223\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-309de7e2081c7cc3": {
+  "file": "pubmed-esearch-fcgi-309de7e2081c7cc3.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/04/06",
+   "mindate": "2027/03/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-30e416a1aeadc45b": {
+  "file": "pubmed-esearch-fcgi-30e416a1aeadc45b.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-31c87e7ae3dd64e0": {
+  "file": "pubmed-esearch-fcgi-31c87e7ae3dd64e0.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((1156114[uid] OR 1514872[uid] OR 2684084[uid] OR 3085570[uid] OR 3329873[uid] OR 8039375[uid] OR 8279930[uid] OR 8401595[uid] OR 8598908[uid] OR 9054347[uid] OR 9126741[uid] OR 10327898[uid] OR 10551 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-32cb2c8281069b43": {
+  "file": "pubmed-esearch-fcgi-32cb2c8281069b43.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/08/04",
+   "mindate": "2027/07/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-3362e8151233ad8f": {
+  "file": "pubmed-esearch-fcgi-3362e8151233ad8f.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/04/06",
+   "mindate": "2027/03/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-34a8a9a03ca15f07": {
+  "file": "pubmed-esearch-fcgi-34a8a9a03ca15f07.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"10.1038/s44220-026-00725-2\"[aid] OR \"10.1038/s44220-026-00758-7\"[aid] OR \"10.1038/s41398-026-04610-5\"[aid] OR \"10.1186/s12888-026-08996-w\"[aid] OR \"10.1038/s44220-026-00767-6\"[aid] OR \"10.1038/s4422 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-35d5968b36bfe2bd": {
+  "file": "pubmed-esearch-fcgi-35d5968b36bfe2bd.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/06",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-36cf69d33fe5d27f": {
+  "file": "pubmed-esearch-fcgi-36cf69d33fe5d27f.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/05/06",
+   "mindate": "2027/04/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-3b8b8b10882df1e9": {
+  "file": "pubmed-esearch-fcgi-3b8b8b10882df1e9.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/10",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-3db486d68d68a1b9": {
+  "file": "pubmed-esearch-fcgi-3db486d68d68a1b9.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/21",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-3dd28373e5fe8a2f": {
+  "file": "pubmed-esearch-fcgi-3dd28373e5fe8a2f.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((1156114[uid] OR 1514872[uid] OR 2684084[uid] OR 3085570[uid] OR 3329873[uid] OR 8039375[uid] OR 8279930[uid] OR 8401595[uid] OR 8598908[uid] OR 9054347[uid] OR 9126741[uid] OR 10327898[uid] OR 10551 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-3e93597f4834713b": {
+  "file": "pubmed-esearch-fcgi-3e93597f4834713b.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/10",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-3f2d4488bd678d90": {
+  "file": "pubmed-esearch-fcgi-3f2d4488bd678d90.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/02/05",
+   "mindate": "2027/01/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-3ffb79dd4de59153": {
+  "file": "pubmed-esearch-fcgi-3ffb79dd4de59153.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2021/12/25",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(43234192[uid] OR \"10.1001/archpsyc.1989.01810110048007\"[aid] OR \"10.1001/jamapsychiatry.2014.1193\"[aid] OR \"10.1016/j.biopsych.2017.11.034\"[aid] OR \"10.1016/j.biopsych.2024.08.015\"[aid] OR \"10.1016/j ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-415403f5ec349d6d": {
+  "file": "pubmed-esearch-fcgi-415403f5ec349d6d.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-42bfd5ab3ed31ad5": {
+  "file": "pubmed-esearch-fcgi-42bfd5ab3ed31ad5.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"10.1038/s44220-026-00725-2\"[aid] OR \"10.1186/s12888-026-08996-w\"[aid] OR \"10.1038/s41398-026-04610-5\"[aid] OR \"10.1038/s41398-026-04634-x\"[aid] OR \"10.1038/s44220-026-00758-7\"[aid] OR \"10.1038/s4422 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-43c72806218cd729": {
+  "file": "pubmed-esearch-fcgi-43c72806218cd729.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/04/06",
+   "mindate": "2027/03/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-44f0c4803bb3beaf": {
+  "file": "pubmed-esearch-fcgi-44f0c4803bb3beaf.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/26",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-47949359f3014abe": {
+  "file": "pubmed-esearch-fcgi-47949359f3014abe.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/06/05",
+   "mindate": "2027/05/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-480ba06ebafa3833": {
+  "file": "pubmed-esearch-fcgi-480ba06ebafa3833.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/03",
+   "mindate": "2027/09/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-4af9174a6985a33b": {
+  "file": "pubmed-esearch-fcgi-4af9174a6985a33b.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/04/06",
+   "mindate": "2027/03/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-4bc06f0c468e6a91": {
+  "file": "pubmed-esearch-fcgi-4bc06f0c468e6a91.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/26",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-4be39ca6fd20fc9e": {
+  "file": "pubmed-esearch-fcgi-4be39ca6fd20fc9e.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/08/04",
+   "mindate": "2027/07/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-50a0ce097895578d": {
+  "file": "pubmed-esearch-fcgi-50a0ce097895578d.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/06/05",
+   "mindate": "2027/05/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-51a226343cbe5097": {
+  "file": "pubmed-esearch-fcgi-51a226343cbe5097.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/06/05",
+   "mindate": "2027/05/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-534c358a2e15ea6b": {
+  "file": "pubmed-esearch-fcgi-534c358a2e15ea6b.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/03",
+   "mindate": "2027/09/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-537e1b52e2c468ef": {
+  "file": "pubmed-esearch-fcgi-537e1b52e2c468ef.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/02/05",
+   "mindate": "2027/01/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-542e9a1381406495": {
+  "file": "pubmed-esearch-fcgi-542e9a1381406495.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/06/05",
+   "mindate": "2027/05/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-54ea89b5e4810b86": {
+  "file": "pubmed-esearch-fcgi-54ea89b5e4810b86.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/22",
+   "mindate": "2026/10/23",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"2451-9022\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-57a02533fa8bccbb": {
+  "file": "pubmed-esearch-fcgi-57a02533fa8bccbb.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/02/05",
+   "mindate": "2027/01/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-59c3e7002f34c5be": {
+  "file": "pubmed-esearch-fcgi-59c3e7002f34c5be.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/08/04",
+   "mindate": "2027/07/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-59e387cf1e1594eb": {
+  "file": "pubmed-esearch-fcgi-59e387cf1e1594eb.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/03",
+   "mindate": "2027/09/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-5c360d83d4ab8078": {
+  "file": "pubmed-esearch-fcgi-5c360d83d4ab8078.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-5fe79d0e67e97c4b": {
+  "file": "pubmed-esearch-fcgi-5fe79d0e67e97c4b.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/05/06",
+   "mindate": "2027/04/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-60de03f08b682e20": {
+  "file": "pubmed-esearch-fcgi-60de03f08b682e20.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/09/03",
+   "mindate": "2027/08/05",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-62014e5386af7854": {
+  "file": "pubmed-esearch-fcgi-62014e5386af7854.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/21",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-646a2254f3fc88b3": {
+  "file": "pubmed-esearch-fcgi-646a2254f3fc88b3.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/06/05",
+   "mindate": "2027/05/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-65fa5eb4dc21905c": {
+  "file": "pubmed-esearch-fcgi-65fa5eb4dc21905c.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/03",
+   "mindate": "2027/09/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-68cc91cbf6dc6d6e": {
+  "file": "pubmed-esearch-fcgi-68cc91cbf6dc6d6e.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/03",
+   "mindate": "2027/09/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-6a172bd61d410b67": {
+  "file": "pubmed-esearch-fcgi-6a172bd61d410b67.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/07/05",
+   "mindate": "2027/06/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-6b2679962f4c504f": {
+  "file": "pubmed-esearch-fcgi-6b2679962f4c504f.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/11/26",
+   "mindate": "2026/09/27",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"1935-861X\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-6baef76aece74ada": {
+  "file": "pubmed-esearch-fcgi-6baef76aece74ada.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/06",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-6c0035070a5091a3": {
+  "file": "pubmed-esearch-fcgi-6c0035070a5091a3.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/11/24",
+   "mindate": "2026/09/25",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"1935-861X\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-6e61789b38ca3fa6": {
+  "file": "pubmed-esearch-fcgi-6e61789b38ca3fa6.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/09/03",
+   "mindate": "2027/08/05",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-6ffedf6c20edb11b": {
+  "file": "pubmed-esearch-fcgi-6ffedf6c20edb11b.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/07/05",
+   "mindate": "2027/06/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-73527d2a5828a100": {
+  "file": "pubmed-esearch-fcgi-73527d2a5828a100.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/10",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-74e808d14d1f566e": {
+  "file": "pubmed-esearch-fcgi-74e808d14d1f566e.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((1156114[uid] OR 1514872[uid] OR 2684084[uid] OR 3085570[uid] OR 3329873[uid] OR 8039375[uid] OR 8279930[uid] OR 8401595[uid] OR 8598908[uid] OR 9054347[uid] OR 9126741[uid] OR 10327898[uid] OR 10551 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-76256648bf2b2a51": {
+  "file": "pubmed-esearch-fcgi-76256648bf2b2a51.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/03",
+   "mindate": "2027/09/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-79d163a2f0070e58": {
+  "file": "pubmed-esearch-fcgi-79d163a2f0070e58.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/08/04",
+   "mindate": "2027/07/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-7c35ab47c1cf435d": {
+  "file": "pubmed-esearch-fcgi-7c35ab47c1cf435d.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/06/05",
+   "mindate": "2027/05/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-8066b15421a91552": {
+  "file": "pubmed-esearch-fcgi-8066b15421a91552.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/26",
+   "mindate": "2021/12/27",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(43234192[uid] OR \"10.1001/archpsyc.1989.01810110048007\"[aid] OR \"10.1001/jamapsychiatry.2014.1193\"[aid] OR \"10.1016/j.biopsych.2017.11.034\"[aid] OR \"10.1016/j.biopsych.2024.08.015\"[aid] OR \"10.1016/j ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-83302844b704a361": {
+  "file": "pubmed-esearch-fcgi-83302844b704a361.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/09/03",
+   "mindate": "2027/08/05",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-834b3a14eb8eb8fb": {
+  "file": "pubmed-esearch-fcgi-834b3a14eb8eb8fb.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/18",
+   "mindate": "2027/10/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-83a42850e1170fee": {
+  "file": "pubmed-esearch-fcgi-83a42850e1170fee.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/18",
+   "mindate": "2027/10/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-87f20d3a9a65f2f7": {
+  "file": "pubmed-esearch-fcgi-87f20d3a9a65f2f7.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/09/03",
+   "mindate": "2027/08/05",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-89eaadec7589e7bb": {
+  "file": "pubmed-esearch-fcgi-89eaadec7589e7bb.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/03/07",
+   "mindate": "2027/02/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-8c9963d781a9a6bf": {
+  "file": "pubmed-esearch-fcgi-8c9963d781a9a6bf.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/03",
+   "mindate": "2027/09/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-8cd44517bf02e9e5": {
+  "file": "pubmed-esearch-fcgi-8cd44517bf02e9e5.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/22",
+   "mindate": "2026/10/23",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"0006-3223\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-8f5390a538e936b3": {
+  "file": "pubmed-esearch-fcgi-8f5390a538e936b3.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((1156114[uid] OR 1514872[uid] OR 2684084[uid] OR 3085570[uid] OR 3329873[uid] OR 8039375[uid] OR 8279930[uid] OR 8401595[uid] OR 8598908[uid] OR 9054347[uid] OR 9126741[uid] OR 10327898[uid] OR 10551 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-92f22b8a8db0891c": {
+  "file": "pubmed-esearch-fcgi-92f22b8a8db0891c.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/09/03",
+   "mindate": "2027/08/05",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-9590a0e3afa61d38": {
+  "file": "pubmed-esearch-fcgi-9590a0e3afa61d38.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/08/04",
+   "mindate": "2027/07/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-963996052912e722": {
+  "file": "pubmed-esearch-fcgi-963996052912e722.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti]  ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-981cbbd50574816d": {
+  "file": "pubmed-esearch-fcgi-981cbbd50574816d.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/21",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-984505ae0673985d": {
+  "file": "pubmed-esearch-fcgi-984505ae0673985d.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/05/06",
+   "mindate": "2027/04/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-99fce4d6a7ff4753": {
+  "file": "pubmed-esearch-fcgi-99fce4d6a7ff4753.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/08/04",
+   "mindate": "2027/07/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-9a29084d1a655ef6": {
+  "file": "pubmed-esearch-fcgi-9a29084d1a655ef6.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/06",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-9ac13b3fff804335": {
+  "file": "pubmed-esearch-fcgi-9ac13b3fff804335.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"10.1038/s44220-026-00725-2\"[aid] OR \"10.1038/s44220-026-00758-7\"[aid] OR \"10.1186/s12888-026-08996-w\"[aid] OR \"10.1038/s41398-026-04610-5\"[aid] OR \"10.1038/s41398-026-04634-x\"[aid] OR \"10.1038/s4422 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-9c4f7544b463bf48": {
+  "file": "pubmed-esearch-fcgi-9c4f7544b463bf48.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/06",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-9d96d697001c967c": {
+  "file": "pubmed-esearch-fcgi-9d96d697001c967c.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/04/06",
+   "mindate": "2027/03/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-9f4c567475acb799": {
+  "file": "pubmed-esearch-fcgi-9f4c567475acb799.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/05/06",
+   "mindate": "2027/04/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-a53dec5c2153da8d": {
+  "file": "pubmed-esearch-fcgi-a53dec5c2153da8d.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/26",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-a66fd163bc57bbdb": {
+  "file": "pubmed-esearch-fcgi-a66fd163bc57bbdb.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/03",
+   "mindate": "2027/09/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-a89ae018452fafe2": {
+  "file": "pubmed-esearch-fcgi-a89ae018452fafe2.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/03/07",
+   "mindate": "2027/02/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-abc25a4356317a1a": {
+  "file": "pubmed-esearch-fcgi-abc25a4356317a1a.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/02/05",
+   "mindate": "2027/01/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-ac5e6b4e83fcabb8": {
+  "file": "pubmed-esearch-fcgi-ac5e6b4e83fcabb8.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((1156114[uid] OR 1514872[uid] OR 2684084[uid] OR 3085570[uid] OR 3329873[uid] OR 8039375[uid] OR 8279930[uid] OR 8401595[uid] OR 8598908[uid] OR 9054347[uid] OR 9126741[uid] OR 10327898[uid] OR 10551 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-aee520d9c51be629": {
+  "file": "pubmed-esearch-fcgi-aee520d9c51be629.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/03/07",
+   "mindate": "2027/02/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-b2b4d45a22d4fa63": {
+  "file": "pubmed-esearch-fcgi-b2b4d45a22d4fa63.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/02/05",
+   "mindate": "2027/01/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-b33a3715c98e7a02": {
+  "file": "pubmed-esearch-fcgi-b33a3715c98e7a02.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[ ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-b37d45fff60b94b4": {
+  "file": "pubmed-esearch-fcgi-b37d45fff60b94b4.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/18",
+   "mindate": "2027/10/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-b504cd0e68b71ded": {
+  "file": "pubmed-esearch-fcgi-b504cd0e68b71ded.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/26",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-b53fcbc16021a30b": {
+  "file": "pubmed-esearch-fcgi-b53fcbc16021a30b.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/09/26",
+   "mindate": "2026/07/29",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"1935-861X\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-b6e233af6fa62783": {
+  "file": "pubmed-esearch-fcgi-b6e233af6fa62783.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/02/05",
+   "mindate": "2027/01/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-b8233fd67a6b3e63": {
+  "file": "pubmed-esearch-fcgi-b8233fd67a6b3e63.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR ant ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-b82476985999aeb9": {
+  "file": "pubmed-esearch-fcgi-b82476985999aeb9.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/08/04",
+   "mindate": "2027/07/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-b91a162aea4b975e": {
+  "file": "pubmed-esearch-fcgi-b91a162aea4b975e.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/21",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-b9d51191975f6505": {
+  "file": "pubmed-esearch-fcgi-b9d51191975f6505.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/10",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-bc294a806ecfead8": {
+  "file": "pubmed-esearch-fcgi-bc294a806ecfead8.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/09/24",
+   "mindate": "2026/07/27",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"1935-861X\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-bcb9fdbc435a0a03": {
+  "file": "pubmed-esearch-fcgi-bcb9fdbc435a0a03.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/09/03",
+   "mindate": "2027/08/05",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-bde0f0e05aa4c990": {
+  "file": "pubmed-esearch-fcgi-bde0f0e05aa4c990.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR  ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-be4a5dfe8657a2ef": {
+  "file": "pubmed-esearch-fcgi-be4a5dfe8657a2ef.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/03/07",
+   "mindate": "2027/02/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-bf3adfbfbf57fb09": {
+  "file": "pubmed-esearch-fcgi-bf3adfbfbf57fb09.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"10.1038/s44220-026-00725-2\"[aid] OR \"10.1038/s44220-026-00758-7\"[aid] OR \"10.1038/s41398-026-04610-5\"[aid] OR \"10.1186/s12888-026-08996-w\"[aid] OR \"10.1038/s44220-026-00767-6\"[aid] OR \"10.1038/s4422 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-bfec098599774203": {
+  "file": "pubmed-esearch-fcgi-bfec098599774203.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/18",
+   "mindate": "2027/10/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-c26b55b88969a705": {
+  "file": "pubmed-esearch-fcgi-c26b55b88969a705.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/09/24",
+   "mindate": "2026/07/27",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"2451-9022\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-c32b248e92274413": {
+  "file": "pubmed-esearch-fcgi-c32b248e92274413.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"10.1038/s44220-026-00725-2\"[aid] OR \"10.1038/s44220-026-00758-7\"[aid] OR \"10.1038/s41398-026-04610-5\"[aid] OR \"10.1186/s12888-026-08996-w\"[aid] OR \"10.1038/s44220-026-00767-6\"[aid] OR \"10.1038/s4422 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-c44b7f0d188d626f": {
+  "file": "pubmed-esearch-fcgi-c44b7f0d188d626f.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/26",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-cd0e39065b2f72bd": {
+  "file": "pubmed-esearch-fcgi-cd0e39065b2f72bd.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/07/05",
+   "mindate": "2027/06/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-ceecb0226f6920a0": {
+  "file": "pubmed-esearch-fcgi-ceecb0226f6920a0.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/07/05",
+   "mindate": "2027/06/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-cf4337b3381cc51a": {
+  "file": "pubmed-esearch-fcgi-cf4337b3381cc51a.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/08/04",
+   "mindate": "2027/07/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-cf70132e9f6e6e91": {
+  "file": "pubmed-esearch-fcgi-cf70132e9f6e6e91.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"intervention ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-d1575395a12b6a10": {
+  "file": "pubmed-esearch-fcgi-d1575395a12b6a10.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/10",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-d162a9b4c2749176": {
+  "file": "pubmed-esearch-fcgi-d162a9b4c2749176.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-d25137dec4776dcf": {
+  "file": "pubmed-esearch-fcgi-d25137dec4776dcf.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/21",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-d29b0bb141ee99c7": {
+  "file": "pubmed-esearch-fcgi-d29b0bb141ee99c7.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/21",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-d34e8cef214e2192": {
+  "file": "pubmed-esearch-fcgi-d34e8cef214e2192.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"10.1038/s44220-026-00725-2\"[aid] OR \"10.1038/s44220-026-00758-7\"[aid] OR \"10.1186/s12888-026-08996-w\"[aid] OR \"10.1038/s41398-026-04610-5\"[aid] OR \"10.1038/s41398-026-04634-x\"[aid] OR \"10.1038/s4422 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-d5279d4bab924592": {
+  "file": "pubmed-esearch-fcgi-d5279d4bab924592.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/05/06",
+   "mindate": "2027/04/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-d5783fa505fb0772": {
+  "file": "pubmed-esearch-fcgi-d5783fa505fb0772.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/07/05",
+   "mindate": "2027/06/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-d73516956369f0bf": {
+  "file": "pubmed-esearch-fcgi-d73516956369f0bf.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/11/26",
+   "mindate": "2026/09/27",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"2451-9022\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-d7cbf3547edfcc0d": {
+  "file": "pubmed-esearch-fcgi-d7cbf3547edfcc0d.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/21",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-d95fe173638aa633": {
+  "file": "pubmed-esearch-fcgi-d95fe173638aa633.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/26",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-dbe53c2ef071fbbe": {
+  "file": "pubmed-esearch-fcgi-dbe53c2ef071fbbe.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/03/07",
+   "mindate": "2027/02/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-dd83e434c20df3fc": {
+  "file": "pubmed-esearch-fcgi-dd83e434c20df3fc.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/10",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR p ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-e0bbb6e192760802": {
+  "file": "pubmed-esearch-fcgi-e0bbb6e192760802.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/10/22",
+   "mindate": "2026/08/24",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"1935-861X\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-e36e7bccbc899402": {
+  "file": "pubmed-esearch-fcgi-e36e7bccbc899402.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/09/03",
+   "mindate": "2027/08/05",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-e4291133299e350a": {
+  "file": "pubmed-esearch-fcgi-e4291133299e350a.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/06",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-e6e9ded0511d644f": {
+  "file": "pubmed-esearch-fcgi-e6e9ded0511d644f.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-e8c3eede23086775": {
+  "file": "pubmed-esearch-fcgi-e8c3eede23086775.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/06",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-e8d3f3c923884a43": {
+  "file": "pubmed-esearch-fcgi-e8d3f3c923884a43.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventiona ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-eb3b33c0d0c49688": {
+  "file": "pubmed-esearch-fcgi-eb3b33c0d0c49688.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((1156114[uid] OR 1514872[uid] OR 2684084[uid] OR 3085570[uid] OR 3329873[uid] OR 8039375[uid] OR 8279930[uid] OR 8401595[uid] OR 8598908[uid] OR 9054347[uid] OR 9126741[uid] OR 10327898[uid] OR 10551 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-eb93a61a76b1c889": {
+  "file": "pubmed-esearch-fcgi-eb93a61a76b1c889.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"10.1038/s44220-026-00725-2\"[aid] OR \"10.1038/s44220-026-00758-7\"[aid] OR \"10.1186/s12888-026-08996-w\"[aid] OR \"10.64898/2026.12.18.26370924\"[aid] OR \"10.1038/s41398-026-04610-5\"[aid] OR \"10.1038/s41 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-ec96e07ce2ad1945": {
+  "file": "pubmed-esearch-fcgi-ec96e07ce2ad1945.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((1156114[uid] OR 1514872[uid] OR 2684084[uid] OR 3085570[uid] OR 3329873[uid] OR 8039375[uid] OR 8279930[uid] OR 8401595[uid] OR 8598908[uid] OR 9054347[uid] OR 9126741[uid] OR 10327898[uid] OR 10551 ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-f015f76d92c22899": {
+  "file": "pubmed-esearch-fcgi-f015f76d92c22899.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/18",
+   "mindate": "2027/10/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-f20805a9202ffcfb": {
+  "file": "pubmed-esearch-fcgi-f20805a9202ffcfb.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/09/03",
+   "mindate": "2027/08/05",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-f33c574cb56c07ef": {
+  "file": "pubmed-esearch-fcgi-f33c574cb56c07ef.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/24",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR anti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-f420f3203c9edcdb": {
+  "file": "pubmed-esearch-fcgi-f420f3203c9edcdb.json",
+  "params": {
+   "db": "pubmed",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab]  ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-f6fa8473768e3192": {
+  "file": "pubmed-esearch-fcgi-f6fa8473768e3192.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/10/18",
+   "mindate": "2027/10/04",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[t ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-f7e59e490bd91243": {
+  "file": "pubmed-esearch-fcgi-f7e59e490bd91243.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/07/05",
+   "mindate": "2027/06/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-f8d591297174bbc2": {
+  "file": "pubmed-esearch-fcgi-f8d591297174bbc2.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/04/06",
+   "mindate": "2027/03/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-f90257b4e7ce6357": {
+  "file": "pubmed-esearch-fcgi-f90257b4e7ce6357.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/12/22",
+   "mindate": "2026/10/23",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"1935-861X\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-f938f373f465d196": {
+  "file": "pubmed-esearch-fcgi-f938f373f465d196.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/07/05",
+   "mindate": "2027/06/06",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[ti ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-fb734eef35861ec0": {
+  "file": "pubmed-esearch-fcgi-fb734eef35861ec0.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/01/21",
+   "mindate": "2026/12/08",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-fc24441eecdba8ce": {
+  "file": "pubmed-esearch-fcgi-fc24441eecdba8ce.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2027/02/05",
+   "mindate": "2027/01/07",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "((\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] O ... (cut short)"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "pubmed-esearch-fcgi-fd5e1a6c36d542d5": {
+  "file": "pubmed-esearch-fcgi-fd5e1a6c36d542d5.json",
+  "params": {
+   "datetype": "crdt",
+   "db": "pubmed",
+   "maxdate": "2026/11/24",
+   "mindate": "2026/09/25",
+   "retmax": "9999",
+   "retmode": "json",
+   "term": "(\"0006-3223\"[is])"
+  },
+  "post": true,
+  "source": "pubmed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+ },
+ "trials-studies-24bfc704f765da1a": {
+  "file": "trials-studies-24bfc704f765da1a.json",
+  "params": {
+   "fields": "NCTId,BriefTitle,OverallStatus,WhyStopped,Condition,InterventionName,Phase,EnrollmentCount,StudyFirstPostDate,LastUpdatePostDate,ResultsFirstPostDate,PrimaryCompletionDate,LeadSponsorName,LocationCoun ... (cut short)",
+   "filter.ids": "NCT04004169|NCT05623306|NCT06096207|NCT06347978|NCT06660225|NCT07214467|NCT07783906"
+  },
+  "post": false,
+  "source": "trials",
+  "url": "https://clinicaltrials.gov/api/v2/studies?format=json&countTotal=true&pageSize=1000"
+ },
+ "trials-studies-aaaff6b03dfbec2e": {
+  "file": "trials-studies-aaaff6b03dfbec2e.json",
+  "params": {
+   "fields": "NCTId,BriefTitle,OverallStatus,WhyStopped,Condition,InterventionName,Phase,EnrollmentCount,StudyFirstPostDate,LastUpdatePostDate,ResultsFirstPostDate,PrimaryCompletionDate,LeadSponsorName,LocationCoun ... (cut short)",
+   "filter.overallStatus": "RECRUITING|NOT_YET_RECRUITING|ENROLLING_BY_INVITATION|ACTIVE_NOT_RECRUITING",
+   "query.cond": "(((\"obsessive-compulsive\" OR OCD) NOT osteochondritis) OR \"body dysmorphic\" OR trichotillomania OR excoriation OR \"hoarding disorder\" OR \"Tourette\") OR (\"substance use disorder\" OR \"substance-related  ... (cut short)",
+   "query.intr": "\"deep brain stimulation\" OR DBS OR \"transcranial magnetic stimulation\" OR rTMS OR TMS OR \"theta burst\" OR \"focused ultrasound\" OR \"transcranial ultrasound\" OR \"ultrasound neuromodulation\" OR \"responsi ... (cut short)"
+  },
+  "post": false,
+  "source": "trials",
+  "url": "https://clinicaltrials.gov/api/v2/studies?format=json&countTotal=true&pageSize=1000"
+ }
+}

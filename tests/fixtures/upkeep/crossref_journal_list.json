@@ -1,0 +1,84 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "next-cursor": "MTc5MTE5MjMzNDAwMCwxMC4xMDE2JTJGai5icHNjLjIwMjYuMDguMDA4",
+  "total-results": 10,
+  "items": [
+   {
+    "DOI": "10.1016/j.bpsc.2026.09.012",
+    "title": [
+     "Electronic Health Record\u2013Based Machine Learning for Psychiatric Outcomes in Youth and Young Adults: Challenges and Opportunities"
+    ],
+    "created": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       1
+      ]
+     ],
+     "date-time": "2026-10-01T15:55:23Z",
+     "timestamp": 1790870123000
+    }
+   },
+   {
+    "DOI": "10.1016/j.bpsc.2026.08.005",
+    "title": [
+     "The Adaptive Side of Avoidance: Implications for Safety Learning and Exposure Therapy"
+    ],
+    "created": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       5
+      ]
+     ],
+     "date-time": "2026-10-05T09:25:34Z",
+     "timestamp": 1791192334000
+    }
+   },
+   {
+    "DOI": "10.1016/j.bpsc.2026.08.006",
+    "title": [
+     "Calibrating the Maternal Brain: From Individual Differences to Systems-Level Interventions"
+    ],
+    "created": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       5
+      ]
+     ],
+     "date-time": "2026-10-05T09:25:34Z",
+     "timestamp": 1791192334000
+    }
+   },
+   {
+    "DOI": "10.1016/j.bpsc.2026.08.008",
+    "title": [
+     "The Interplay Between Brain Development, Synapses, and Genetic Risk in Schizophrenia: New In Vivo Imaging Evidence Tests the Synaptic Hypothesis"
+    ],
+    "created": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       5
+      ]
+     ],
+     "date-time": "2026-10-05T09:25:34Z",
+     "timestamp": 1791192334000
+    }
+   }
+  ],
+  "items-per-page": 4,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

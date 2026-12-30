@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- The security rules of the page. They must stay the first thing after the line above.
+     Scripts and styles come only from this site, never from the page text itself. The page may
+     talk to GitHub (the private backup), PubMed and Crossref, and to a stand-in on this same
+     computer when the backup is being tested. Scripts may be added only through the one rule
+     named "desk-data" in js/core.js, which lets through the files in data/ and nothing else. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://eutils.ncbi.nlm.nih.gov https://api.crossref.org http://localhost:* http://127.0.0.1:*; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types desk-data">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Reading Desk</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/desk.css">
+<link rel="stylesheet" href="css/lists.css">
+<link rel="stylesheet" href="css/classics.css">
+<link rel="stylesheet" href="css/kept.css">
+</head>
+<body>
+<a class="skip" id="skip" href="#today">Skip to the papers</a>
+<header><div class="wrap">
+ <h1 id="date">Reading Desk</h1>
+ <p class="status" id="status"></p>
+ <nav aria-label="Pages"><a href="#today" data-nav="today">Today</a><a href="#week" data-nav="week">This week</a><a href="#classics" data-nav="classics">Classics</a><a href="#kept" data-nav="kept">Kept</a><a href="#search" data-nav="search">Search</a></nav>
+</div></header>
+<p id="trouble" class="wrap trouble" role="alert" hidden></p>
+<main id="main" class="wrap" tabindex="-1"><p class="wait">Loading… If nothing appears, reload the page.</p></main>
+<footer><div class="wrap">
+ <p><a href="#how" data-nav="how">How it works</a></p>
+</div></footer>
+<p id="say" class="sr" role="status" aria-live="polite"></p>
+<noscript><p class="wrap">This page needs JavaScript to show the papers.</p></noscript>
+<!-- The order matters: core first, then what the page remembers, then the choosing rules, the card, and one file a screen. -->
+<script src="js/core.js"></script>
+<script src="js/store.js"></script>
+<script src="js/sync.js"></script>
+<script src="js/pick.js"></script>
+<script src="js/card.js"></script>
+<script src="js/today.js"></script>
+<script src="js/week.js"></script>
+<script src="js/classics.js"></script>
+<script src="js/kept.js"></script>
+<script src="js/search.js"></script>
+<script src="js/how.js"></script>
+</body>
+</html>

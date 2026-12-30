@@ -1,0 +1,63 @@
+{
+ "messages": [
+  {
+   "status": "ok",
+   "category": "psychiatry and clinical psychology",
+   "interval": "2026-12-16:2026-12-30",
+   "cursor": "4",
+   "count": 3,
+   "count_new_papers": "2",
+   "total": "7"
+  }
+ ],
+ "collection": [
+  {
+   "title": "Methylphenidate Effects on Alcohol Craving in Comorbid Alcohol Use and Attention-Deficit/Hyperactivity Disorders: A Randomized Controlled Experiment with Resting-State fMRI-EEG",
+   "authors": "Yu, C.-C.; Aloumanis, J.; Duenas-Pincay, L. D.; De Faria, L.; Nixon, S. J.; Elton, A.",
+   "author_corresponding": "",
+   "author_corresponding_institution": "",
+   "doi": "10.64898/2026.12.11.26370265",
+   "date": "2026-12-20",
+   "version": "3",
+   "type": "PUBLISHAHEADOFPRINT",
+   "license": "cc_by",
+   "category": "psychiatry and clinical psychology",
+   "jatsxml": "https://www.medrxiv.org/content/early/2026/12/20/2026.12.11.26370265.source.xml",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "published": "NA",
+   "server": "medRxiv"
+  },
+  {
+   "title": "Stanford neuromodulation therapy decouples subgenual cortex from the default mode network: evidence from a randomized controlled trial in treatment-resistant depression",
+   "authors": "Pines, A. R.; Han, H.; Coetzee, J. P.; Kozyr, L.; Descalco, N.; Jones, R. C.; Geoly, A. D.; Feng, N.; Gajawelli, N.; Borgmann, L.; Kaloiani, I.; Kim, B.; Makarewycz, E. C.; Chaiken, A.; Johnson, N. D.; Espil, F. M.; Sahlem, G. L.; Mitra, A.; Kratter, I. H.; Ehrie, J.; Spiegel, D.; Saggar, M.; Rolle, C. E.; Austelle, C. W.",
+   "author_corresponding": "",
+   "author_corresponding_institution": "",
+   "doi": "10.64898/2026.12.18.26370924",
+   "date": "2026-12-21",
+   "version": "1",
+   "type": "PUBLISHAHEADOFPRINT",
+   "license": "cc_no",
+   "category": "psychiatry and clinical psychology",
+   "jatsxml": "https://www.medrxiv.org/content/early/2026/12/21/2026.12.18.26370924.source.xml",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "published": "NA",
+   "server": "medRxiv"
+  },
+  {
+   "title": "P300 amplitude and response to vagus nerve stimulation in difficult-to-treat depression: an event-related potential study",
+   "authors": "Gruell, N.; Gramer, A.; Treiber, M.; Tesar-Boehm, B.; Ludwig, M.; Erhart, F.; Novak, K.; Roessler, K.; Deng, Z.-D.; Willinger, U.; Kraus, C.; Deckert, M.",
+   "author_corresponding": "",
+   "author_corresponding_institution": "",
+   "doi": "10.64898/2026.12.18.26370894",
+   "date": "2026-12-21",
+   "version": "1",
+   "type": "PUBLISHAHEADOFPRINT",
+   "license": "cc_by",
+   "category": "psychiatry and clinical psychology",
+   "jatsxml": "https://www.medrxiv.org/content/early/2026/12/21/2026.12.18.26370894.source.xml",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "published": "NA",
+   "server": "medRxiv"
+  }
+ ]
+}

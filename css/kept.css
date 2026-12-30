@@ -1,0 +1,164 @@
+/* Reading Desk: kept.css
+ *
+ * The Kept screen (js/kept.js): the kept papers, the exports, the copies and the backup.
+ * Everything is inside one box with the class "kept".
+ *
+ * Colours are the page's own (desk.css names them --ink, --mute, --rule, --link, --btn,
+ * --btnline). The same values stand behind them here, light and dark, so that this screen
+ * stays readable if one of those names ever changes. Buttons, links that act as buttons and
+ * boxes to type in are at least 44 px high; text to type is 16 px, so that a phone does not zoom.
+ */
+
+:root {
+  --kp-ink: #1d1c1a;
+  --kp-mute: #5e5a53;
+  --kp-rule: #e2ded5;
+  --kp-link: #0f5b66;
+  --kp-btn: #fff;
+  --kp-btnline: #c8c2b6;
+  --kp-warn: #8a2c12;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --kp-ink: #ebe7df;
+    --kp-mute: #a8a297;
+    --kp-rule: #35322d;
+    --kp-link: #86c8d0;
+    --kp-btn: #211f1c;
+    --kp-btnline: #4b473f;
+    --kp-warn: #f0a98f;
+  }
+}
+/* The page can be told which look to use ("?theme=dark" in the address, for tests). */
+:root[data-theme="light"] {
+  --kp-ink: #1d1c1a;
+  --kp-mute: #5e5a53;
+  --kp-rule: #e2ded5;
+  --kp-link: #0f5b66;
+  --kp-btn: #fff;
+  --kp-btnline: #c8c2b6;
+  --kp-warn: #8a2c12;
+}
+:root[data-theme="dark"] {
+  --kp-ink: #ebe7df;
+  --kp-mute: #a8a297;
+  --kp-rule: #35322d;
+  --kp-link: #86c8d0;
+  --kp-btn: #211f1c;
+  --kp-btnline: #4b473f;
+  --kp-warn: #f0a98f;
+}
+
+/* ------------------------------------------------------------ the box */
+
+.kept {
+  grid-column: 1 / -1;            /* if the page lays main out in columns, this screen takes them all */
+  max-width: 760px;
+  padding: 18px 0 8px;
+  color: var(--ink, var(--kp-ink));
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.kept [hidden] { display: none !important; }
+/* :where() gives these plain rules no weight, so that a card opened inside this screen
+   looks as it does on Today. */
+:where(.kept) a { color: var(--link, var(--kp-link)); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+:where(.kept) p { margin: 8px 0 0; max-width: 72ch; }
+.kept :focus-visible { outline: 2px solid var(--link, var(--kp-link)); outline-offset: 2px; }
+.kept h2[tabindex="-1"]:focus, .kept h3[tabindex="-1"]:focus { outline: none; }
+.kept sup, .kept sub { line-height: 0; }
+
+.kept-h { margin: 0; font: 600 21px/1.3 ui-serif, "New York", Georgia, serif; }
+.kept-sub { margin: 26px 0 0; padding-top: 14px; border-top: 1px solid var(--rule, var(--kp-rule));
+  font: 600 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.kept-sub a { display: inline-flex; align-items: center; min-height: 44px; }
+.kept .kept-q { margin: 0; color: var(--mute, var(--kp-mute)); font-size: 14px; }
+.kept .kept-quiet, .kept-quiet { color: var(--mute, var(--kp-mute)); font-size: 14px; }
+.kept .kept-lead { font-weight: 600; }
+
+/* text for screen readers only: it names the paper a control belongs to */
+.kept-hide { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+
+/* ------------------------------------------------------------ what is true about the backup */
+
+.kept .kept-status { margin: 4px 0 0; font-weight: 600; }
+.kept .kept-problem { color: var(--kp-warn); font-weight: 600; }
+.kept .kept-problem:empty, .kept .kept-said:empty { display: none; }
+.kept .kept-said { font-size: 15px; }
+.kept .kept-flag { flex: 1 1 100%; margin: 0; color: var(--kp-warn); font-weight: 600; font-size: 15px; }
+.kept .kept-empty { margin-top: 18px; }
+.kept .kept-half { font-weight: 600; }
+
+/* ------------------------------------------------------------ buttons, links and boxes */
+
+.kept .kept-act { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 10px 0 0; max-width: none; }
+.kept-button {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px;
+  border: 1px solid var(--btnline, var(--kp-btnline)); border-radius: 7px;
+  background: var(--btn, var(--kp-btn)); color: var(--ink, var(--kp-ink));
+  font: 500 15px system-ui, -apple-system, "Segoe UI", sans-serif; cursor: pointer;
+}
+.kept-button:hover { border-color: var(--ink, var(--kp-ink)); }
+.kept-button:disabled { color: var(--mute, var(--kp-mute)); cursor: default; }
+/* a quieter button, which reads as a link */
+.kept-quietbtn, .kept-link {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; border: 0; background: none;
+  color: var(--link, var(--kp-link)); font: 15px system-ui, -apple-system, "Segoe UI", sans-serif; cursor: pointer;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+}
+.kept-input, .kept-select {
+  min-width: 0; min-height: 44px; padding: 0 12px;
+  border: 1px solid var(--btnline, var(--kp-btnline)); border-radius: 7px;
+  background: var(--btn, var(--kp-btn)); color: var(--ink, var(--kp-ink));
+  font: 16px/1.3 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.kept-input { flex: 1 1 220px; }
+/* the box for the key shows dots, not the key (where the browser can do that) */
+.kept-secret { -webkit-text-security: disc; }
+.kept-select { max-width: 100%; }
+.kept-lab { font-size: 15px; font-weight: 600; }
+.kept-linerow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 4px; }
+.kept-file { max-width: 100%; min-height: 44px; font: 15px system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink, var(--kp-ink)); }
+.kept .kept-importrow { margin-top: 14px; }
+.kept-copy { display: block; width: 100%; margin: 10px 0; padding: 8px 10px;
+  border: 1px solid var(--btnline, var(--kp-btnline)); border-radius: 7px;
+  background: var(--btn, var(--kp-btn)); color: var(--ink, var(--kp-ink));
+  font: 14px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+/* ------------------------------------------------------------ the papers */
+
+.kept-bar { margin-top: 6px; }
+.kept-list { list-style: none; margin: 4px 0 0; padding: 0; }
+.kept-list > li { padding: 10px 0 8px; border-bottom: 1px solid var(--rule, var(--kp-rule)); font-size: 15px; line-height: 1.38; }
+.kept-list > li:last-child { border-bottom: 0; }
+.kept-list > li > small, .kept-list small { color: var(--mute, var(--kp-mute)); font-size: 13.5px; }
+.kept-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 16px; margin-top: 2px; }
+.kept-pick { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; cursor: pointer; }
+.kept-tick { width: 20px; height: 20px; margin: 0; accent-color: var(--link, var(--kp-link)); }
+.kept-field { display: flex; flex: 1 1 280px; align-items: center; gap: 4px 8px; min-width: 0; max-width: 460px; }
+.kept-field .kept-lab { font-weight: 400; color: var(--mute, var(--kp-mute)); }
+.kept-field .kept-select { flex: 1 1 auto; width: 0; }
+.kept-line { flex: 1 1 100%; }
+.kept-line:empty { display: none; }
+.kept .kept-cite { margin: 0; }
+.kept-gone { color: var(--mute, var(--kp-mute)); }
+.kept-removed { margin-top: 22px; font-size: 15px; }
+.kept-removed > summary, .kept-where > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--link, var(--kp-link)); }
+.kept-removed > summary::before, .kept-where > summary::before { content: "+"; display: inline-block; width: 1em; }
+.kept-removed[open] > summary::before, .kept-where[open] > summary::before { content: "\2212"; }
+.kept-removed > summary::-webkit-details-marker, .kept-where > summary::-webkit-details-marker { display: none; }
+
+/* ------------------------------------------------------------ the backup */
+
+.kept-steps { margin: 10px 0 0; padding-left: 22px; max-width: 72ch; }
+.kept-steps > li { margin: 8px 0 0; }
+.kept-steps a { display: inline-flex; align-items: center; min-height: 44px; }
+.kept-where { margin-top: 8px; font-size: 15px; }
+
+@media (max-width: 600px) {
+  .kept-h { font-size: 19px; }
+  .kept-field { flex-basis: 100%; max-width: none; }
+}
+
+@media print {
+  .kept-act, .kept-tools, .kept-backup, .kept-copies, .kept-bar, .kept-statusbox { display: none; }
+}

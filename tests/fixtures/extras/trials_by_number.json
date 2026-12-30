@@ -1,0 +1,303 @@
+{
+ "totalCount": 4,
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT02506127",
+     "briefTitle": "Intermittent Theta Burst Stimulation for MDD"
+    },
+    "statusModule": {
+     "overallStatus": "SUSPENDED",
+     "whyStopped": "Protocol discontinued for futility",
+     "primaryCompletionDateStruct": {
+      "date": "2027-12-08"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2015-07-22"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-10-16"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Invented sponsor for the tests"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Major Depressive Disorder"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "NA"
+     ],
+     "enrollmentInfo": {
+      "count": 30
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Neuronetics XPLOR system"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06963476",
+     "briefTitle": "rTMS as Add on Treatment for Substance Use Disorders"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "primaryCompletionDateStruct": {
+      "date": "2025-11-24"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2025-05-09"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2026-12-21"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-12-21"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Invented sponsor for the tests"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Opioid Use",
+      "Alcohol Use Disorder"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "NA"
+     ],
+     "enrollmentInfo": {
+      "count": 43
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "repetitive transcranial magnetic stimulation (rTMS) for AUD"
+      },
+      {
+       "name": "repetitive transcranial magnetic stimulation (rTMS) for OUD"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06423430",
+     "briefTitle": "Treatment ResistAnt Depression Subcallosal CingulatE Network DBS (TRANSCEND)"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "primaryCompletionDateStruct": {
+      "date": "2027-04"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2024-05-21"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-12-07"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Invented sponsor for the tests"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Treatment Resistant Depression"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "NA"
+     ],
+     "enrollmentInfo": {
+      "count": 100
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "Sham-stimulation"
+      },
+      {
+       "name": "Active-stimulation"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      },
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06485687",
+     "briefTitle": "Low Intensity Focused Ultrasound for Binge Eating Disorder"
+    },
+    "statusModule": {
+     "overallStatus": "TERMINATED",
+     "whyStopped": "poor accrual,",
+     "primaryCompletionDateStruct": {
+      "date": "2026-09-30"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2024-07-03"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-11-17"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Invented sponsor for the tests"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Binge-Eating Disorder"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "NA"
+     ],
+     "enrollmentInfo": {
+      "count": 4
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "name": "LIFU Neuromodulation"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

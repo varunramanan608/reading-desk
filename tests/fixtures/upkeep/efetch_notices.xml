@@ -1,0 +1,304 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PubmedArticleSet>
+<PubmedArticleSet>
+ <PubmedArticle>
+  <MedlineCitation Status="MEDLINE" Owner="NLM" IndexingMethod="Manual">
+   <PMID Version="1">25054836</PMID>
+   <Article PubModel="Print">
+    <Journal>
+     <ISSN IssnType="Electronic">2168-6238</ISSN>
+     <JournalIssue CitedMedium="Internet">
+      <Volume>71</Volume>
+      <Issue>9</Issue>
+      <PubDate>
+       <Year>2014</Year>
+       <Month>Sep</Month>
+      </PubDate>
+     </JournalIssue>
+     <Title>JAMA psychiatry</Title>
+     <ISOAbbreviation>JAMA Psychiatry</ISOAbbreviation>
+    </Journal>
+    <ArticleTitle>Gamma ventral capsulotomy for obsessive-compulsive disorder: a randomized clinical trial.</ArticleTitle>
+    <Pagination>
+     <StartPage>1066</StartPage>
+     <EndPage>1076</EndPage>
+     <MedlinePgn>1066-76</MedlinePgn>
+    </Pagination>
+    <ELocationID EIdType="doi" ValidYN="Y">10.1001/jamapsychiatry.2014.1193</ELocationID>
+    <Abstract>
+     <AbstractText>Invented text. The abstract is not kept in this repository.</AbstractText>
+    </Abstract>
+    <AuthorList CompleteYN="Y">
+     <Author ValidYN="Y">
+      <LastName>Lopes</LastName>
+      <ForeName>Antonio C</ForeName>
+      <Initials>AC</Initials>
+     </Author>
+     <Author ValidYN="Y">
+      <LastName>Greenberg</LastName>
+      <ForeName>Benjamin D</ForeName>
+      <Initials>BD</Initials>
+     </Author>
+    </AuthorList>
+    <Language>eng</Language>
+    <PublicationTypeList>
+     <PublicationType UI="D016428">Journal Article</PublicationType>
+     <PublicationType UI="D016449">Randomized Controlled Trial</PublicationType>
+     <PublicationType UI="D013485">Research Support, Non-U.S. Gov't</PublicationType>
+    </PublicationTypeList>
+   </Article>
+   <MedlineJournalInfo>
+    <Country>United States</Country>
+    <MedlineTA>JAMA Psychiatry</MedlineTA>
+    <NlmUniqueID>101589550</NlmUniqueID>
+    <ISSNLinking>2168-622X</ISSNLinking>
+   </MedlineJournalInfo>
+   <CommentsCorrectionsList>
+    <CommentsCorrections RefType="CommentIn">
+     <RefSource>JAMA Psychiatry. 2015 Dec;72(12):1257-8. doi: 10.1001/jamapsychiatry.2015.0667.</RefSource>
+     <PMID Version="1">26509487</PMID>
+    </CommentsCorrections>
+    <CommentsCorrections RefType="RetractedandRepublishedIn">
+     <RefSource>JAMA Psychiatry. 2015 Dec;72(12):1258. doi: 10.1001/jamapsychiatry.2015.0673.</RefSource>
+     <PMID Version="1">26509602</PMID>
+    </CommentsCorrections>
+   </CommentsCorrectionsList>
+  </MedlineCitation>
+  <PubmedData>
+   <History>
+    <PubMedPubDate PubStatus="entrez">
+     <Year>2014</Year>
+     <Month>7</Month>
+     <Day>24</Day>
+     <Hour>6</Hour>
+     <Minute>0</Minute>
+    </PubMedPubDate>
+    <PubMedPubDate PubStatus="pubmed">
+     <Year>2014</Year>
+     <Month>7</Month>
+     <Day>24</Day>
+     <Hour>6</Hour>
+     <Minute>0</Minute>
+    </PubMedPubDate>
+    <PubMedPubDate PubStatus="medline">
+     <Year>2015</Year>
+     <Month>2</Month>
+     <Day>11</Day>
+     <Hour>6</Hour>
+     <Minute>0</Minute>
+    </PubMedPubDate>
+   </History>
+   <PublicationStatus>ppublish</PublicationStatus>
+   <ArticleIdList>
+    <ArticleId IdType="pubmed">25054836</ArticleId>
+    <ArticleId IdType="doi">10.1001/jamapsychiatry.2014.1193</ArticleId>
+    <ArticleId IdType="pii">1890092</ArticleId>
+   </ArticleIdList>
+  </PubmedData>
+ </PubmedArticle>
+ <PubmedArticle>
+  <MedlineCitation Status="MEDLINE" Owner="NLM" IndexingMethod="Manual">
+   <PMID Version="1">16541076</PMID>
+   <Article PubModel="Print">
+    <Journal>
+     <ISSN IssnType="Electronic">1476-4687</ISSN>
+     <JournalIssue CitedMedium="Internet">
+      <Volume>440</Volume>
+      <Issue>7082</Issue>
+      <PubDate>
+       <Year>2006</Year>
+       <Month>Mar</Month>
+       <Day>16</Day>
+      </PubDate>
+     </JournalIssue>
+     <Title>Nature</Title>
+     <ISOAbbreviation>Nature</ISOAbbreviation>
+    </Journal>
+    <ArticleTitle>A specific amyloid-beta protein assembly in the brain impairs memory.</ArticleTitle>
+    <Pagination>
+     <StartPage>352</StartPage>
+     <EndPage>357</EndPage>
+     <MedlinePgn>352-7</MedlinePgn>
+    </Pagination>
+    <Abstract>
+     <AbstractText>Invented text. The abstract is not kept in this repository.</AbstractText>
+    </Abstract>
+    <AuthorList CompleteYN="Y">
+     <Author ValidYN="Y">
+      <LastName>Lesné</LastName>
+      <ForeName>Sylvain</ForeName>
+      <Initials>S</Initials>
+     </Author>
+     <Author ValidYN="Y">
+      <LastName>Koh</LastName>
+      <ForeName>Ming Teng</ForeName>
+      <Initials>MT</Initials>
+     </Author>
+    </AuthorList>
+    <Language>eng</Language>
+    <PublicationTypeList>
+     <PublicationType UI="D016428">Journal Article</PublicationType>
+     <PublicationType UI="D052061">Research Support, N.I.H., Extramural</PublicationType>
+     <PublicationType UI="D016441">Retracted Publication</PublicationType>
+    </PublicationTypeList>
+   </Article>
+   <MedlineJournalInfo>
+    <Country>England</Country>
+    <MedlineTA>Nature</MedlineTA>
+    <NlmUniqueID>0410462</NlmUniqueID>
+    <ISSNLinking>0028-0836</ISSNLinking>
+   </MedlineJournalInfo>
+   <CommentsCorrectionsList>
+    <CommentsCorrections RefType="RetractionIn">
+     <RefSource>Nature. 2006 Mar 16;440(7082):284-5. doi: 10.1038/440284a.</RefSource>
+     <PMID Version="1">16541054</PMID>
+    </CommentsCorrections>
+    <CommentsCorrections RefType="RetractionIn">
+     <RefSource>Nature. 2024 Jul;631(8019):240. doi: 10.1038/s41586-024-07691-8.</RefSource>
+     <PMID Version="1">38914864</PMID>
+    </CommentsCorrections>
+   </CommentsCorrectionsList>
+  </MedlineCitation>
+  <PubmedData>
+   <History>
+    <PubMedPubDate PubStatus="received">
+     <Year>2005</Year>
+     <Month>11</Month>
+     <Day>23</Day>
+    </PubMedPubDate>
+    <PubMedPubDate PubStatus="accepted">
+     <Year>2005</Year>
+     <Month>12</Month>
+     <Day>13</Day>
+    </PubMedPubDate>
+    <PubMedPubDate PubStatus="pubmed">
+     <Year>2006</Year>
+     <Month>3</Month>
+     <Day>17</Day>
+     <Hour>9</Hour>
+     <Minute>0</Minute>
+    </PubMedPubDate>
+    <PubMedPubDate PubStatus="medline">
+     <Year>2006</Year>
+     <Month>4</Month>
+     <Day>12</Day>
+     <Hour>9</Hour>
+     <Minute>0</Minute>
+    </PubMedPubDate>
+    <PubMedPubDate PubStatus="entrez">
+     <Year>2006</Year>
+     <Month>3</Month>
+     <Day>17</Day>
+     <Hour>9</Hour>
+     <Minute>0</Minute>
+    </PubMedPubDate>
+   </History>
+   <PublicationStatus>ppublish</PublicationStatus>
+   <ArticleIdList>
+    <ArticleId IdType="pubmed">16541076</ArticleId>
+    <ArticleId IdType="doi">10.1038/nature04533</ArticleId>
+    <ArticleId IdType="pii">nature04533</ArticleId>
+   </ArticleIdList>
+  </PubmedData>
+ </PubmedArticle>
+ <PubmedArticle>
+  <MedlineCitation Status="MEDLINE" Owner="NLM" IndexingMethod="Manual">
+   <PMID Version="1">19005196</PMID>
+   <Article PubModel="Print">
+    <Journal>
+     <ISSN IssnType="Electronic">1533-4406</ISSN>
+     <JournalIssue CitedMedium="Internet">
+      <Volume>359</Volume>
+      <Issue>20</Issue>
+      <PubDate>
+       <Year>2008</Year>
+       <Month>Nov</Month>
+       <Day>13</Day>
+      </PubDate>
+     </JournalIssue>
+     <Title>The New England journal of medicine</Title>
+     <ISOAbbreviation>N Engl J Med</ISOAbbreviation>
+    </Journal>
+    <ArticleTitle>Subthalamic nucleus stimulation in severe obsessive-compulsive disorder.</ArticleTitle>
+    <Pagination>
+     <StartPage>2121</StartPage>
+     <EndPage>2134</EndPage>
+     <MedlinePgn>2121-34</MedlinePgn>
+    </Pagination>
+    <ELocationID EIdType="doi" ValidYN="Y">10.1056/NEJMoa0708514</ELocationID>
+    <Abstract>
+     <AbstractText>Invented text. The abstract is not kept in this repository.</AbstractText>
+    </Abstract>
+    <AuthorList CompleteYN="Y">
+     <Author ValidYN="Y">
+      <LastName>Mallet</LastName>
+      <ForeName>Luc</ForeName>
+      <Initials>L</Initials>
+     </Author>
+     <Author ValidYN="Y">
+      <LastName>Polosan</LastName>
+      <ForeName>Mircea</ForeName>
+      <Initials>M</Initials>
+     </Author>
+    </AuthorList>
+    <Language>eng</Language>
+    <PublicationTypeList>
+     <PublicationType UI="D016428">Journal Article</PublicationType>
+     <PublicationType UI="D016448">Multicenter Study</PublicationType>
+     <PublicationType UI="D016449">Randomized Controlled Trial</PublicationType>
+     <PublicationType UI="D013485">Research Support, Non-U.S. Gov't</PublicationType>
+    </PublicationTypeList>
+   </Article>
+   <MedlineJournalInfo>
+    <Country>United States</Country>
+    <MedlineTA>N Engl J Med</MedlineTA>
+    <NlmUniqueID>0255562</NlmUniqueID>
+    <ISSNLinking>0028-4793</ISSNLinking>
+   </MedlineJournalInfo>
+   <CommentsCorrectionsList>
+    <CommentsCorrections RefType="ErratumIn">
+     <RefSource>N Engl J Med. 2009 Sep 3;361(10):1027</RefSource>
+    </CommentsCorrections>
+    <CommentsCorrections RefType="CommentIn">
+     <RefSource>N Engl J Med. 2009 Feb 26;360(9):931; author reply 932. doi: 10.1056/NEJMc082508.</RefSource>
+     <PMID Version="1">19246368</PMID>
+    </CommentsCorrections>
+    <CommentsCorrections RefType="CommentIn">
+     <RefSource>N Engl J Med. 2009 Feb 26;360(9):931-2; author reply 932.</RefSource>
+     <PMID Version="1">19256029</PMID>
+    </CommentsCorrections>
+   </CommentsCorrectionsList>
+  </MedlineCitation>
+  <PubmedData>
+   <History>
+    <PubMedPubDate PubStatus="pubmed">
+     <Year>2008</Year>
+     <Month>11</Month>
+     <Day>14</Day>
+     <Hour>9</Hour>
+     <Minute>0</Minute>
+    </PubMedPubDate>
+    <PubMedPubDate PubStatus="medline">
+     <Year>2008</Year>
+     <Month>12</Month>
+     <Day>17</Day>
+     <Hour>9</Hour>
+     <Minute>0</Minute>
+    </PubMedPubDate>
+    <PubMedPubDate PubStatus="entrez">
+     <Year>2008</Year>
+     <Month>11</Month>
+     <Day>14</Day>
+     <Hour>9</Hour>
+     <Minute>0</Minute>
+    </PubMedPubDate>
+   </History>
+   <PublicationStatus>ppublish</PublicationStatus>
+   <ArticleIdList>
+    <ArticleId IdType="pubmed">19005196</ArticleId>
+    <ArticleId IdType="doi">10.1056/NEJMoa0708514</ArticleId>
+    <ArticleId IdType="pii">359/20/2121</ArticleId>
+   </ArticleIdList>
+  </PubmedData>
+ </PubmedArticle>
+</PubmedArticleSet>

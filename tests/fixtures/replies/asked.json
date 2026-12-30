@@ -1,0 +1,54 @@
+{
+ "about": "These are saved replies for `python3 job/refresh.py --fixtures tests/fixtures/replies`. Every abstract in them is invented text. index.json maps each request to the file with its reply. A reply answers one exact request, so the tests run with the settings the replies were saved with: tests/fixtures/settings.json, a frozen copy that a change to job/settings.json does not touch. \"half_way\" and \"saved\" below say which file is which, for the tests. To save new replies from the real services, run the job once with --record FOLDER (see README.txt).",
+ "half_way": {
+  "about": "The reply left out of the folder for the run that fails half way: PubMed lists the new papers and then does not send them.",
+  "missing": [
+   "pubmed-efetch-fcgi-30c7efd43f692a62.xml",
+   "pubmed-efetch-fcgi-5cfce721ec4de39b.xml",
+   "pubmed-efetch-fcgi-5d11ec5a0758134f.xml",
+   "pubmed-efetch-fcgi-7824784fdf53d8eb.xml",
+   "pubmed-efetch-fcgi-7b1f2023f63a8f22.xml",
+   "pubmed-efetch-fcgi-869339b8cd42b8aa.xml",
+   "pubmed-efetch-fcgi-e5b85dd69d4350c7.xml"
+  ]
+ },
+ "saved": {
+  "requests": 254,
+  "book_record": "43222470",
+  "book_listed_on": "2026-12-22",
+  "not_in_pubmed": [
+   "10.1038/s44220-026-00725-2",
+   "10.1038/s44220-026-00758-7"
+  ],
+  "title_with_tags": "10.1515/revneuro-2026-0087",
+  "hard_records": {
+   "file": "pubmed-efetch-fcgi-58962241ad5fee4a.xml",
+   "ids": [
+    "43186734",
+    "43148807",
+    "43219637",
+    "39814019",
+    "43122220",
+    "43222470",
+    "43103436",
+    "43231818",
+    "43118762",
+    "43154659",
+    "99999999"
+   ]
+  },
+  "journal_watch_list": "crossref-works-abb26d273b980dbb.json",
+  "focus_search": "pubmed-esearch-fcgi-f33c574cb56c07ef.json",
+  "error_page": "error-page.html",
+  "empty": {
+   "esearch": "empty-esearch.json",
+   "efetch": "empty-efetch.xml",
+   "crossref-list": "empty-crossref-list.json",
+   "crossref-work": "empty-crossref-work.json",
+   "biorxiv": "empty-biorxiv.json",
+   "europepmc": "empty-europepmc.json",
+   "psyarxiv": "empty-psyarxiv.json",
+   "trials": "empty-trials.json"
+  }
+ }
+}

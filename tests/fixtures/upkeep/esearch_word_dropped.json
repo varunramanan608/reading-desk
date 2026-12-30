@@ -1,0 +1,1 @@
+{"header":{"type":"esearch","version":"0.3"},"esearchresult":{"count":"1","retmax":"1","retstart":"0","idlist":["16541076"],"translationset":[],"querytranslation":"(25054836[UID] OR 19005196[UID] OR 15748841[UID] OR 16541076[UID]) AND \"hasretractionin\"[All Fields]","errorlist":{"phrasesnotfound":["haserratumgonein"],"fieldsnotfound":[]}}}

@@ -1,0 +1,152 @@
+/* Reading Desk: the look shared by every screen.
+
+   Plain CSS, no fonts from elsewhere. Light and dark follow the device; the page can force one
+   with data-theme="light" or "dark" on <html> (used for tests). Sizes work from a 390 px phone
+   to a 1440 px screen. Every button is at least 44 px high; every text colour has a contrast of
+   at least 4.5 to 1 with its background in both looks.
+
+   Order: colours, base, header, cards, lists of titles, Today, messages, forms, footer, print. */
+
+/* ---- colours ---- */
+:root{color-scheme:light dark;--bg:#fbfaf7;--ink:#1d1c1a;--mute:#5e5a53;--rule:#e2ded5;--link:#0f5b66;--btn:#fff;--btnline:#c8c2b6}
+@media(prefers-color-scheme:dark){
+ :root:not([data-theme=light]){--bg:#171614;--ink:#ebe7df;--mute:#a8a297;--rule:#35322d;--link:#86c8d0;--btn:#211f1c;--btnline:#4b473f}
+}
+:root[data-theme=dark]{color-scheme:dark;--bg:#171614;--ink:#ebe7df;--mute:#a8a297;--rule:#35322d;--link:#86c8d0;--btn:#211f1c;--btnline:#4b473f}
+:root[data-theme=light]{color-scheme:light}
+
+/* ---- base ---- */
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+.wrap{max-width:1192px;margin:0 auto;padding:0 20px}
+h1{margin:0;font:600 21px/1.3 ui-serif,"New York",Georgia,serif}
+h2{margin:0;font:600 15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+h3{margin:0;font:600 21px/1.3 ui-serif,"New York",Georgia,serif;text-wrap:pretty}
+sup,sub{line-height:0}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+[tabindex="-1"]:focus{outline:none}
+main{display:block;min-height:50vh;overflow-wrap:anywhere}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.skip{position:absolute;left:-9999px;top:0;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:var(--bg)}
+.skip:focus{left:8px;top:8px;z-index:2}
+
+/* ---- header ---- */
+header{border-bottom:1px solid var(--rule)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 22px;padding-top:16px;padding-bottom:12px}
+.status{margin:0;color:var(--mute);font-size:14px;flex:1 1 260px;min-width:0;overflow-wrap:anywhere}
+nav{display:flex;flex-wrap:wrap;gap:0 18px;font-size:15px}
+nav a{display:inline-flex;align-items:center;min-height:44px}
+nav a[aria-current=page]{color:var(--ink);font-weight:600;text-decoration:none}
+
+/* ---- buttons ---- */
+button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--btnline);border-radius:7px;background:var(--btn);color:var(--ink);font:500 15px system-ui,-apple-system,"Segoe UI",sans-serif;text-align:left;cursor:pointer}
+button:hover{border-color:var(--ink)}
+button:disabled{opacity:.55;cursor:default}
+button:disabled:hover{border-color:var(--btnline)}
+button[aria-pressed=true]{border-color:var(--ink);font-weight:600}
+/* a button that reads as a link: still 44 px high */
+button.quiet{padding:0;border:0;background:none;color:var(--link);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+
+/* ---- a card ---- */
+article{padding:20px 0 14px;border-bottom:1px solid var(--rule)}
+.card .title{margin:0;font:600 21px/1.3 ui-serif,"New York",Georgia,serif;text-wrap:pretty}
+.where{display:flex;justify-content:space-between;gap:16px;margin:0 0 5px;font-size:14px;color:var(--mute)}
+.where span:last-child:not(:first-child){flex:none}
+.src{margin:6px 0 0;font-size:14px;color:var(--mute)}
+.facts{margin:8px 0 0;font-size:15px;font-weight:600}
+.said{margin:6px 0 0;max-width:66ch}
+.said span,.on span,.bears span,.why span,.also span{color:var(--mute)}
+.on,.flag{margin:6px 0 0;font-size:15px}
+.fix{font-weight:600}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 0}
+.act a,.act button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--btnline);border-radius:7px;background:var(--btn);color:var(--ink);font:500 15px system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer}
+.act button:hover,.act a:hover{border-color:var(--ink)}
+.act button[aria-pressed=true]{border-color:var(--ink);font-weight:600}
+.act button.quiet{padding:0 6px;border:0;background:none;color:var(--link);text-decoration:underline}
+/* the open part */
+.more{margin:14px 0 4px;max-width:66ch}
+.abstract p{margin:8px 0 0}
+.bears,.why,.also{margin:10px 0 0;font-size:15px}
+.bears p{margin:0}
+.bears p+p{margin-top:4px}
+.note{margin:8px 0 0;color:var(--mute);font-size:15px}
+.small{margin:8px 0 0;color:var(--mute);font-size:13.5px}
+.go{display:flex;flex-wrap:wrap;gap:0 18px;margin:4px 0 0;font-size:15px}
+.go a{display:inline-flex;align-items:center;min-height:44px}
+.copy .act{margin-top:0}
+.copybox{display:block;width:100%;margin:10px 0 0}
+
+/* ---- a title in a list (it opens as a card in place) ---- */
+li.row{list-style:none;font-size:15px;line-height:1.38}
+.rows{list-style:none;margin:4px 0 0;padding:0}
+.rowtitle{display:flex;align-items:center;width:100%;min-height:44px;padding:5px 0;border:0;border-radius:0;background:none;color:var(--ink);font:inherit;font-weight:400;text-align:left}
+.rowtitle .in{display:block;min-width:0}
+.rowtitle:hover .t{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.rowtitle small{color:var(--mute);font-size:13.5px}
+li.row.seen .rowtitle .t{color:var(--mute)}
+li.row .card{padding:14px 0 12px;margin:4px 0 8px;border-top:1px solid var(--rule)}
+li.row .card .title{font-size:18px}
+
+/* ---- Today ---- */
+.top-lines p{margin:16px 0 0;font-size:15px;max-width:80ch}
+.notices p{margin:12px 0 0;font-size:15px}
+.notice{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px}
+.notice a{display:inline-flex;align-items:center;min-height:44px}
+.notice .fix a{display:inline;min-height:0;padding:15px 0}
+.since{margin:20px 0 0;font-size:15px;color:var(--mute)}
+/* a link inside a sentence: the line keeps its height, the place to press is 44 px high */
+.status a,.on a,.top-lines a,.since a,.bears a,.also a,.note a{display:inline-block;padding:13px 0;margin:-13px 0}
+/* a question's wording runs over several lines: its link flows with the text, and is still 44 px to press */
+.bears a{display:inline;margin:0;padding:15px 0}
+h2.plain{margin:22px 0 0;font:600 21px/1.3 ui-serif,"New York",Georgia,serif}
+.wait{margin:20px 0;color:var(--mute)}
+.done{margin:20px 0 26px;font-weight:600}
+.fresh{padding:0 0 22px}
+.classic{padding:20px 0;border-bottom:1px solid var(--rule)}
+.classic h3{font-size:18px;margin-top:5px}
+.classic p{margin:6px 0 0;font-size:15px}
+.fields{padding:20px 0 0}
+.field{padding:14px 0 12px;border-bottom:1px solid var(--rule)}
+.field .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px}
+.field .top a{display:inline-block;flex:none;padding:12px 0;margin:-12px 0}
+.field h3,.field h4{margin:0;font:600 15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.field ul{list-style:none;margin:4px 0 0;padding:0}
+.field li{font-size:15px;line-height:1.38}
+.field small{color:var(--mute);font-size:13.5px}
+details{padding:14px 0;font-size:15px}
+summary{cursor:pointer;min-height:30px}
+@media(max-width:600px){h3,.card .title,h2.plain{font-size:19px}}
+@media(min-width:1000px){
+ main[data-screen=today]{display:grid;grid-template-columns:minmax(0,700px) minmax(0,396px);column-gap:56px;align-items:start}
+ main[data-screen=today]>.top-lines,main[data-screen=today]>.notices{grid-column:1/-1}
+ main[data-screen=today]>.today{grid-column:1}
+ main[data-screen=today]>.side{grid-column:2}
+ main[data-screen=today].alone{display:block}
+ main[data-screen=today].alone>.today{max-width:700px}
+}
+
+/* ---- messages ---- */
+.trouble{margin:16px auto 0;font-size:15px;font-weight:600}
+
+/* ---- forms ---- */
+input,select,textarea{max-width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--btnline);border-radius:7px;background:var(--btn);color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+input[type=checkbox],input[type=radio]{min-height:0;width:20px;height:20px;padding:0}
+textarea{line-height:1.45}
+
+/* ---- footer ---- */
+footer{margin-top:26px;border-top:1px solid var(--rule);color:var(--mute);font-size:14px}
+footer .wrap{padding-top:14px;padding-bottom:34px}
+footer p{margin:0 0 6px;max-width:80ch}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+
+/* ---- on paper ---- */
+@media print{
+ :root{--bg:#fff;--ink:#000;--mute:#333;--rule:#bbb;--link:#000}
+ nav,.status a,.act,.skip,footer,button{display:none!important}
+ header{border:0}
+ body{font-size:11pt}
+ a{text-decoration:none}
+}

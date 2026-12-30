@@ -1,0 +1,757 @@
+# Reading Desk: the daily job on GitHub.
+#
+# What one run does, in order:
+#   1. copies this repository onto GitHub's computer;
+#   2. runs the job (python3 job/refresh.py): it fetches the new papers and writes the data files;
+#   3. saves what changed back to the repository, also after a failed run;
+#   4. asks GitHub to rebuild the public page, then waits until the page shows this run's time stamp;
+#   5. opens the Sunday issue when one is due, and the alarm issue when the page is three days old;
+#   6. says in plain words how it went, and fails the run if the job failed or the page never changed.
+#
+# Rules this file keeps. Please keep them when you change it (README.md says why):
+#   - Only "run:" steps. No ready-made actions: they are what ended most projects like this one.
+#   - "ubuntu-latest", never a pinned version, and whatever python3 it has. Pinned ones are withdrawn.
+#   - No version header on calls to GitHub. A named version stops working about two years later.
+#   - Steps 3 to 6 run even when the job crashed on its first line. No step stops at a failing
+#     command: each one checks for itself, writes what happened to a small file in $RUNNER_TEMP,
+#     and the last step reads those files.
+#   - The job never sees the token. Only the steps that talk to GitHub get it.
+#   - GitHub starts scheduled runs hours late. That is normal. Never promise a time.
+#
+# The small files in $RUNNER_TEMP, and who writes them:
+#   job.status     how the job ended: 0 good, 1 failed, 3 nothing to do, 124 out of time ("Run the job")
+#   weekly.txt     the Sunday issue, when one is due; weekly.status says whether the job could be asked
+#   job.wrote      yes when the job wrote a new data/status.js ("Save what changed")
+#   push.result    "pushed", or "failed: why" ("Save what changed")
+#   page.result    "shown", or "not shown: why" ("Wait until the page shows this run")
+#   issues.problems  one line for each thing GitHub refused in the issue steps
+
+name: Refresh
+
+on:
+  schedule:
+    # Three times a day, eight hours apart, in UTC. The job leaves at once when the public page
+    # is under 12 hours old, so most of these do no work. They are second chances, not three runs.
+    - cron: '23 5 * * *'
+    - cron: '23 13 * * *'
+    - cron: '23 21 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Run even if the page was refreshed in the last 12 hours'
+        type: boolean
+        default: true
+      test_issue:
+        description: 'Test the Sunday email: also open a copy of the weekly issue now, with TEST in its title'
+        type: boolean
+        default: false
+      test_crash:
+        description: 'Test the alarm email: make the job crash and open a TEST alarm now. The run ends red: that is the test'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+env:
+  TZ: UTC
+  API: https://api.github.com
+  PYTHONDONTWRITEBYTECODE: '1'
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    # Longer than all the step limits below added together, so that this limit never cuts a step short.
+    timeout-minutes: 85
+    steps:
+
+      - name: Copy the repository
+        timeout-minutes: 5
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          set +e
+          # GitHub may refuse a download without a sign-in, even of a public repository, so the
+          # token is sent with the very first request. Keep "tr -d": base64 wraps long lines.
+          AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 | tr -d '\n')
+          echo "::add-mask::$AUTH"
+          for TRY in 1 2 3; do
+            rm -rf site
+            if git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $AUTH" \
+                clone --depth 1 "https://github.com/$GITHUB_REPOSITORY.git" site; then
+              echo "Copied $GITHUB_REPOSITORY."
+              exit 0
+            fi
+            echo "Could not copy the repository (try $TRY of 3)."
+            sleep $((TRY * 20))
+          done
+          echo "The repository could not be copied, so nothing else in this run can work."
+          exit 1
+
+      - name: Run the job
+        timeout-minutes: 20
+        env:
+          FORCE: ${{ inputs.force }}
+          TEST_CRASH: ${{ inputs.test_crash }}
+        run: |
+          set -u
+          set +e
+          cd site || exit 1
+          python3 --version
+          # Each of these three is empty or fixed words, so it is safe to leave them unquoted below.
+          FORCE_WORD=""
+          CRASH_WORD=""
+          LIMIT=""
+          if [ "$FORCE" = "true" ]; then
+            FORCE_WORD="--force"
+          fi
+          if [ "$TEST_CRASH" = "true" ]; then
+            CRASH_WORD="--crash"
+            echo "This run is a test of the alarm: the job is told to crash on its first line."
+          fi
+          # A fetch that hangs must not use up the time the later steps need. "timeout" ends the
+          # job after 17 minutes (status 124). What it had saved by then is kept, and the next
+          # run goes on from there.
+          if command -v timeout > /dev/null; then
+            LIMIT="timeout --kill-after=30 17m"
+          fi
+          # The job prints text that came from other sites. Between the two marker lines GitHub
+          # reads every line as plain text, even one that looks like a command to GitHub itself.
+          MARKER="plain-text-$(date +%s)-$RANDOM$RANDOM"
+          echo "::stop-commands::$MARKER"
+          $LIMIT python3 job/refresh.py $FORCE_WORD $CRASH_WORD
+          STATUS=$?
+          echo "::$MARKER::"
+          # Remember how it ended. The steps below read this file; a missing file means
+          # "stopped before it finished".
+          echo "$STATUS" > "$RUNNER_TEMP/job.status"
+          echo "The job ended with status $STATUS (0 good, 1 failed, 3 nothing to do: the page was fresh, 124 out of time)."
+          exit 0
+
+      - name: Write the Sunday issue, if one is due
+        if: ${{ !cancelled() }}
+        timeout-minutes: 3
+        run: |
+          set -u
+          set +e
+          cd site || exit 1
+          # Prints a title line and a body when the week's issue is due, and nothing otherwise.
+          # The job notes in job/state.json that the week is written, so it prints it once only.
+          # This step runs before the commit so that the note is saved with the rest.
+          python3 job/refresh.py issue > "$RUNNER_TEMP/weekly.txt"
+          STATUS=$?
+          echo "$STATUS" > "$RUNNER_TEMP/weekly.status"
+          if [ "$STATUS" != "0" ]; then
+            echo "The job could not say whether a Sunday issue is due (status $STATUS)."
+          elif [ -s "$RUNNER_TEMP/weekly.txt" ]; then
+            echo "A Sunday issue is due. Its title:"
+            head -n 1 "$RUNNER_TEMP/weekly.txt"
+          else
+            echo "No Sunday issue is due."
+          fi
+          exit 0
+
+      - name: Save what changed
+        if: ${{ !cancelled() }}
+        timeout-minutes: 8
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          set +e
+          if ! cd site; then
+            echo "failed: the repository was never copied" > "$RUNNER_TEMP/push.result"
+            exit 0
+          fi
+          STATUS=$(cat "$RUNNER_TEMP/job.status" 2>/dev/null || echo none)
+          # Did the job write a new status file? A crash before that leaves the old one.
+          if [ -n "$(git status --porcelain -- data/status.js)" ]; then WROTE=yes; else WROTE=no; fi
+          echo "$WROTE" > "$RUNNER_TEMP/job.wrote"
+          case "$STATUS-$WROTE" in
+            0-yes)  HOW="papers refreshed" ;;
+            0-no)   HOW="the job said it was fine but wrote no status" ;;
+            1-yes)  HOW="failed; the cause is in data/status.js" ;;
+            3-*)    HOW="nothing to do; the page was fresh" ;;
+            124-*)  HOW="stopped after 17 minutes; what it had fetched is saved" ;;
+            none-*) HOW="stopped before it finished" ;;
+            *-yes)  HOW="ended oddly after writing its status (status $STATUS)" ;;
+            *)      HOW="crashed before it could write its status (status $STATUS)" ;;
+          esac
+
+          # One line for every run. GitHub deletes its own run history after 90 days, and it
+          # switches the schedule off after 60 days without a commit. This line is the lasting
+          # record, and it makes sure that every run commits something, even a crashed one.
+          WHEN=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          mkdir -p check/runs
+          printf '%s\t%s\t%s\n' "$WHEN" "$GITHUB_EVENT_NAME" "$HOW" >> "check/runs/${WHEN%%-*}.txt"
+
+          # A neutral name and GitHub's own no-reply address: nothing here names a person.
+          # The dates are in UTC, because TZ is set to UTC at the top of this file.
+          git config user.name 'Reading Desk job'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if ! git commit --quiet -m "Run of $WHEN: $HOW"; then
+            echo "failed: git could not make the commit" > "$RUNNER_TEMP/push.result"
+            exit 0
+          fi
+
+          BRANCH=$(git rev-parse --abbrev-ref HEAD)
+          AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 | tr -d '\n')
+          echo "::add-mask::$AUTH"
+          talk() { git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $AUTH" "$@"; }
+          RESULT="failed: GitHub did not take the push in four tries"
+          for TRY in 1 2 3 4; do
+            if talk push --quiet origin "HEAD:$BRANCH"; then
+              RESULT="pushed"
+              break
+            fi
+            echo "The push did not go through (try $TRY of 4). Fetching what changed meanwhile."
+            sleep $((TRY * 15))
+            # Someone may have pushed in between: put this run's commit on top of theirs.
+            if ! talk pull --quiet --rebase origin "$BRANCH"; then
+              git rebase --abort 2>/dev/null
+            fi
+          done
+          echo "$RESULT" > "$RUNNER_TEMP/push.result"
+          echo "Run of $WHEN: $HOW. Saving it: $RESULT."
+          exit 0
+
+      - name: Ask GitHub to rebuild the page
+        if: ${{ !cancelled() }}
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          set +e
+          # A push by this job usually rebuilds the page by itself, but GitHub does not promise it.
+          # This call is the promised way, so it is made on every run and stays in working order.
+          CODE=$(curl --silent --show-error --max-time 60 --request POST \
+            --header "Authorization: Bearer $GH_TOKEN" \
+            --header "Accept: application/vnd.github+json" \
+            --output "$RUNNER_TEMP/build.json" --write-out '%{http_code}' \
+            "$API/repos/$GITHUB_REPOSITORY/pages/builds")
+          if [ "$CODE" = "201" ]; then
+            echo "GitHub has queued a rebuild of the page."
+          else
+            echo "GitHub did not accept the request to rebuild the page (it answered ${CODE:-nothing})."
+            head -c 300 "$RUNNER_TEMP/build.json" 2>/dev/null
+            echo
+            echo "If it answered 404, the page was never switched on: Settings, then Pages, then"
+            echo "\"Deploy from a branch\", branch main, folder / (root)."
+            echo "This alone is not a failure: the next step looks at the page itself."
+          fi
+          exit 0
+
+      - name: Wait until the page shows this run
+        if: ${{ !cancelled() }}
+        timeout-minutes: 22
+        run: |
+          set -u
+          set +e
+          SHAPE='^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$'
+          STAMP=""
+          if cd site; then
+            STAMP=$(python3 job/refresh.py stamp 2>/dev/null)
+            if ! [[ "$STAMP" =~ $SHAPE ]]; then
+              # The Python could not say (it may be the broken part): read the file directly.
+              STAMP=$(grep -o '"run": *"[^"]*"' data/status.js 2>/dev/null | head -n 1 | cut -d '"' -f 4)
+            fi
+          fi
+          if ! [[ "$STAMP" =~ $SHAPE ]]; then
+            echo "not shown: data/status.js holds no time stamp to look for" > "$RUNNER_TEMP/page.result"
+            cat "$RUNNER_TEMP/page.result"
+            exit 0
+          fi
+          SAVED=$(cat "$RUNNER_TEMP/push.result" 2>/dev/null || echo none)
+          WROTE=$(cat "$RUNNER_TEMP/job.wrote" 2>/dev/null || echo no)
+          if [ "$SAVED" != "pushed" ] && [ "$WROTE" = "yes" ]; then
+            # The new status never reached the repository, so the page cannot show it. Do not wait.
+            echo "not shown: this run was not saved, so the page cannot carry its time stamp" > "$RUNNER_TEMP/page.result"
+            cat "$RUNNER_TEMP/page.result"
+            exit 0
+          fi
+          PAGE="https://$GITHUB_REPOSITORY_OWNER.github.io/${GITHUB_REPOSITORY#*/}/data/status.js"
+          echo "Looking for $STAMP at $PAGE"
+          # The page is cached for ten minutes, so allow fifteen: 30 looks, 30 seconds apart.
+          # (Each look may itself take 10 seconds, which is why this step's limit is 22 minutes.)
+          RESULT="not shown: after 15 minutes the public page still did not carry $STAMP"
+          for LOOK in $(seq 1 30); do
+            sleep 30
+            if curl --silent --max-time 10 --output "$RUNNER_TEMP/public_status.js" "$PAGE" \
+                && grep -q -F -- "$STAMP" "$RUNNER_TEMP/public_status.js"; then
+              RESULT="shown"
+              echo "Look $LOOK: the public page shows this run."
+              break
+            fi
+            echo "Look $LOOK of 30: not yet."
+          done
+          echo "$RESULT" > "$RUNNER_TEMP/page.result"
+          exit 0
+
+      - name: Prepare the calls to GitHub about issues
+        if: ${{ !cancelled() }}
+        timeout-minutes: 1
+        run: |
+          set -u
+          set +e
+          # The three steps below open and close issues. They share these few functions, kept in
+          # one file so that a repair is made once. Each step reads the file with ". github.sh".
+          cat > "$RUNNER_TEMP/github.sh" <<'END_OF_FUNCTIONS'
+          OUT="$RUNNER_TEMP"
+
+          # problem TEXT: say it now, and keep it for the last step, which fails the run.
+          problem() { echo "PROBLEM: $1"; echo "$1" >> "$OUT/issues.problems"; }
+
+          # github METHOD PATH [FILE]: one call to GitHub about this repository. It prints the
+          # HTTP status (000 when there was no answer) and saves the reply in reply.json.
+          # FILE is the JSON to send.
+          github() {
+            if [ -n "${3:-}" ]; then
+              curl --silent --show-error --max-time 60 --request "$1" \
+                --header "Authorization: Bearer $GH_TOKEN" \
+                --header "Accept: application/vnd.github+json" \
+                --header "Content-Type: application/json" --data-binary "@$3" \
+                --output "$OUT/reply.json" --write-out '%{http_code}' \
+                "$API/repos/$GITHUB_REPOSITORY/$2"
+            else
+              curl --silent --show-error --max-time 60 --request "$1" \
+                --header "Authorization: Bearer $GH_TOKEN" \
+                --header "Accept: application/vnd.github+json" \
+                --output "$OUT/reply.json" --write-out '%{http_code}' \
+                "$API/repos/$GITHUB_REPOSITORY/$2"
+            fi
+          }
+
+          # open_issues LABEL: print one line for each open issue with that label: its number,
+          # a tab, its title. Ends with status 1 when GitHub would not list them.
+          open_issues() {
+            local CODE
+            CODE=$(github GET "issues?labels=$1&state=open&per_page=100")
+            if [ "$CODE" != "200" ]; then
+              echo "GitHub would not list the open issues labelled $1 (it answered $CODE)." >&2
+              return 1
+            fi
+            python3 -c '
+          import json, sys
+          for issue in json.load(open(sys.argv[1], encoding="utf-8")):
+              if "pull_request" not in issue:
+                  print("%d\t%s" % (issue["number"], " ".join(str(issue.get("title") or "").split())))
+          ' "$OUT/reply.json"
+          }
+
+          # open_issue FILE LABEL COLOUR: open an issue, assigned to the owner of the repository
+          # so that GitHub emails it. The first line of FILE is the title, the rest is the body.
+          # If an open issue already has this title and label, nothing is opened. GitHub is asked
+          # up to three times when it gives no answer. Ends with status 0 when the issue is open.
+          open_issue() {
+            local CODE TITLE TRY LIST
+            # Python writes the JSON, so that no title or body can ever break it.
+            python3 -c '
+          import json, sys
+          text = open(sys.argv[1], encoding="utf-8").read().strip()
+          title, _, body = text.partition("\n")
+          issue = {"title": " ".join(title.lstrip("#").split())[:240], "body": body.strip()[:60000],
+                   "labels": [sys.argv[2]], "assignees": [sys.argv[3]]}
+          json.dump(issue, open(sys.argv[4] + "/issue.json", "w", encoding="utf-8"))
+          del issue["assignees"]
+          json.dump(issue, open(sys.argv[4] + "/issue_unassigned.json", "w", encoding="utf-8"))
+          json.dump({"name": sys.argv[2], "color": sys.argv[5], "description": "Opened by the daily job"},
+                    open(sys.argv[4] + "/label.json", "w", encoding="utf-8"))
+          print(issue["title"])
+          ' "$1" "$2" "$GITHUB_REPOSITORY_OWNER" "$OUT" "$3" > "$OUT/issue.title"
+            TITLE=$(cat "$OUT/issue.title")
+            if [ -z "$TITLE" ]; then
+              echo "The issue has no title, so it was not opened."
+              return 1
+            fi
+            # Make sure the label exists. GitHub answers 422 when it already does: that is fine.
+            github POST labels "$OUT/label.json" > /dev/null
+            for TRY in 1 2 3; do
+              # Asked again before every try: an earlier try may have worked without an answer.
+              LIST=$(open_issues "$2")
+              if printf '%s\n' "$LIST" | cut -f 2- | grep -x -F -- "$TITLE" > /dev/null; then
+                echo "An issue with this title is already open: $TITLE"
+                return 0
+              fi
+              CODE=$(github POST issues "$OUT/issue.json")
+              if [ "$CODE" = "422" ]; then
+                # GitHub refuses the whole issue when it cannot assign it. Open it unassigned instead.
+                CODE=$(github POST issues "$OUT/issue_unassigned.json")
+              fi
+              if [ "$CODE" = "201" ]; then
+                echo "Opened the issue: $TITLE"
+                return 0
+              fi
+              echo "GitHub did not open the issue (it answered $CODE, try $TRY of 3)."
+              head -c 300 "$OUT/reply.json" 2>/dev/null
+              echo
+              case "$CODE" in
+                000|5??) sleep $((TRY * 20)) ;;
+                *) return 1 ;;
+              esac
+            done
+            return 1
+          }
+
+          # close_issue NUMBER: close it. Ends with status 0 when GitHub did.
+          close_issue() {
+            local CODE
+            printf '{"state": "closed"}\n' > "$OUT/close.json"
+            CODE=$(github PATCH "issues/$1" "$OUT/close.json")
+            if [ "$CODE" != "200" ]; then
+              echo "GitHub did not close issue number $1 (it answered $CODE)."
+              return 1
+            fi
+          }
+          END_OF_FUNCTIONS
+          exit 0
+
+      - name: Open the Sunday issue
+        if: ${{ !cancelled() }}
+        timeout-minutes: 5
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          set +e
+          if ! . "$RUNNER_TEMP/github.sh"; then
+            echo "The step before this one did not write its file, so no issue can be opened." | tee -a "$RUNNER_TEMP/issues.problems"
+            exit 0
+          fi
+          ASKED=$(cat "$OUT/weekly.status" 2>/dev/null || echo none)
+          SAVED=$(cat "$OUT/push.result" 2>/dev/null || echo none)
+          if [ "$ASKED" != "0" ]; then
+            problem "The job could not say whether a Sunday issue is due (python3 job/refresh.py issue failed)."
+            exit 0
+          fi
+          if [ ! -s "$OUT/weekly.txt" ]; then
+            echo "No Sunday issue is due."
+            exit 0
+          fi
+          if [ "$SAVED" != "pushed" ]; then
+            # The job's note "this week is written" was not saved either, so the next run prints it again.
+            echo "This run's work was not saved, so the Sunday issue waits for the next run."
+            exit 0
+          fi
+
+          # The Sunday issues open now. After the new one is open, the earlier ones are closed.
+          if ! EARLIER=$(open_issues weekly); then
+            problem "GitHub would not list the open Sunday issues, so none was opened."
+            exit 0
+          fi
+          if ! open_issue "$OUT/weekly.txt" weekly 5a7d9a; then
+            problem "GitHub did not open the Sunday issue."
+            exit 0
+          fi
+          TITLE=$(cat "$OUT/issue.title")
+          printf '%s\n' "$EARLIER" | while IFS=$'\t' read -r NUMBER OLD_TITLE; do
+            if [ -z "$NUMBER" ] || [ "$OLD_TITLE" = "$TITLE" ]; then
+              continue
+            fi
+            if close_issue "$NUMBER"; then
+              echo "Closed the earlier Sunday issue, number $NUMBER."
+            else
+              problem "GitHub did not close the earlier Sunday issue, number $NUMBER."
+            fi
+          done
+          exit 0
+
+      - name: Open or close the alarm
+        if: ${{ !cancelled() }}
+        timeout-minutes: 5
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          set +e
+          if ! . "$RUNNER_TEMP/github.sh"; then
+            echo "The step that prepares the calls to GitHub did not write its file, so the alarm could not be judged." | tee -a "$RUNNER_TEMP/issues.problems"
+            exit 0
+          fi
+          SHOWN=$(cat "$OUT/page.result" 2>/dev/null || echo "not shown")
+
+          # 1. Ask the job. It prints a title line and a body when the last good run in the
+          #    repository is more than three days old, and nothing otherwise.
+          ASKED=no
+          : > "$OUT/alarm.txt"
+          if cd site; then
+            env -u GH_TOKEN python3 job/refresh.py alarm > "$OUT/alarm.txt" && ASKED=yes
+          fi
+          if [ "$ASKED" = "no" ]; then
+            : > "$OUT/alarm.txt"
+            echo "The job could not be asked about the alarm, so this step judges it from the page."
+          fi
+
+          # 2. A second opinion, from the public page itself, in two cases the job cannot judge:
+          #    the job could not be asked (it may be the broken part), or the page did not show
+          #    this run (GitHub may have stopped publishing what the job saves).
+          if [ ! -s "$OUT/alarm.txt" ] && { [ "$ASKED" = "no" ] || [ "$SHOWN" != "shown" ]; }; then
+            PAGE="https://$GITHUB_REPOSITORY_OWNER.github.io/${GITHUB_REPOSITORY#*/}/data/status.js"
+            rm -f "$OUT/public_status.js"
+            CODE=$(curl --silent --max-time 30 --output "$OUT/public_status.js" --write-out '%{http_code}' "$PAGE")
+            WHERE="public page"
+            STAMP=$(grep -o '"run": *"[^"]*"' "$OUT/public_status.js" 2>/dev/null | head -n 1 | cut -d '"' -f 4)
+            if [ -z "$STAMP" ]; then
+              # The page cannot be read (or was never published): go by the copy in the repository.
+              WHERE="copy of the page in the repository"
+              STAMP=$(grep -o '"run": *"[^"]*"' data/status.js 2>/dev/null | head -n 1 | cut -d '"' -f 4)
+            fi
+            NOW=$(date -u +%s)
+            THEN=$(date -u -d "$STAMP" +%s 2>/dev/null || echo 0)
+            HOURS=$(( (NOW - THEN) / 3600 ))
+            if [ -z "$STAMP" ] || [ "$THEN" = "0" ]; then
+              echo "Neither the public page nor the repository carries a readable time stamp, so no alarm can be judged."
+              HOURS=0
+            else
+              STATE="The $WHERE was last refreshed $((HOURS / 24)) days ago, at $STAMP (UTC)."
+              echo "$STATE"
+            fi
+            if [ "$CODE" = "404" ] && [ "$SHOWN" != "shown" ]; then
+              # The page is gone, not old: it was looked for for 15 minutes, and there is no stamp on it
+              # to count days from. The copy in the repository is fresh and must not hide that.
+              STATE="The public page is not there: its address answers 404 (not found)."
+              echo "$STATE"
+              HOURS=72
+            fi
+            if [ "$HOURS" -ge 72 ]; then
+              {
+                if [ "$ASKED" = "no" ]; then
+                  echo "Reading Desk has stopped: the daily job cannot run"
+                  echo
+                  echo "$STATE Newer papers are missing from it."
+                  echo
+                  echo "The job could not even write this message, so the workflow wrote it."
+                else
+                  echo "Reading Desk has stopped: the public page is not being rebuilt"
+                  echo
+                  echo "$STATE Newer papers cannot be read there."
+                  echo
+                  echo "The job runs and saves its work, but GitHub does not put it on the public page."
+                  echo "On GitHub: Settings, then Pages. The source must be \"Deploy from a branch\","
+                  echo "branch main, folder / (root)."
+                fi
+                echo "What went wrong is in the log of this run:"
+                echo "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+                echo
+                echo "To repair it: run the check (Actions, then Check, then Run workflow) and give its"
+                echo "output, with the text below, to any AI assistant. Or follow README.md by hand."
+                echo
+                echo "---"
+                echo
+                cat REPAIR.md 2>/dev/null || echo "The repair prompt is the file REPAIR.md in this repository."
+              } > "$OUT/alarm.txt"
+            fi
+          fi
+
+          # 3. The alarms that are open now.
+          if ! LIST=$(open_issues alarm); then
+            problem "GitHub would not list the open alarms, so none was opened or closed."
+            exit 0
+          fi
+          OPEN=$(printf '%s\n' "$LIST" | cut -f 1)
+
+          # 4. An alarm is due: open one, unless one is open already.
+          if [ -s "$OUT/alarm.txt" ]; then
+            if [ -n "$OPEN" ]; then
+              echo "The page is stale, and an alarm is already open. Nothing more to do."
+            elif ! open_issue "$OUT/alarm.txt" alarm b60205; then
+              problem "The page is stale, but GitHub did not open the alarm issue."
+            fi
+            exit 0
+          fi
+
+          # 5. No alarm is due. Close an open one only when this run proved the page current:
+          #    the job itself said no alarm is due, it ran well, and the page showed its stamp.
+          if [ -z "$OPEN" ]; then
+            echo "No alarm is due, and none is open."
+            exit 0
+          fi
+          STATUS=$(cat "$OUT/job.status" 2>/dev/null || echo none)
+          WROTE=$(cat "$OUT/job.wrote" 2>/dev/null || echo no)
+          GOOD=no
+          if [ "$STATUS-$WROTE" = "0-yes" ] || [ "$STATUS" = "3" ]; then GOOD=yes; fi
+          if [ "$ASKED" = "yes" ] && [ "$GOOD" = "yes" ] && [ "$SHOWN" = "shown" ]; then
+            for NUMBER in $OPEN; do
+              if close_issue "$NUMBER"; then
+                echo "The page is current again. Closed the alarm, number $NUMBER."
+              else
+                problem "The page is current again, but GitHub did not close the alarm, number $NUMBER."
+              fi
+            done
+          else
+            echo "An alarm is open, and this run did not prove the page current. It stays open."
+          fi
+          exit 0
+
+      - name: Test issues, when a run by hand asks for them
+        if: ${{ !cancelled() }}
+        timeout-minutes: 5
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEST_ISSUE: ${{ inputs.test_issue }}
+          TEST_CRASH: ${{ inputs.test_crash }}
+        run: |
+          set -u
+          set +e
+          if ! . "$RUNNER_TEMP/github.sh"; then
+            echo "The step that prepares the calls to GitHub did not write its file, so no test issue could be opened or closed." | tee -a "$RUNNER_TEMP/issues.problems"
+            exit 0
+          fi
+          # Test issues carry the label "test" and TEST in their titles. They are kept apart from
+          # the real ones, so that a test can never hide a real alarm or close a real issue.
+
+          # An ordinary run opens none, and closes the ones an earlier test left open.
+          if [ "$TEST_ISSUE" != "true" ] && [ "$TEST_CRASH" != "true" ]; then
+            if ! LIST=$(open_issues test); then
+              echo "GitHub would not list the open test issues. That is not worth failing the run for."
+              exit 0
+            fi
+            OPEN=$(printf '%s\n' "$LIST" | cut -f 1)
+            for NUMBER in $OPEN; do
+              if close_issue "$NUMBER"; then
+                echo "Closed the test issue an earlier test left open, number $NUMBER."
+              fi
+            done
+            if [ -z "$OPEN" ]; then
+              echo "No test was asked for, and no test issue is open."
+            fi
+            exit 0
+          fi
+
+          WHEN=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          # The job is asked in a spare copy of the repository, so that a test changes nothing
+          # the job remembers and the real Sunday issue still comes.
+          rm -rf "$OUT/spare"
+          cp -R site "$OUT/spare" 2>/dev/null
+          rm -rf "$OUT/spare/.git"
+
+          if [ "$TEST_ISSUE" = "true" ]; then
+            # In the spare copy, forget that this week's issue was written, and ask for it again.
+            python3 -c '
+          import json, sys
+          try:
+              state = json.load(open(sys.argv[1], encoding="utf-8"))
+              if isinstance(state.get("upkeep"), dict):
+                  state["upkeep"].pop("issue", None)
+              json.dump(state, open(sys.argv[1], "w", encoding="utf-8"))
+          except (OSError, ValueError, AttributeError):
+              pass
+          ' "$OUT/spare/job/state.json"
+            env -u GH_TOKEN python3 "$OUT/spare/job/refresh.py" issue > "$OUT/spare_weekly.txt" 2> /dev/null
+            REAL_TITLE=$(head -n 1 "$OUT/spare_weekly.txt" 2> /dev/null)
+            if [ -z "$REAL_TITLE" ]; then
+              REAL_TITLE="the Sunday issue of Reading Desk"
+            fi
+            {
+              echo "TEST $WHEN: $REAL_TITLE"
+              echo
+              echo "**This is a test, started by hand, of the email that the Sunday issue should send.**"
+              echo "If it reached your inbox, the Sunday email works. Close this issue, or leave it: the"
+              echo "next ordinary run closes it. Below is the weekly list as it stands today."
+              echo
+              echo "---"
+              echo
+              if [ -s "$OUT/spare_weekly.txt" ]; then
+                tail -n +2 "$OUT/spare_weekly.txt"
+              else
+                echo "The job could not write the weekly list for this test. See the log of this run."
+              fi
+            } > "$OUT/test_weekly.txt"
+            if ! open_issue "$OUT/test_weekly.txt" test c5def5; then
+              problem "GitHub did not open the test of the Sunday issue."
+            fi
+          fi
+
+          if [ "$TEST_CRASH" = "true" ]; then
+            # What the real alarm would say four days from now, if no run worked until then.
+            LATER=$(date -u -d '+4 days' +%Y-%m-%dT%H:%M:%SZ)
+            env -u GH_TOKEN python3 "$OUT/spare/job/refresh.py" --now "$LATER" alarm > "$OUT/spare_alarm.txt" 2> /dev/null
+            REAL_TITLE=$(head -n 1 "$OUT/spare_alarm.txt" 2> /dev/null)
+            if [ -z "$REAL_TITLE" ]; then
+              REAL_TITLE="the alarm of Reading Desk"
+            fi
+            {
+              echo "TEST $WHEN: $REAL_TITLE"
+              echo
+              echo "**This is a test, started by hand, of the email that the alarm should send. Nothing is wrong.**"
+              echo "The job was made to crash once, on purpose, and that run is red under Actions. A real"
+              echo "alarm comes only when the page is more than three days old. Close this issue, or leave"
+              echo "it: the next ordinary run closes it. Below is what a real alarm would say if every run"
+              echo "failed from now until $LATER."
+              echo
+              echo "---"
+              echo
+              if [ -s "$OUT/spare_alarm.txt" ]; then
+                tail -n +2 "$OUT/spare_alarm.txt"
+              else
+                echo "The job could not write the alarm for this test. A real alarm would then be written"
+                echo "by the workflow itself, with the repair prompt (REPAIR.md) under it."
+              fi
+            } > "$OUT/test_alarm.txt"
+            if ! open_issue "$OUT/test_alarm.txt" test c5def5; then
+              problem "GitHub did not open the test of the alarm."
+            fi
+          fi
+          exit 0
+
+      - name: Say how it went
+        if: ${{ !cancelled() }}
+        timeout-minutes: 2
+        env:
+          TEST_CRASH: ${{ inputs.test_crash }}
+        run: |
+          set -u
+          set +e
+          OUT="$RUNNER_TEMP"
+          STATUS=$(cat "$OUT/job.status" 2>/dev/null || echo none)
+          WROTE=$(cat "$OUT/job.wrote" 2>/dev/null || echo no)
+          PUSH=$(cat "$OUT/push.result" 2>/dev/null || echo "failed: the step that saves the work did not finish")
+          SHOWN=$(cat "$OUT/page.result" 2>/dev/null || echo "not shown: the step that looks at the page did not finish")
+          BAD=0
+          say() { echo "$1"; echo "$1" >> "${GITHUB_STEP_SUMMARY:-/dev/null}"; }
+          bad() { BAD=1; say "PROBLEM: $1"; }
+
+          if [ "$TEST_CRASH" = "true" ]; then
+            say "This run was a test of the alarm: the job was told to crash. A red run is the expected result."
+          fi
+          case "$STATUS-$WROTE" in
+            0-yes)  say "The job ran and wrote its status." ;;
+            0-no)   bad "The job said it was fine but wrote no new status. Nothing was refreshed." ;;
+            1-yes)  bad "The job failed. The cause is in data/status.js, and the page says it too." ;;
+            3-*)    say "The job had nothing to do: the public page was refreshed less than 12 hours ago." ;;
+            124-*)  bad "The job was stopped after 17 minutes. What it had fetched is saved; the next run goes on from there." ;;
+            none-*) bad "The job was stopped before it finished: it never started, or it ran out of its 20 minutes." ;;
+            *-yes)  bad "The job wrote its status and then ended oddly (status $STATUS). See the step 'Run the job' above." ;;
+            *)      bad "The job crashed before it could write its status (status $STATUS). The error is in the step 'Run the job' above." ;;
+          esac
+          if [ "$PUSH" = "pushed" ]; then
+            say "This run was saved to the repository."
+          else
+            bad "This run was not saved to the repository ($PUSH)."
+          fi
+          if [ "$SHOWN" = "shown" ]; then
+            say "The public page shows this run's time stamp."
+          else
+            bad "The public page does not show this run ($SHOWN). If the page was never switched on: Settings, then Pages, then \"Deploy from a branch\", branch main, folder / (root)."
+          fi
+          if [ -s "$OUT/issues.problems" ]; then
+            while IFS= read -r LINE; do bad "$LINE"; done < "$OUT/issues.problems"
+          fi
+          if [ "$BAD" = "0" ]; then
+            say "All is well."
+          else
+            say "To find the cause: Actions, then Check, then Run workflow. README.md lists what breaks and what to do."
+          fi
+          exit "$BAD"

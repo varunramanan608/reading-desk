@@ -1,0 +1,303 @@
+{
+ "total": 4,
+ "page": 1,
+ "perPage": 50,
+ "results": [
+  {
+   "id": "sf8yf",
+   "title": "Functional Delegation, Recovery Time, and the Limits of the Dependence Frame in the Use of Large Language Models",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "snippet": "Invented snippet for the tests.",
+   "state": "published",
+   "version": 2,
+   "doi": "10.31234/sf8yf_v2",
+   "publicationDoi": null,
+   "firstPostedAt": "2026-12-16 23:25:45",
+   "versionPostedAt": "2026-12-17 20:28:01",
+   "license": {
+    "id": "563c1cf88c5e4a3877f9e96a",
+    "name": "CC BY 4.0"
+   },
+   "authors": [
+    {
+     "id": "",
+     "name": "Hryhorii Kuzyk",
+     "givenName": "Hryhorii",
+     "familyName": "Kuzyk",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    }
+   ],
+   "authorCount": 1,
+   "subjects": [
+    {
+     "id": "5b4e7425c6983001430b6c1e",
+     "name": "Social and Behavioral Sciences"
+    },
+    {
+     "id": "5b4e7426c6983001430b6c39",
+     "name": "Theory and Philosophy of Science"
+    }
+   ],
+   "tags": [],
+   "hasData": false,
+   "hasPrereg": false,
+   "language": "en",
+   "url": "/preprint/sf8yf"
+  },
+  {
+   "id": "y27qh",
+   "title": "Which dimensions of psychopathology define personality disorders specifically? A disorder and symptom level analysis",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "snippet": "Invented snippet for the tests.",
+   "state": "published",
+   "version": 1,
+   "doi": "10.31234/y27qh_v1",
+   "publicationDoi": null,
+   "firstPostedAt": "2026-12-13 12:55:08",
+   "versionPostedAt": "2026-12-13 12:55:08",
+   "license": {
+    "id": "563c1cf88c5e4a3877f9e96a",
+    "name": "CC BY 4.0"
+   },
+   "authors": [
+    {
+     "id": "",
+     "name": "Orestis Zavlis",
+     "givenName": "Orestis",
+     "familyName": "Zavlis",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Peter Fonagy",
+     "givenName": "Peter",
+     "familyName": "Fonagy",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    }
+   ],
+   "authorCount": 2,
+   "subjects": [
+    {
+     "id": "5b4e7424c6983001430b6c19",
+     "name": "Meta-science"
+    },
+    {
+     "id": "5b4e7424c6983001430b6c18",
+     "name": "Psychiatry"
+    }
+   ],
+   "tags": [],
+   "hasData": false,
+   "hasPrereg": false,
+   "language": "en",
+   "url": "/preprint/y27qh"
+  },
+  {
+   "id": "8mgxw",
+   "title": "Criterion-level invisibility in food addiction research: A meta-scientific audit of reporting and interpretation in Yale Food Addiction Scale 2.0 studies",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "snippet": "Invented snippet for the tests.",
+   "state": "published",
+   "version": 1,
+   "doi": "10.31234/osf.io/8mgxw_v1",
+   "publicationDoi": null,
+   "firstPostedAt": "2026-11-27 23:59:30",
+   "versionPostedAt": "2026-11-27 23:59:30",
+   "license": {
+    "id": "563c1cf88c5e4a3877f9e965",
+    "name": "No license"
+   },
+   "authors": [
+    {
+     "id": "",
+     "name": "Charlotte Goldmann",
+     "givenName": "Charlotte",
+     "familyName": "Goldmann",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Isabella Tomlinson",
+     "givenName": "Isabella",
+     "familyName": "Tomlinson",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Tamanna Yasmeen",
+     "givenName": "Tamanna",
+     "familyName": "Yasmeen",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Kareen Kafity",
+     "givenName": "Kareen",
+     "familyName": "Kafity",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Amelie Christie",
+     "givenName": "Amelie",
+     "familyName": "Christie",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Chris Chambers",
+     "givenName": "Christopher D",
+     "familyName": "Chambers",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    }
+   ],
+   "authorCount": 6,
+   "subjects": [
+    {
+     "id": "5b4e7424c6983001430b6c19",
+     "name": "Meta-science"
+    },
+    {
+     "id": "5b4e7425c6983001430b6c1e",
+     "name": "Social and Behavioral Sciences"
+    },
+    {
+     "id": "5b4e7425c6983001430b6c1f",
+     "name": "Clinical Psychology"
+    },
+    {
+     "id": "5b4e7425c6983001430b6c28",
+     "name": "Feeding and Eating Disorders"
+    },
+    {
+     "id": "5b4e7425c6983001430b6c30",
+     "name": "Substance Abuse and Addiction"
+    }
+   ],
+   "tags": [],
+   "hasData": true,
+   "hasPrereg": true,
+   "language": "en",
+   "url": "/preprint/8mgxw"
+  },
+  {
+   "id": "aq96g",
+   "title": "Content-unrelated social media second-screen use during solitary viewing and co-viewing: The roles of problematic social media use, fear of missing out and loneliness",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "snippet": "Invented snippet for the tests.",
+   "state": "published",
+   "version": 2,
+   "doi": "10.31234/osf.io/aq96g_v2",
+   "publicationDoi": null,
+   "firstPostedAt": "2026-11-17 21:48:55",
+   "versionPostedAt": "2026-11-17 21:48:55",
+   "license": {
+    "id": "563c1cf88c5e4a3877f9e96c",
+    "name": "CC0 1.0"
+   },
+   "authors": [
+    {
+     "id": "",
+     "name": "Angeliki Triantafillaki",
+     "givenName": "Angeliki",
+     "familyName": "Triantafillaki",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Aglaia Katsiroumpa",
+     "givenName": "Aglaia",
+     "familyName": "Katsiroumpa",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Ioannis Moisoglou",
+     "givenName": "Ioannis",
+     "familyName": "Moisoglou",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Panagiota Peleka",
+     "givenName": "Panagiota",
+     "familyName": "Peleka",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Petros Galanis",
+     "givenName": "Petros",
+     "familyName": "Galanis",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    }
+   ],
+   "authorCount": 5,
+   "subjects": [
+    {
+     "id": "5b4e7425c6983001430b6c21",
+     "name": "Life Sciences"
+    },
+    {
+     "id": "5b4e7424c6983001430b6c18",
+     "name": "Psychiatry"
+    },
+    {
+     "id": "5b4e7425c6983001430b6c1e",
+     "name": "Social and Behavioral Sciences"
+    }
+   ],
+   "tags": [],
+   "hasData": true,
+   "hasPrereg": false,
+   "language": "en",
+   "url": "/preprint/aq96g"
+  }
+ ],
+ "interpreted": "\"compulsiv\"* OR \"obsessive-compulsive\" OR \"ocd\"",
+ "links": {
+  "self": "/api/v1/preprints?from=2026-11-15&per_page=50&q=compulsiv*+or+%22obsessive-compulsive%22+or+ocd&sort=newest&page=1"
+ }
+}

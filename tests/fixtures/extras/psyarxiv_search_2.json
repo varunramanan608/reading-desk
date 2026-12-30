@@ -1,0 +1,273 @@
+{
+ "total": 4,
+ "page": 1,
+ "perPage": 50,
+ "results": [
+  {
+   "id": "efh7e",
+   "title": "Ephaptic coupling: a missing computational principle for artificial intelligence?",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "snippet": "Invented snippet for the tests.",
+   "state": "published",
+   "version": 2,
+   "doi": "10.31234/efh7e_v2",
+   "publicationDoi": null,
+   "firstPostedAt": "2026-12-22 14:04:35",
+   "versionPostedAt": "2026-12-24 13:04:00",
+   "license": {
+    "id": "563c1cf88c5e4a3877f9e96a",
+    "name": "CC BY 4.0"
+   },
+   "authors": [
+    {
+     "id": "",
+     "name": "Dimitris Pinotsis",
+     "givenName": "Dimitris",
+     "familyName": "Pinotsis",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    }
+   ],
+   "authorCount": 1,
+   "subjects": [
+    {
+     "id": "5b4e7425c6983001430b6c21",
+     "name": "Life Sciences"
+    },
+    {
+     "id": "5b4e7425c6983001430b6c1b",
+     "name": "Neuroscience"
+    },
+    {
+     "id": "5b4e7427c6983001430b6c8c",
+     "name": "Cognitive Psychology"
+    },
+    {
+     "id": "5b4e7427c6983001430b6c71",
+     "name": "Perception"
+    }
+   ],
+   "tags": [],
+   "hasData": false,
+   "hasPrereg": false,
+   "language": "en",
+   "url": "/preprint/efh7e"
+  },
+  {
+   "id": "xqk6k",
+   "title": "Cortical targeting, stimulation parameters and methodological heterogeneity of transcranial magnetic stimulation for chronic orofacial pain: a scoping review",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "snippet": "Invented snippet for the tests.",
+   "state": "published",
+   "version": 1,
+   "doi": "10.31234/xqk6k_v1",
+   "publicationDoi": null,
+   "firstPostedAt": "2026-12-23 22:17:08",
+   "versionPostedAt": "2026-12-23 22:17:08",
+   "license": {
+    "id": "563c1cf88c5e4a3877f9e96a",
+    "name": "CC BY 4.0"
+   },
+   "authors": [
+    {
+     "id": "",
+     "name": "Aiden Mason",
+     "givenName": "Aiden",
+     "familyName": "Mason",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Negar Namdar",
+     "givenName": "Negar",
+     "familyName": "Namdar",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Myrna Soliman",
+     "givenName": "Myrna",
+     "familyName": "Soliman",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Elisa Kallioniemi",
+     "givenName": "Elisa",
+     "familyName": "Kallioniemi",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    }
+   ],
+   "authorCount": 4,
+   "subjects": [
+    {
+     "id": "5b4e7425c6983001430b6c1b",
+     "name": "Neuroscience"
+    }
+   ],
+   "tags": [],
+   "hasData": true,
+   "hasPrereg": false,
+   "language": "en",
+   "url": "/preprint/xqk6k"
+  },
+  {
+   "id": "7x3ju",
+   "title": "Prognosis and Improved Outcomes in Major Depressive Disorder: An Updated Review",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "snippet": "Invented snippet for the tests.",
+   "state": "published",
+   "version": 1,
+   "doi": "10.31234/7x3ju_v1",
+   "publicationDoi": null,
+   "firstPostedAt": "2026-12-23 22:14:49",
+   "versionPostedAt": "2026-12-23 22:14:49",
+   "license": {
+    "id": "563c1cf88c5e4a3877f9e96a",
+    "name": "CC BY 4.0"
+   },
+   "authors": [
+    {
+     "id": "",
+     "name": "Bashkim Kadriu",
+     "givenName": "Bashkim",
+     "familyName": "Kadriu",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Zhi-De Deng",
+     "givenName": "Zhi-De",
+     "familyName": "Deng",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Christoph Kraus",
+     "givenName": "Christoph",
+     "familyName": "Kraus",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Carlos A. Zarate Jr.",
+     "givenName": "Carlos A.",
+     "familyName": "Zarate Jr.",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    }
+   ],
+   "authorCount": 4,
+   "subjects": [
+    {
+     "id": "5b4e7424c6983001430b6c18",
+     "name": "Psychiatry"
+    }
+   ],
+   "tags": [],
+   "hasData": false,
+   "hasPrereg": false,
+   "language": "en",
+   "url": "/preprint/7x3ju"
+  },
+  {
+   "id": "dy2kj",
+   "title": "TMS-EMG biomarkers across the lifespan: neurodevelopmental and neurodegenerative disorders compared with typical maturation and aging",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "snippet": "Invented snippet for the tests.",
+   "state": "published",
+   "version": 1,
+   "doi": "10.31234/dy2kj_v1",
+   "publicationDoi": null,
+   "firstPostedAt": "2026-12-15 08:12:06",
+   "versionPostedAt": "2026-12-15 08:12:06",
+   "license": {
+    "id": "563c1cf88c5e4a3877f9e96a",
+    "name": "CC BY 4.0"
+   },
+   "authors": [
+    {
+     "id": "",
+     "name": "Negar Namdar",
+     "givenName": "Negar",
+     "familyName": "Namdar",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Sylvia Adanna Eze",
+     "givenName": "Sylvia Adanna",
+     "familyName": "Eze",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Michael Thomas Harrison",
+     "givenName": "Michael Thomas",
+     "familyName": "Harrison",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Elisa Kallioniemi",
+     "givenName": "Elisa",
+     "familyName": "Kallioniemi",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    }
+   ],
+   "authorCount": 4,
+   "subjects": [
+    {
+     "id": "5b4e7425c6983001430b6c1b",
+     "name": "Neuroscience"
+    }
+   ],
+   "tags": [],
+   "hasData": false,
+   "hasPrereg": false,
+   "language": "en",
+   "url": "/preprint/dy2kj"
+  }
+ ],
+ "interpreted": "\"deep brain stimulation\" OR \"transcranial magnetic stimulation\" OR \"neuromodulation\"",
+ "links": {
+  "self": "/api/v1/preprints?from=2026-11-15&per_page=50&q=%22deep+brain+stimulation%22+or+%22transcranial+magnetic+stimulation%22+or+neuromodulation&sort=newest&page=1"
+ }
+}

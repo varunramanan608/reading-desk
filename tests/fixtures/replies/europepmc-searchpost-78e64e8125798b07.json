@@ -1,0 +1,1 @@
+{"version": "6.9", "hitCount": 0, "nextCursorMark": "AoIIQEnNHig1NzAxNTYwMg==", "request": {"queryString": "SRC:PPR AND FIRST_PDATE:[2026-11-15 TO 2026-12-30] AND (TITLE_ABS:\"deep brain stimulation\" OR TITLE_ABS:\"capsulotomy\")", "resultType": "core", "cursorMark": "*", "pageSize": 25, "sort": "", "synonym": false}, "resultList": {"result": []}}

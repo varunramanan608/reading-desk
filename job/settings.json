@@ -1,0 +1,1054 @@
+{
+ "about": "Every word, point, quota and address the daily job uses. This file is public: anyone can read it on GitHub. Do not put an unpublished idea, a working title or a private note in it. The patterns are regular expressions, matched without regard to capitals. After a change, run: python3 tests/run.py",
+ "site": {
+  "name": "Reading Desk",
+  "cards_a_day": 5,
+  "cards_on_return": 15,
+  "away_days": 3,
+  "runs_until": "2034-12"
+ },
+ "searches": [
+  {
+   "id": "focus",
+   "label": "Your focus",
+   "query": "((compulsi*[tw] OR OCD[tw] OR Tourette*[tw] OR gambl*[tw] OR impulsiv*[tw] OR anorexia[tw] OR addict*[tw] OR \"use disorder*\"[tw] OR craving*[tw] OR alcohol[tw] OR nicotine[tw] OR depress*[tw] OR antidepress*[tw] OR anhedoni*[tw] OR suicid*[tw] OR psychiatr*[tw] OR neuropsychiatr*[ti] OR accumb*[tw] OR \"ventral striat*\"[tw] OR \"anterior limb\"[tw] OR \"Am J Psychiatry\"[ta] OR \"Biol Psychiatry\"[ta]) AND (\"brain stimul*\"[tw] OR DBS[ti] OR transcranial[tw] OR rTMS[tw] OR TMS[tw] OR tDCS[tw] OR tACS[tw] OR \"theta burst\"[tw] OR \"temporal interference\"[tw] OR \"focused ultrasound\"[tw] OR capsulotomy[tw] OR neurostimulation[tw] OR neuromodulation[ti] OR \"intracranial EEG\"[tw] OR \"local field potential*\"[tw] OR \"network mapping\"[tw])) OR ((depress*[ti] OR antidepress*[ti] OR anhedoni*[ti] OR suicid*[ti] OR addict*[ti] OR \"use disorder*\"[ti] OR alcohol[ti] OR ethanol[ti] OR opioid[ti] OR heroin[ti] OR cocaine[ti] OR nicotine[ti] OR methamphetamine[ti] OR craving*[ti] OR psychiatr*[ti]) AND (electroconvulsive[tw] OR \"vagus nerve stim*\"[tw] OR neuromodulation[tw] OR neurofeedback[tw] OR circuit*[ti] OR optogenetic*[tw] OR chemogenetic*[tw] OR habenula*[tw] OR subgenual[tw] OR corticostriatal[tw] OR frontostriatal[tw] OR accumb*[tw] OR \"ventral tegmental\"[tw] OR striat*[ti] OR orbitofrontal[ti] OR neurosurg*[ti])) OR ((compulsi*[ti] OR OCD[ti] OR Tourette*[ti] OR gambl*[ti] OR impuls*[ti] OR \"binge eating\"[ti] OR electroconvulsive[ti]) AND (brain[tw] OR cort*[tw] OR striat*[tw] OR circuit*[tw] OR stimulation[tw] OR EEG[tw] OR neuroimag*[tw] OR neurophysiol*[tw])) OR ((compulsi*[ti] OR OCD[ti]) AND (neur*[tw] OR resistan*[tw] OR guideline*[tw] OR treatment*[ti])) OR \"bed nucleus\"[tw] OR BNST[tw] OR \"human ventral*\"[ti] OR \"magnetic seizure\"[tw] OR cingulotomy[tw] OR psychosurg*[tw]",
+   "known_papers": [
+    "1514872",
+    "20519680",
+    "24444853",
+    "30777287",
+    "37450573",
+    "41127682",
+    "43240427",
+    "43234192",
+    "43231818",
+    "43231693"
+   ],
+   "usual_per_week": {
+    "median": 71,
+    "lowest": 56,
+    "highest": 85
+   }
+  },
+  {
+   "id": "ephys",
+   "label": "Electrophysiology",
+   "query": "(\"local field potential*\"[tiab] OR iEEG[tiab] OR SEEG[tiab] OR \"stereo EEG\"[tiab] OR stereoelectroen*[tiab] OR \"intracranial EEG\"[tiab] OR \"intracranial elec*\"[tiab] OR \"intracranial record*\"[tiab] OR \"brain recordings\"[tiab] OR \"broadband gamma\"[tiab] OR CCEP*[tiab] OR \"TMS-EEG\"[tiab] OR \"TMS-evoked\"[tiab] OR aperiodic[ti] OR \"theta oscillation*\"[ti] OR \"beta oscillation*\"[ti] OR ((electrocorticogra*[tiab] OR \"single-neuron*\"[tiab]) AND (human[ti] OR patients[tiab] OR participants[tiab])) OR (\"single-unit*\"[tiab] AND human[ti]) OR ((aperiodic[tiab] OR \"1/f\"[tiab]) AND (EEG[tiab] OR MEG[tiab] OR neural[tiab])) OR ((\"deep brain stimulation\"[tiab] OR subthalamic[tiab] OR pallid*[tiab] OR \"neurosurgical patient*\"[tiab]) AND (electrophysiolog*[tiab] OR oscillat*[tiab] OR recording*[tiab] OR beta[ti] OR evoked[tiab] OR adaptive[tiab] OR \"closed-loop\"[tiab])) OR ((EEG[tiab] OR EEGs[tiab] OR MEG[tiab] OR electroencephalogra*[tiab] OR \"event-related potential*\"[tiab] OR \"evoked potential*\"[tiab]) AND (depression[ti] OR depressive[tiab] OR antidepress*[tiab] OR ruminat*[tiab] OR suicid*[tiab] OR compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[tiab] OR gambl*[tiab] OR impulsiv*[tiab] OR psychedelic*[tiab] OR reward*[tiab] OR \"cognitive control\"[tiab] OR \"inhibitory control\"[ti] OR \"response inhibition\"[tiab] OR \"error-related\"[tiab] OR decision[ti] OR conflict[ti] OR \"resting-state\"[ti])) OR ((electrophysiolog*[tiab] OR oscillat*[tiab] OR recordings[tiab] OR \"single-neuron*\"[tiab] OR firing[tiab] OR optogenetic*[tiab] OR photometry[tiab] OR \"calcium imaging\"[tiab]) AND (accumbens[tiab] OR \"ventral striatum\"[tiab] OR striatal[ti] OR \"stria terminalis\"[tiab] OR habenul*[tiab] OR amygdala[tiab] OR prefrontal[tiab] OR orbitofrontal[tiab] OR cingulate[ti] OR tegmental[tiab])))",
+   "known_papers": [
+    "16623853",
+    "23744950",
+    "28716962",
+    "34388744",
+    "37450573",
+    "38518284",
+    "43231693",
+    "43172218",
+    "43148753",
+    "43145604"
+   ],
+   "usual_per_week": {
+    "median": 92,
+    "lowest": 71,
+    "highest": 119
+   }
+  },
+  {
+   "id": "neuromod",
+   "label": "Neuromodulation",
+   "query": "\"deep brain stimulation\"[tw] OR DBS[ti] OR \"responsive neurostim*\"[tiab] OR electroconvulsive[tiab] OR \"magnetic seizure\"[tiab] OR \"temporal interference\"[tiab] OR psychosurg*[tiab] OR \"interventional psychiatry\"[tiab] OR \"lesion network\"[tiab] OR \"Brain Stimul\"[ta] OR ((\"focused ultrasound\"[tiab] OR \"ultrasound stimulation\"[tiab]) AND (neuromodulat*[tiab] OR thalamotomy[tiab] OR capsulotomy[tiab] OR parkinson*[tiab] OR transcranial[tiab])) OR ((\"transcranial stimulation\"[ti:~3] OR TMS[ti] OR rTMS[ti] OR iTBS[ti] OR cTBS[ti] OR tDCS[ti] OR tACS[ti] OR \"theta burst\"[ti] OR \"brain stimulation\"[ti] OR ((neuromodulation[ti] OR neurostimulation[ti] OR \"vagus nerve stimulation\"[ti] OR \"electrical stimulation\"[ti] OR \"cortical stimulation\"[ti]) AND (brain[tiab] OR cortical[tiab] OR epilep*[tiab])) OR ((\"deep brain\"[ti] OR transcranial[tiab] OR \"theta burst\"[tiab] OR \"brain stimulation\"[tiab] OR \"nerve stimulation\"[tiab] OR \"closed-loop\"[tiab] OR capsulotomy[tiab] OR neuromodulation[ti]) AND (depress*[tiab] OR psychiatr*[tiab] OR psychosis[tiab] OR schizophren*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder\"[tiab] OR cocaine[tiab] OR ADHD[tiab] OR PTSD[tiab] OR anxiety[tiab] OR reward[tiab] OR \"cognitive control\"[tiab] OR causal*[ti])) OR ((neuromodulation[tiab] OR lesion*[ti] OR ablati*[ti]) AND (compulsi*[tiab] OR OCD[ti] OR addict*[tiab] OR \"treatment-resistant\"[tiab] OR psychiatr*[ti]))) NOT (stroke[ti] OR pain[ti] OR alzheimer*[ti] OR spinal[ti] OR migraine[ti] OR rehabilitation[ti] OR tinnitus[ti] OR gait[ti] OR aphasi*[ti])) OR ((nature*[ta] OR lancet*[ta] OR jama*[ta] OR Science[ta] OR \"Sci Transl Med\"[ta] OR Neuron[ta] OR \"Am J Psychiatry\"[ta] OR Brain[ta]) AND (neuromodulation[tiab] OR \"brain stimulation\"[tiab] OR transcranial[tiab] OR stimulation[ti]))",
+   "known_papers": [
+    "13233369",
+    "21289352",
+    "27918562",
+    "36223114",
+    "39693410",
+    "40189699",
+    "43240427",
+    "43234192",
+    "43231818",
+    "43231693"
+   ],
+   "usual_per_week": {
+    "median": 118,
+    "lowest": 93,
+    "highest": 143
+   }
+  },
+  {
+   "id": "neurosurgery",
+   "label": "Clinical neurosurgery",
+   "query": "((\"deep brain stim*\"[tiab] AND (DBS[tiab] OR stim*[ti] OR implant*[tiab] OR subthalamic[tiab] OR obsessive[tiab] OR psychiatr*[tiab])) OR (DBS[ti] NOT blood[tiab]) OR (obsessive[tiab] AND implant*[tiab]) OR \"Stereotact Funct Neurosurg\"[ta] OR \"functional neurosurgery\"[tiab] OR \"neurosurgery psychiatric\"[tiab:~4] OR psychosurg*[tiab] OR thalamotom*[tiab] OR pallidotom*[tiab] OR cingulotom*[tiab] OR ((\"focused ultrasound\"[ti] OR MRgFUS[ti] OR radiosurg*[ti] OR capsulotom*[tiab]) AND (tremor[tiab] OR parkinson*[tiab] OR epilep*[tiab] OR trigeminal[tiab] OR depressi*[tiab] OR psychiatr*[tiab] OR obsessive[tiab] OR \"use disorder\"[tiab])) OR \"epilepsy surgery\"[tiab] OR SEEG[tiab] OR \"stereo-EEG\"[tiab] OR stereoelectroen*[tiab] OR \"responsive neurostim*\"[tiab] OR \"laser interstitial\"[tiab] OR (epilep*[tiab] AND (lobectom*[tiab] OR hemispherotom*[tiab] OR callosotom*[tiab])) OR (epilep*[ti] AND (surg*[ti] OR resect*[ti] OR laser[tiab])) OR (\"vagus nerve stim*\"[ti] AND (resistant[tiab] OR implant*[tiab])) OR (\"spinal cord stim*\"[ti] NOT transcutaneous[tiab]) OR \"epidural stimulation\"[tiab:~1] OR \"microvascular decompression\"[tiab] OR (\"trigeminal neuralgia\"[ti] AND (surg*[ti] OR percutaneous[tiab] OR radiofrequency[tiab]))) OR (((\"N Engl J Med\"[ta] OR \"Lancet*\"[ta] OR \"JAMA*\"[ta] OR \"BMJ\"[ta] OR \"Stroke\"[ta] OR \"Eur Stroke J\"[ta] OR \"Neuro Oncol\"[ta] OR \"J Clin Oncol\"[ta]) AND (neurosurg*[tiab] OR crani*[ti] OR intracranial[ti] OR intracerebral[ti] OR subdural[ti] OR aneurysm*[ti] OR \"brain injury\"[ti] OR glio*[ti] OR meningioma*[ti] OR \"brain metastases\"[ti] OR hydrocephalus[ti] OR \"spinal cord\"[ti] OR lumbar[ti]) OR \"Neurosurgery\"[ta] OR \"J Neurosurg\"[ta]) AND (randomi*[ti] OR guideline*[ti] OR consensus[ti] OR \"meta-analysis\"[ti] OR (\"N Engl J Med\"[ta] AND random*[tiab])))",
+   "known_papers": [
+    "3329873",
+    "18842257",
+    "25267639",
+    "31836321",
+    "36755017",
+    "41127682",
+    "43234192",
+    "43231818",
+    "43231693",
+    "43227559"
+   ],
+   "usual_per_week": {
+    "median": 68,
+    "lowest": 60,
+    "highest": 93
+   }
+  },
+  {
+   "id": "molecular",
+   "label": "Molecular psychiatry",
+   "query": "((((compulsiv*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR craving[ti] OR heroin[tiab] OR \"major depressi*\"[tiab] OR antidepress*[tiab] OR anhedoni*[tiab] OR depression[ti] OR suicid*[ti] OR psychiatric[ti]) AND (transcriptom*[tiab] OR epigen*[tiab] OR \"genome-wide\"[tiab] OR genomic*[tiab] OR polygenic[tiab] OR proteom*[tiab] OR dopamin*[tiab] OR glutamat*[tiab] OR synap*[tiab] OR plasticity[tiab] OR neurons[tiab] OR habenula*[tiab] OR chemogen*[tiab] OR rats[tiab] OR ketamine[tiab] OR esketamine[tiab] OR psychedelic*[tiab] OR psiloc*[tiab] OR ibogain*[tiab] OR \"GLP-1\"[tiab] OR \"glucagon-like\"[tiab])) OR ((alcohol[ti] OR ethanol[ti] OR cocaine[ti] OR methamphetamine[ti] OR nicotine[ti] OR fentanyl[ti] OR ketamine[ti] OR psychedelic*[ti] OR psiloc*[ti] OR LSD[ti]) AND (neurons[tiab] OR synap*[tiab] OR cortical[tiab] OR reward*[tiab] OR \"self-administration\"[tiab] OR receptor*[ti] OR \"5-HT2A*\"[tiab] OR \"GLP-1\"[tiab] OR \"genome-wide\"[tiab])) OR ((accumbens[tiab] OR tegmental[tiab] OR habenula*[tiab] OR mesolimbic[tiab] OR striatum[ti] OR \"social defeat\"[tiab] OR compulsiv*[tiab]) AND (dopamin*[tiab] OR opioid*[tiab] OR neurons[tiab] OR mice[tiab]))) NOT (docking[tiab] OR plant*[tiab] OR ELISA[tiab] OR \"oxidative stress\"[tiab] OR NLRP3[tiab] OR \"two-sample\"[tiab] OR supplementation[tiab] OR \"case report\"[tiab] OR postoperative[tiab] OR oncogen*[tiab] OR cancer[ti] OR stroke[ti] OR alzheimer*[ti] OR microbiota[ti] OR zebrafish[ti] OR alleviates[ti])) OR ((compulsiv*[ti] OR OCD[ti] OR Tourette*[ti] OR anhedoni*[ti] OR ((\"deep brain stimulation\"[tiab] OR \"transcranial magnetic\"[tiab] OR electroconvulsive[tiab]) AND depress*[tiab])) AND (genetic*[tiab] OR serotonin*[tiab] OR SSRI*[tiab] OR ketamine[tiab] OR BDNF[tiab] OR inflammat*[tiab] OR mice[tiab] OR rats[tiab]))",
+   "known_papers": [
+    "8401595",
+    "17956738",
+    "23744950",
+    "30323276",
+    "38188539",
+    "40175553",
+    "43205824",
+    "43199415",
+    "43145604"
+   ],
+   "usual_per_week": {
+    "median": 121,
+    "lowest": 66,
+    "highest": 137
+   }
+  },
+  {
+   "id": "task",
+   "label": "Task-based studies",
+   "query": "(((OCD[tiab] OR compulsiv*[tiab] OR impulsiv*[tiab] OR gambling[tiab] OR gaming[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR \"substance use\"[tiab] OR alcohol*[ti] OR smok*[ti] OR nicotine[ti] OR cannabis[ti] OR depressi*[tiab] OR suicid*[tiab] OR craving[tiab] OR anxiety[tiab] OR PTSD[tiab] OR psychiatr*[tiab] OR psychopatholog*[tiab] OR transdiagnostic[tiab] OR schizophreni*[tiab] OR psychosis[tiab] OR bipolar[tiab] OR ADHD[tiab] OR anorexia[tiab] OR \"eating disorder*\"[tiab] OR apathy[tiab] OR parkinson*[ti]) AND (reward*[ti] OR discounting[tiab] OR \"effort-based\"[tiab] OR \"reversal learning\"[tiab] OR \"response inhibition\"[tiab] OR flanker[tiab] OR \"inhibitory control\"[ti] OR \"cognitive control\"[ti] OR \"cognitive flexibility\"[ti] OR \"approach-avoidance\"[tiab] OR \"approach bias*\"[tiab] OR \"cue reactivity\"[tiab] OR \"cue exposure\"[tiab] OR \"symptom provocation\"[tiab] OR anhedoni*[ti] OR \"attentional bias*\"[tiab] OR \"error-related\"[tiab] OR extinction[ti] OR \"stop-signal\"[tiab] OR ((task*[tiab] OR paradigm*[tiab]) AND (reward*[tiab] OR reinforcement[tiab] OR \"decision making\"[tiab] OR uncertainty[ti] OR conditioning[tiab] OR fear[ti] OR avoidance[ti] OR craving[tiab] OR bias*[ti] OR belief*[ti] OR reliability[ti] OR saccad*[tiab] OR \"emotional processing\"[tiab] OR \"emotion processing\"[tiab] OR \"working memory\"[tiab] OR \"cognitive control\"[tiab] OR \"inhibitory control\"[tiab] OR metacogniti*[tiab] OR \"event-related\"[tiab] OR \"task-based\"[tiab])))) OR ((compulsiv*[tiab] OR anhedoni*[tiab] OR impulsivity[ti]) AND (task*[tiab] OR habit*[ti] OR metacogniti*[tiab] OR \"cognitive flexibility\"[tiab] OR \"cognitive control\"[tiab])) OR (\"goal-directed\"[tiab] AND habit*[tiab]) OR \"incentive delay\"[tiab]) NOT ((mice[tiab] OR rats[tiab]) NOT (participants[tiab] OR humans[tiab]))",
+   "known_papers": [
+    "8279930",
+    "19693004",
+    "23434914",
+    "28040671",
+    "32632333",
+    "34184631",
+    "43217975",
+    "43214341",
+    "43138813",
+    "43112846"
+   ],
+   "usual_per_week": {
+    "median": 63,
+    "lowest": 42,
+    "highest": 91
+   }
+  },
+  {
+   "id": "comp",
+   "label": "Computational psychiatry",
+   "query": "\"computational psychiatry\"[tiab] OR \"Comput Psychiatr\"[ta] OR ((psychiatr*[tiab] OR depressi*[tiab] OR compulsi*[tiab] OR addict*[tiab] OR \"use disorder*\"[tiab] OR anxiety[tiab] OR schizophren*[tiab] OR psychosis[tiab] OR bipolar[tiab] OR autis*[tiab] OR anorexia[tiab] OR suicid*[tiab] OR PTSD[tiab] OR ADHD[tiab] OR mood[tiab] OR impulsivity[tiab]) AND (\"reinforcement learning\"[tiab] OR \"computational model*\"[tiab] OR \"computational phenotyp*\"[tiab] OR \"active inference\"[tiab] OR \"predictive coding\"[tiab] OR \"predictive processing\"[tiab] OR \"prediction error*\"[tiab] OR \"learning rate*\"[tiab] OR \"hierarchical bayesian\"[tiab] OR dynamical[tiab] OR attractor*[tiab] OR \"hidden markov\"[tiab] OR \"energy landscape*\"[tiab] OR \"network control theory\"[tiab] OR \"biophysical model*\"[tiab] OR \"neural mass\"[tiab] OR \"whole-brain model*\"[tiab] OR \"dynamic causal model*\"[tiab] OR \"normative model*\"[tiab] OR (computational*[tiab] AND (decision*[tiab] OR reward*[tiab] OR belief*[tiab] OR stimulation[tiab])) OR ((\"machine learning\"[tiab] OR \"predictive model*\"[tiab]) AND (\"treatment response\"[tiab] OR \"treatment outcome*\"[tiab] OR remission[tiab] OR relapse[tiab] OR \"closed-loop\"[tiab] OR reward*[tiab])))) OR ((\"reinforcement learning\"[tiab] OR \"reward prediction error*\"[tiab] OR \"value-based decision*\"[tiab] OR \"drift diffusion\"[tiab] OR \"evidence accumulation\"[tiab] OR \"belief updating\"[tiab]) AND (participants[tiab] OR mice[tiab] OR rats[tiab] OR monkeys[tiab] OR cortex[tiab] OR brain[tiab] OR dopamin*[tiab] OR disorder*[tiab])) OR ((\"brain stimulation\"[tiab] OR \"magnetic stimulation\"[tiab] OR neuromodulation[tiab] OR reward*[tiab] OR dopamin*[tiab]) AND (\"computational model*\"[tiab] OR \"biophysical model*\"[tiab] OR \"bayesian optimization\"[tiab] OR \"electric field model*\"[tiab]))",
+   "known_papers": [
+    "15591205",
+    "21435563",
+    "26906507",
+    "28040671",
+    "32105115",
+    "36827705",
+    "43231818",
+    "43231693",
+    "43216733",
+    "43214341"
+   ],
+   "usual_per_week": {
+    "median": 41,
+    "lowest": 28,
+    "highest": 53
+   }
+  },
+  {
+   "id": "leading",
+   "label": "Leading journals",
+   "query": "(\"Nature\"[ta] OR \"Science\"[ta] OR \"Cell\"[ta] OR \"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"Nat Med\"[ta] OR \"Nat Neurosci\"[ta] OR \"Neuron\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"Lancet Neurol\"[ta] OR \"JAMA Psychiatry\"[ta] OR \"JAMA Neurol\"[ta] OR \"Am J Psychiatry\"[ta] OR \"Mol Psychiatry\"[ta] OR \"Biol Psychiatry\"[ta] OR \"Brain\"[ta] OR \"Nat Commun\"[ta] OR \"Nat Hum Behav\"[ta] OR \"Nat Ment Health\"[ta] OR \"Nat Rev Neurosci\"[ta] OR \"Nat Biomed Eng\"[ta] OR \"Trends Cogn Sci\"[ta] OR \"Trends Neurosci\"[ta] OR \"Sci Transl Med\"[ta] OR \"Sci Adv\"[ta] OR \"Proc Natl Acad Sci U S A\"[ta] OR \"World Psychiatry\"[ta] OR \"Nat Rev Neurol\"[ta] OR \"Cell Rep Med\"[ta] OR \"Biol Psychiatry Cogn Neurosci Neuroimaging\"[ta] OR \"Neuropsychopharmacology\"[ta] OR \"Brain Stimul\"[ta] OR \"J Neurosci\"[ta] OR \"Elife\"[ta]) AND (brain[tiab] OR cortex[tiab] OR cortical[tiab] OR neuron*[tiab] OR neural[tiab] OR striat*[tiab] OR prefrontal[tiab] OR amygdala[tiab] OR hippocamp*[tiab] OR dopamin*[tiab] OR psychiatr*[tiab] OR depressi*[tiab] OR \"basal ganglia\"[tiab] OR thalam*[tiab])",
+   "known_papers": [
+    "17777432",
+    "19005196",
+    "23552889",
+    "29955803",
+    "36038628",
+    "38228914",
+    "43234192",
+    "43231693",
+    "43227559",
+    "43216733"
+   ],
+   "usual_per_week": {
+    "median": 139,
+    "lowest": 58,
+    "highest": 180
+   }
+  }
+ ],
+ "overlap_days": 14,
+ "journal_watch": {
+  "note": "Crossref lists what these journals register on the day they register it. Papers PubMed already holds are dropped. The rest are scored on their titles and marked \"Not in PubMed yet\". \"short\" is the name PubMed uses for the journal; the journal points are looked up by it.",
+  "address": "https://api.crossref.org/works",
+  "select": "DOI,title,author,container-title,created,published,volume,issue,page,references-count,abstract,ISSN,relation,update-to",
+  "rows": 1000,
+  "journals": [
+   {
+    "name": "Nature Mental Health",
+    "issns": [
+     "2731-6076"
+    ],
+    "why": "rarely in PubMed",
+    "short": "Nat Ment Health"
+   },
+   {
+    "name": "Journal of Obsessive-Compulsive and Related Disorders",
+    "issns": [
+     "2211-3649"
+    ],
+    "why": "rarely in PubMed",
+    "short": "J Obsessive Compuls Relat Disord"
+   },
+   {
+    "name": "Transcranial Magnetic Stimulation",
+    "issns": [
+     "3050-5291"
+    ],
+    "why": "rarely in PubMed",
+    "short": "Transcranial Magn Stimul"
+   },
+   {
+    "name": "Deep Brain Stimulation",
+    "issns": [
+     "2949-6691"
+    ],
+    "why": "rarely in PubMed"
+   },
+   {
+    "name": "Nature Reviews Psychology",
+    "issns": [
+     "2731-0574"
+    ],
+    "why": "rarely in PubMed",
+    "short": "Nat Rev Psychol"
+   },
+   {
+    "name": "Personalized Medicine in Psychiatry",
+    "issns": [
+     "2468-1717"
+    ],
+    "why": "rarely in PubMed",
+    "short": "Pers Med Psychiatry"
+   },
+   {
+    "name": "Journal of Affective Disorders Reports",
+    "issns": [
+     "2666-9153"
+    ],
+    "why": "rarely in PubMed",
+    "short": "J Affect Disord Rep"
+   },
+   {
+    "name": "Current Addiction Reports",
+    "issns": [
+     "2196-2952"
+    ],
+    "why": "rarely in PubMed",
+    "short": "Curr Addict Rep"
+   },
+   {
+    "name": "Current Behavioral Neuroscience Reports",
+    "issns": [
+     "2196-2979"
+    ],
+    "why": "rarely in PubMed",
+    "short": "Curr Behav Neurosci Rep"
+   },
+   {
+    "name": "Current Treatment Options in Psychiatry",
+    "issns": [
+     "2196-3061"
+    ],
+    "why": "rarely in PubMed",
+    "short": "Curr Treat Options Psychiatry"
+   },
+   {
+    "name": "npj Mental Health Research",
+    "issns": [
+     "2731-4251"
+    ],
+    "why": "rarely in PubMed",
+    "short": "Npj Ment Health Res"
+   },
+   {
+    "name": "NPP Digital Psychiatry and Neuroscience",
+    "issns": [
+     "2948-1570"
+    ],
+    "why": "rarely in PubMed",
+    "short": "NPP Digit Psychiatry Neurosci"
+   },
+   {
+    "name": "Neuromodulation",
+    "issns": [
+     "1094-7159",
+     "1525-1403"
+    ],
+    "why": "late in PubMed",
+    "short": "Neuromodulation"
+   },
+   {
+    "name": "Stereotactic and Functional Neurosurgery",
+    "issns": [
+     "1011-6125",
+     "1423-0372"
+    ],
+    "why": "late in PubMed",
+    "short": "Stereotact Funct Neurosurg"
+   },
+   {
+    "name": "Translational Psychiatry",
+    "issns": [
+     "2158-3188"
+    ],
+    "why": "late in PubMed",
+    "short": "Transl Psychiatry"
+   },
+   {
+    "name": "BMC Psychiatry",
+    "issns": [
+     "1471-244X"
+    ],
+    "why": "late in PubMed",
+    "short": "BMC Psychiatry"
+   },
+   {
+    "name": "npj Parkinson's Disease",
+    "issns": [
+     "2373-8057"
+    ],
+    "why": "late in PubMed",
+    "short": "NPJ Parkinsons Dis"
+   },
+   {
+    "name": "Biological Psychiatry Global Open Science",
+    "issns": [
+     "2667-1743"
+    ],
+    "why": "late in PubMed",
+    "short": "Biol Psychiatry Glob Open Sci"
+   },
+   {
+    "name": "Computational Psychiatry",
+    "issns": [
+     "2379-6227"
+    ],
+    "why": "late in PubMed",
+    "short": "Comput Psychiatr"
+   },
+   {
+    "name": "Imaging Neuroscience",
+    "issns": [
+     "2837-6056"
+    ],
+    "why": "late in PubMed",
+    "short": "Imaging Neurosci (Camb)"
+   }
+  ],
+  "front_matter": "^(?:editorial board|table of contents|in this issue|issue information|issue highlights|front matter|back matter|cover (?:image|picture)|title page|subject index|author index|list of reviewers|reviewer acknowledge?ments?|acknowledge?ments? (?:to|of) (?:our |the )?reviewers|thank you to (?:our )?reviewers)\\b|^(?:contents|masthead|cover|calendar|announcements?|erratum|corrigendum)\\W*$",
+  "meeting_threshold": 40,
+  "core": [
+   {
+    "name": "Brain Stimulation",
+    "issns": [
+     "1935-861X"
+    ]
+   },
+   {
+    "name": "Biological Psychiatry",
+    "issns": [
+     "0006-3223"
+    ]
+   },
+   {
+    "name": "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
+    "issns": [
+     "2451-9022"
+    ]
+   },
+   {
+    "name": "Molecular Psychiatry",
+    "issns": [
+     "1359-4184",
+     "1476-5578"
+    ]
+   },
+   {
+    "name": "Neuropsychopharmacology",
+    "issns": [
+     "0893-133X",
+     "1740-634X"
+    ]
+   },
+   {
+    "name": "Neurosurgery",
+    "issns": [
+     "0148-396X",
+     "1524-4040"
+    ]
+   },
+   {
+    "name": "Journal of Neurosurgery",
+    "issns": [
+     "0022-3085",
+     "1933-0693"
+    ]
+   },
+   {
+    "name": "Journal of Neural Engineering",
+    "issns": [
+     "1741-2560",
+     "1741-2552"
+    ]
+   },
+   {
+    "name": "Clinical Neurophysiology",
+    "issns": [
+     "1388-2457"
+    ]
+   },
+   {
+    "name": "Nature Communications",
+    "issns": [
+     "2041-1723"
+    ]
+   },
+   {
+    "name": "Communications Biology",
+    "issns": [
+     "2399-3642"
+    ]
+   },
+   {
+    "name": "Brain Communications",
+    "issns": [
+     "2632-1297"
+    ]
+   }
+  ]
+ },
+ "patterns": {
+  "compulsivity": "obsessive|\\bOCD\\b|compulsi|addict|use disorder|craving|cocaine|gambling|habit(?:s|ual)?\\b|goal-directed|tourette|impulsiv|anorexi|binge[- ]eating|bulimi|\\btics\\b",
+  "focus_condition": "obsessive|\\bOCD\\b|compulsi|addict|use disorder|craving|cocaine|opioid|nicotine|alcohol|smoking|methamphetamine|gambling|depressi|anhedoni|\\bMDD\\b|\\bTRD\\b|psychiatr|tourette|impulsiv|reward|habit(?:s|ual)?\\b|goal-directed|cognitive control|anorexi|binge[- ]eating|bulimi|\\btics\\b",
+  "mood_reward": "depressi|anhedoni|\\bMDD\\b|\\bTRD\\b|mood|reward|antidepress|suicid",
+  "any_psychiatric": "psychiatr|depress|anxiety|obsessive|compulsi|addict|use disorder|cocaine|opioid|alcohol|schizophren|bipolar|anhedoni|mood|PTSD|autis|suicid|reward|impulsiv|affective|emotion|mental",
+  "stimulation_or_lesion": "deep brain stimulation|\\bDBS\\b|transcranial|\\br?TMS\\b|theta[- ]burst|focused ultrasound|ultrasound (?:stimulation|neuromod)|vagus nerve|electroconvulsive|neuromodulation|neurostimulation|brain stimulation|temporal interference|capsulotomy|cingulotomy|closed-loop (?:stim|neuro|brain|deep|DBS)|adaptive (?:DBS|deep)|direct (?:electrical|cortical) stimulation",
+  "human_recording": "local field potential|\\bLFPs?\\b|intracranial|\\biEEG\\b|s-?EEG\\b|stereo-?(?:electro)?-?EEG|stereo-?electro|electrocorticog|single[- ](?:neuron|unit)|aperiodic|1/f|human (?:neurons|orbitofrontal|hippocamp|amygdala)",
+  "oscillation_eeg": "oscillat|\\bgamma\\b|\\btheta\\b|\\bbeta\\b|\\balpha\\b|\\bEEG\\b|\\bMEG\\b|electrophysiolog|brain rhythms|evoked potential",
+  "target": "bed nucleus|\\bBNST\\b|stria terminalis|ventral (?:capsule|striatum|striatal|pallidum)|\\bVC/?VS\\b|internal capsule|\\bALIC\\b|accumbens|subcallosal|subgenual|subthalamic|orbitofrontal|\\bOFC\\b|habenula|medial forebrain|ventral tegmental|extended amygdala|hyperdirect|cortico-?striat|fronto-?striat|anterior cingulate|mediodorsal",
+  "useful_method": "aperiodic|connectomic|tractograph|subcortical atlas|atlas of the human (?:subcort|basal|brain)|closed-loop (?:stim|neuro|brain|deep|DBS)|adaptive (?:DBS|deep)|network mapping|electric field model",
+  "movement_disorder": "parkinson|dystoni|tremor|spinal cord|stroke|tinnitus|migraine|\\bpain\\b|seizure|epilep|meige",
+  "molecular": "epigen|transcriptom|RNA|gene expression|receptor|glutamat|GABA|dopamin|neurogenesis|BDNF|ketamine|psilocybin|optogenetic|synap|genome-wide|genetic|molecular|single[- ]cell|proteom|inflammat|neurons? (?:that|project)",
+  "task": "reversal|reinforcement learning|goal-directed|habit|cognitive control|stop[- ]signal|delay discount|risk|decision[- ]making|two-step|reward|effort|inhibition|prediction error|avoidance|learning|approach",
+  "computational": "computational|reinforcement[- ]learning|bayesian|drift[- ]diffusion|model-based|predictive processing|active inference|generative|machine learning|deep learning|prediction error|dynamical|brain-computer",
+  "surgery": "neurosurg|stereotactic|thalamotomy|pallidotomy|capsulotomy|radiosurgery|craniotomy|epilepsy surgery|resection|aneurysm|subdural|hydrocephalus|glioma|implant|lead placement|surgical",
+  "human": "human|patient|participants|clinical|volunteers",
+  "trial": "randomi[sz]ed.{0,40}(?:trial|sham|placebo|controlled)|double-blind|sham-controlled|crossover trial",
+  "synthesis": "meta-analysis|guideline|consensus",
+  "weighty_neurosurgery": "randomi|guideline|trial|multicent|long-term|registry"
+ },
+ "plain_names": {
+  "compulsivity": "compulsivity or addiction",
+  "focus_condition": "a focus condition",
+  "mood_reward": "depression or reward",
+  "any_psychiatric": "a psychiatric word",
+  "stimulation_or_lesion": "stimulation or lesion surgery",
+  "human_recording": "recording inside the human brain",
+  "oscillation_eeg": "oscillations or EEG",
+  "target": "a named target",
+  "useful_method": "a method worth following",
+  "movement_disorder": "a movement disorder or pain",
+  "molecular": "a molecular word",
+  "task": "a task word",
+  "computational": "a computational word",
+  "surgery": "a surgery word",
+  "human": "people as subjects",
+  "trial": "a randomised or sham-controlled trial",
+  "synthesis": "a meta-analysis or guideline",
+  "weighty_neurosurgery": "a trial or guideline or long follow-up"
+ },
+ "group_order": [
+  "focus",
+  "ephys",
+  "neuromod",
+  "neurosurgery",
+  "molecular",
+  "task",
+  "comp",
+  "leading"
+ ],
+ "groups": {
+  "focus": {
+   "label": "Your focus",
+   "weekly_places": 14,
+   "list_places": 10,
+   "push": 1.0,
+   "topics": [
+    [
+     "OCD",
+     "obsessive|\\bOCD\\b"
+    ],
+    [
+     "Tourette syndrome",
+     "tourette|\\btics\\b"
+    ],
+    [
+     "addiction",
+     "addict|use disorder|craving|cocaine|opioid|nicotine|smoking|alcohol|heroin|gambl"
+    ],
+    [
+     "compulsivity",
+     "compulsi|impulsiv|habit"
+    ],
+    [
+     "depression",
+     "depress|anhedoni|\\bTRD\\b|suicid|electroconvulsive"
+    ],
+    [
+     "DBS",
+     "deep brain stimulation|\\bDBS\\b"
+    ],
+    [
+     "brain stimulation",
+     "stimulation|\\bTMS\\b|ultrasound|neuromodul"
+    ]
+   ],
+   "lines": [
+    [
+     "compulsivity",
+     "title",
+     3.0
+    ],
+    [
+     "compulsivity",
+     "abstract twice",
+     1.5
+    ],
+    [
+     "mood_reward",
+     "title",
+     1.5
+    ],
+    [
+     "target",
+     "title",
+     1.5
+    ],
+    [
+     "target",
+     "abstract",
+     0.75
+    ],
+    [
+     "human_recording",
+     "title",
+     1.5
+    ],
+    [
+     "human_recording",
+     "abstract twice",
+     0.9
+    ],
+    [
+     "stimulation_or_lesion",
+     "title",
+     1.5
+    ],
+    [
+     "useful_method",
+     "title",
+     1.5
+    ],
+    [
+     "movement_disorder",
+     "title without focus_condition",
+     -2.0
+    ],
+    [
+     "stimulation_or_lesion",
+     "title with focus_condition",
+     2.0
+    ]
+   ],
+   "journal_points": 0
+  },
+  "ephys": {
+   "label": "Electrophysiology",
+   "weekly_places": 1,
+   "list_places": 8,
+   "push": 0.0,
+   "topics": [],
+   "lines": [
+    [
+     "human_recording",
+     "title",
+     2.5
+    ],
+    [
+     "human_recording",
+     "abstract twice",
+     1.5
+    ],
+    [
+     "target",
+     "title",
+     1.0
+    ],
+    [
+     "useful_method",
+     "title",
+     1.5
+    ],
+    [
+     "any_psychiatric",
+     "anywhere",
+     0.8
+    ],
+    [
+     "movement_disorder",
+     "title",
+     -1.2
+    ]
+   ],
+   "journal_points": 1.6
+  },
+  "neuromod": {
+   "label": "Neuromodulation",
+   "weekly_places": 1,
+   "list_places": 8,
+   "push": 0.0,
+   "topics": [],
+   "lines": [
+    [
+     "stimulation_or_lesion",
+     "title",
+     1.5
+    ],
+    [
+     "target",
+     "title",
+     1.0
+    ],
+    [
+     "useful_method",
+     "title",
+     1.5
+    ],
+    [
+     "focus_condition",
+     "title",
+     1.0
+    ],
+    [
+     "movement_disorder",
+     "title without any_psychiatric",
+     -1.8
+    ]
+   ],
+   "journal_points": 1.2
+  },
+  "neurosurgery": {
+   "label": "Clinical neurosurgery",
+   "weekly_places": 1,
+   "list_places": 8,
+   "push": 0.0,
+   "topics": [],
+   "lines": [
+    [
+     "surgery",
+     "title",
+     1.0
+    ],
+    [
+     "weighty_neurosurgery",
+     "title",
+     1.0
+    ],
+    [
+     "stimulation_or_lesion",
+     "title",
+     1.2
+    ],
+    [
+     "useful_method",
+     "title",
+     1.0
+    ]
+   ],
+   "journal_points": 1.5
+  },
+  "molecular": {
+   "label": "Molecular psychiatry",
+   "weekly_places": 1,
+   "list_places": 8,
+   "push": 0.0,
+   "topics": [],
+   "lines": [
+    [
+     "molecular",
+     "title",
+     1.0
+    ],
+    [
+     "compulsivity",
+     "title",
+     1.5
+    ],
+    [
+     "target",
+     "title",
+     1.0
+    ],
+    [
+     "focus_condition",
+     "title",
+     1.0
+    ]
+   ],
+   "journal_points": 2.0
+  },
+  "task": {
+   "label": "Task-based studies",
+   "weekly_places": 1,
+   "list_places": 8,
+   "push": 0.0,
+   "topics": [],
+   "lines": [
+    [
+     "task",
+     "title",
+     1.0
+    ],
+    [
+     "human",
+     "anywhere",
+     0.5
+    ],
+    [
+     "compulsivity",
+     "title",
+     1.5
+    ],
+    [
+     "focus_condition",
+     "title",
+     1.0
+    ],
+    [
+     "target",
+     "title",
+     1.0
+    ]
+   ],
+   "journal_points": 1.6
+  },
+  "comp": {
+   "label": "Computational psychiatry",
+   "weekly_places": 1,
+   "list_places": 8,
+   "push": 0.0,
+   "topics": [],
+   "lines": [
+    [
+     "computational",
+     "title",
+     1.0
+    ],
+    [
+     "compulsivity",
+     "title",
+     1.5
+    ],
+    [
+     "focus_condition",
+     "title",
+     1.0
+    ],
+    [
+     "target",
+     "title",
+     1.0
+    ]
+   ],
+   "journal_points": 1.6
+  },
+  "leading": {
+   "label": "From the leading journals",
+   "weekly_places": 4,
+   "list_places": 8,
+   "push": 0.0,
+   "topics": [],
+   "lines": [
+    [
+     "any_psychiatric",
+     "anywhere",
+     1.0
+    ],
+    [
+     "target",
+     "title",
+     1.0
+    ],
+    [
+     "human_recording",
+     "title",
+     1.0
+    ],
+    [
+     "useful_method",
+     "title",
+     1.5
+    ],
+    [
+     "stimulation_or_lesion",
+     "title",
+     1.0
+    ]
+   ],
+   "journal_points": 0,
+   "place_needs_tier": 2,
+   "place_at": 1.0
+  }
+ },
+ "lines_for_every_group": [
+  [
+   "trial",
+   "anywhere",
+   1.5
+  ],
+  [
+   "synthesis",
+   "title",
+   1.0
+  ]
+ ],
+ "case_report": {
+  "title": "case report|a case of|case study|illustrative case",
+  "points": -2.0
+ },
+ "no_abstract": {
+  "note": "An abstract shorter than this many characters counts as none. Such a paper is judged on its title and is never marked down; a title with one of the named patterns earns the points instead.",
+  "under_chars": 200,
+  "points": 0,
+  "unless_title_has": [
+   "target",
+   "stimulation_or_lesion",
+   "human_recording"
+  ],
+  "points_then": 0.7
+ },
+ "never_card": {
+  "note": "These win over everything, the always-card rule included. Each title pattern is listed under the reason the page gives. A title in square brackets is a translated title, so it counts as not English. The bare word \"protocol\" is not enough: in stimulation papers it usually means the treatment schedule.",
+  "titles": {
+   "bibliometric": "bibliometric|collaboration networks|research trends",
+   "protocol": "(?:study|trial|review|design) protocol|protocol (?:for|of) (?:an?|the|systematic|randomi[sz]ed)\\b|^protocol (?:for|of)\\b|: (?:a )?protocol\\W*$|\\b(?:methods and design|design and methods) of (?:an?|the)\\b|(?:[- ]controlled|[- ]blind(?:ed)?|\\btrial|\\bstudy),? protocol\\W*$",
+   "correction": "\\berratum\\b|corrigend|(?:author|publisher) correction|^correction\\b|correction to|retraction",
+   "off topic": "oral habit|dietary habit|eating habit|blood spot|osteochondr|organic carbon"
+  },
+  "publication_types": {
+   "Published Erratum": "correction",
+   "Retraction Notice": "correction",
+   "Clinical Trial Protocol": "protocol"
+  },
+  "language": "eng"
+ },
+ "always_card": {
+  "note": "Judged on the title alone. A title that matches both patterns of (a), or both of (b), always gets a card, unless a never-card rule applies. A title that matches except_title is left to its points.",
+  "a": {
+   "method": "deep brain stimulation|\\bDBS\\b|transcranial|\\br?TMS\\b|theta[- ]burst|focused ultrasound|capsulotomy|cingulotomy|neuromodulat|neurostimulat|brain stimulation|temporal interference|intracranial|local field|cortical recordings|stereo-?e|electrocorticog|responsive neuro|closed-loop",
+   "condition": "obsessive|\\bOCD\\b|compulsi|tourette|\\btics\\b|tic disorder|trichotillo|body dysmorphic|hoarding"
+  },
+  "b": {
+   "method": "deep brain stimulation|\\bDBS\\b|capsulotomy|cingulotomy|leucotomy|leukotomy|radiofrequency|intracranial|local field potential|stereo-?e|stereotactic|electrocorticog|responsive neuro|closed-loop (?:stim|neuro|brain|deep|DBS)|adaptive (?:DBS|deep)|temporal interference|focused ultrasound|cortical recordings|single[- ](?:neuron|unit)",
+   "condition": "depress|anhedoni|addict|use disorder|craving|cocaine|opioid|alcohol|nicotine|smoking|obsessive|\\bOCD\\b|compulsi|tourette|psychiatr|anorexi|binge[- ]eating|eating disorder|bulimi|gambl|suicid|self-injur|post-?traumatic|\\bPTSD\\b|\\btics\\b|tic disorder|trichotillo|body dysmorphic|hoarding"
+  },
+  "except_title": "anaesthe|anesthe|spreading depress|long-term depress|respiratory depress"
+ },
+ "learned_line": {
+  "note": "A small word model, trained once and stored in the file named here. Its output is added to every group, times the weight. If the file is missing or cannot be read, it counts zero.",
+  "weight": 2.0,
+  "file": "job/learned.json"
+ },
+ "bar": {
+  "note": "Each day, each group ranks its papers of the last window_days: most points first, then found by more searches, then newest. The card bar is the paper in place weekly_places x 13; with less history the place shrinks in proportion. The margin is how far a paper clears the bar, in standard deviations of the best weekly_places x sd_places_times x 13 scores (never less than min_sd), plus the push. A paper that no search found joins a group when the lines of that group give it place_at points or more (a group can set its own place_at, and ask for a journal of a given tier with place_needs_tier).",
+  "window_days": 90,
+  "place_at": 2.5,
+  "sd_places_times": 4,
+  "min_sd": 0.5
+ },
+ "journal_tiers": {
+  "2": [
+   "Nature",
+   "Science",
+   "Cell",
+   "N Engl J Med",
+   "Lancet",
+   "JAMA",
+   "Nat Med",
+   "Nat Neurosci",
+   "Neuron",
+   "Lancet Psychiatry",
+   "Lancet Neurol",
+   "JAMA Psychiatry",
+   "JAMA Neurol",
+   "Am J Psychiatry",
+   "Mol Psychiatry",
+   "Biol Psychiatry",
+   "Brain",
+   "Nat Commun",
+   "Nat Hum Behav",
+   "Nat Ment Health",
+   "Nat Rev Neurosci",
+   "Nat Biomed Eng",
+   "Trends Cogn Sci",
+   "Trends Neurosci",
+   "Sci Transl Med",
+   "Sci Adv",
+   "Proc Natl Acad Sci U S A",
+   "World Psychiatry",
+   "Nat Rev Neurol",
+   "Nat Rev Psychol",
+   "Nat Genet",
+   "Cell Rep Med",
+   "Nat Biotechnol"
+  ],
+  "1": [
+   "Neuropsychopharmacology",
+   "Brain Stimul",
+   "J Neurosci",
+   "Elife",
+   "J Neurosurg",
+   "Neurosurgery",
+   "Biol Psychiatry Cogn Neurosci Neuroimaging",
+   "Biol Psychiatry Glob Open Sci",
+   "Transl Psychiatry",
+   "Neuromodulation",
+   "Stereotact Funct Neurosurg",
+   "J Neurol Neurosurg Psychiatry",
+   "Ann Neurol",
+   "Mov Disord",
+   "Neuroimage",
+   "Neuroimage Clin",
+   "Cereb Cortex",
+   "Commun Biol",
+   "Psychol Med",
+   "Addiction",
+   "Addict Biol",
+   "Neurosci Biobehav Rev",
+   "Epilepsia",
+   "Curr Biol",
+   "PLoS Biol",
+   "PLoS Comput Biol",
+   "NPJ Digit Med",
+   "NPJ Parkinsons Dis",
+   "J Neural Eng",
+   "Comput Psychiatr",
+   "Cell Rep",
+   "Br J Psychiatry",
+   "J Neurophysiol",
+   "Acta Neurochir (Wien)",
+   "Neurosurg Focus",
+   "Oper Neurosurg",
+   "Netw Neurosci",
+   "Imaging Neurosci (Camb)",
+   "Brain Commun",
+   "Sci Signal",
+   "Eur Neuropsychopharmacol",
+   "J Affect Disord",
+   "Clin Neurophysiol"
+  ]
+ },
+ "season_words": {
+  "note": "Up to max entries, each like {\"word\": \"ultrasound\", \"since\": \"2027-01-15\"}. A title with the whole word earns the points, for papers listed in the expire_after_months months after \"since\". Then the entry does nothing and can be deleted. Remember that this file is public.",
+  "max": 3,
+  "points": 2.0,
+  "expire_after_months": 6,
+  "words": []
+ },
+ "preprints": {
+  "note": "Optional sources. Preprints can enter the focus only, at most per_week cards a week; a title on the always-card list does not count towards that. Keep version 1 only, and only titles that pair a stimulation, lesion or recording word with a focus condition. One paper, one card: a published version joins the card its preprint had. But if that card is at least card_again_after_days old and the published version earns a card by itself, the card moves to the published version, so the paper is shown once more as published (0: never).",
+  "per_week": 2,
+  "card_again_after_days": 30,
+  "look_back_days": 14,
+  "biorxiv_medrxiv": {
+   "address": "https://api.biorxiv.org/details/{server}/{from}/{to}/{cursor}/json?category={category}",
+   "page_size": 30,
+   "categories": [
+    [
+     "biorxiv",
+     "neuroscience"
+    ],
+    [
+     "medrxiv",
+     "psychiatry_and_clinical_psychology"
+    ],
+    [
+     "medrxiv",
+     "neurology"
+    ],
+    [
+     "medrxiv",
+     "addiction_medicine"
+    ],
+    [
+     "medrxiv",
+     "genetic_and_genomic_medicine"
+    ]
+   ],
+   "look_back_days": 14
+  },
+  "psyarxiv": {
+   "address": "https://www.psyarxiv.org/api/v1/preprints?q={q}&from={from}&sort=newest&per_page=50",
+   "queries": [
+    "compulsiv* OR \"obsessive-compulsive\" OR OCD",
+    "\"deep brain stimulation\" OR \"transcranial magnetic stimulation\" OR neuromodulation",
+    "\"computational psychiatry\""
+   ],
+   "look_back_days": 14
+  },
+  "europe_pmc": {
+   "address": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=1000&cursorMark=*&query=",
+   "query": "SRC:PPR AND FIRST_PDATE:[{from} TO {to}] AND (((TITLE_ABS:\"deep brain stimulation\" OR TITLE_ABS:\"electroconvulsive therapy\" OR TITLE_ABS:\"capsulotomy\" OR TITLE_ABS:\"responsive neurostimulation\" OR TITLE_ABS:\"closed-loop stimulation\" OR TITLE_ABS:\"closed-loop brain stimulation\" OR TITLE_ABS:\"low-intensity focused ultrasound\" OR TITLE_ABS:\"transcranial focused ultrasound\" OR TITLE_ABS:\"transcranial ultrasound stimulation\" OR TITLE_ABS:\"temporal interference stimulation\") OR ((TITLE_ABS:\"transcranial magnetic stimulation\" OR TITLE_ABS:\"theta burst\" OR TITLE_ABS:\"rTMS\" OR TITLE_ABS:\"transcranial direct current\" OR TITLE_ABS:\"tDCS\" OR TITLE_ABS:\"tACS\" OR TITLE_ABS:\"focused ultrasound\" OR TITLE_ABS:\"vagus nerve stimulation\" OR TITLE_ABS:\"neuromodulation\" OR TITLE_ABS:\"brain stimulation\" OR TITLE_ABS:\"neurostimulation\") AND (TITLE_ABS:\"obsessive-compulsive\" OR TITLE_ABS:\"compulsive\" OR TITLE_ABS:\"compulsivity\" OR TITLE_ABS:\"addiction\" OR TITLE_ABS:\"substance use\" OR TITLE_ABS:\"use disorder\" OR TITLE_ABS:\"craving\" OR TITLE_ABS:\"nicotine\" OR TITLE_ABS:\"smoking\" OR TITLE_ABS:\"alcohol\" OR TITLE_ABS:\"cocaine\" OR TITLE_ABS:\"opioid\" OR TITLE_ABS:\"methamphetamine\" OR TITLE_ABS:\"gambling\" OR TITLE_ABS:\"binge eating\" OR TITLE_ABS:\"anorexia nervosa\" OR TITLE_ABS:\"depression\" OR TITLE_ABS:\"depressive\" OR TITLE_ABS:\"anhedonia\" OR TITLE_ABS:\"suicidal\" OR TITLE_ABS:\"bipolar\" OR TITLE_ABS:\"psychiatric\" OR TITLE_ABS:\"psychosis\" OR TITLE_ABS:\"schizophrenia\")) OR ((TITLE_ABS:\"computational psychiatry\") OR ((TITLE_ABS:\"reinforcement learning\" OR TITLE_ABS:\"prediction error\" OR TITLE_ABS:\"prediction errors\" OR TITLE_ABS:\"computational model\" OR TITLE_ABS:\"computational modeling\" OR TITLE_ABS:\"active inference\" OR TITLE_ABS:\"drift diffusion\" OR TITLE_ABS:\"evidence accumulation\" OR TITLE_ABS:\"model-based\" OR TITLE_ABS:\"goal-directed\" OR TITLE_ABS:\"value-guided\" OR TITLE_ABS:\"habitual behavior\") AND (TITLE_ABS:\"obsessive-compulsive\" OR TITLE_ABS:\"compulsive\" OR TITLE_ABS:\"compulsivity\" OR TITLE_ABS:\"addiction\" OR TITLE_ABS:\"substance use\" OR TITLE_ABS:\"use disorder\" OR TITLE_ABS:\"craving\" OR TITLE_ABS:\"nicotine\" OR TITLE_ABS:\"smoking\" OR TITLE_ABS:\"alcohol\" OR TITLE_ABS:\"cocaine\" OR TITLE_ABS:\"opioid\" OR TITLE_ABS:\"methamphetamine\" OR TITLE_ABS:\"gambling\" OR TITLE_ABS:\"binge eating\" OR TITLE_ABS:\"anorexia nervosa\" OR TITLE_ABS:\"depression\" OR TITLE_ABS:\"depressive\" OR TITLE_ABS:\"anhedonia\" OR TITLE_ABS:\"suicidal\" OR TITLE_ABS:\"bipolar\" OR TITLE_ABS:\"psychiatric\" OR TITLE_ABS:\"psychosis\" OR TITLE_ABS:\"schizophrenia\"))) OR ((TITLE_ABS:\"intracranial EEG\" OR TITLE_ABS:\"iEEG\" OR TITLE_ABS:\"sEEG\" OR TITLE_ABS:\"stereo-EEG\" OR TITLE_ABS:\"stereoelectroencephalography\" OR TITLE_ABS:\"electrocorticography\" OR TITLE_ABS:\"electrocorticographic\" OR TITLE_ABS:\"intracranial recordings\" OR TITLE_ABS:\"human single neurons\" OR TITLE_ABS:\"local field potentials\" OR TITLE_ABS:\"neurosurgical patients\") AND (TITLE_ABS:\"human\" OR TITLE_ABS:\"humans\" OR TITLE_ABS:\"patients\" OR TITLE_ABS:\"participants\")) OR (TITLE_ABS:\"cingulotomy\" OR TITLE_ABS:\"thalamotomy\" OR TITLE_ABS:\"pallidotomy\" OR TITLE_ABS:\"functional neurosurgery\" OR TITLE_ABS:\"epilepsy surgery\" OR TITLE_ABS:\"psychosurgery\" OR TITLE_ABS:\"psychiatric neurosurgery\") OR ((TITLE_ABS:\"genome-wide association\" OR TITLE_ABS:\"GWAS\" OR TITLE_ABS:\"polygenic\" OR TITLE_ABS:\"transcriptomic\" OR TITLE_ABS:\"transcriptome\" OR TITLE_ABS:\"single-nucleus\" OR TITLE_ABS:\"single-cell RNA\" OR TITLE_ABS:\"epigenetic\" OR TITLE_ABS:\"DNA methylation\" OR TITLE_ABS:\"proteomic\" OR TITLE_ABS:\"proteome-wide\" OR TITLE_ABS:\"Mendelian randomization\" OR TITLE_ABS:\"whole-exome\") AND (TITLE_ABS:\"obsessive-compulsive disorder\" OR TITLE_ABS:\"substance use disorder\" OR TITLE_ABS:\"substance use disorders\" OR TITLE_ABS:\"alcohol use disorder\" OR TITLE_ABS:\"opioid use disorder\" OR TITLE_ABS:\"cocaine use disorder\" OR TITLE_ABS:\"major depressive disorder\" OR TITLE_ABS:\"major depression\" OR TITLE_ABS:\"treatment-resistant depression\" OR TITLE_ABS:\"bipolar disorder\" OR TITLE_ABS:\"schizophrenia\" OR TITLE_ABS:\"psychiatric disorders\" OR TITLE_ABS:\"addiction\" OR TITLE_ABS:\"Tourette\" OR TITLE_ABS:\"anorexia nervosa\" OR TITLE_ABS:\"compulsive\" OR TITLE_ABS:\"suicide\")) OR ((TITLE_ABS:\"stop-signal\" OR TITLE_ABS:\"go/no-go\" OR TITLE_ABS:\"two-step task\" OR TITLE_ABS:\"reversal learning\" OR TITLE_ABS:\"delay discounting\" OR TITLE_ABS:\"monetary incentive delay\" OR TITLE_ABS:\"gambling task\" OR TITLE_ABS:\"effort-based\" OR TITLE_ABS:\"response inhibition\" OR TITLE_ABS:\"cognitive flexibility\" OR TITLE_ABS:\"bandit task\" OR TITLE_ABS:\"decision-making task\" OR TITLE_ABS:\"reward anticipation\" OR TITLE_ABS:\"approach-avoidance\") AND (TITLE_ABS:\"obsessive-compulsive disorder\" OR TITLE_ABS:\"substance use disorder\" OR TITLE_ABS:\"substance use disorders\" OR TITLE_ABS:\"alcohol use disorder\" OR TITLE_ABS:\"opioid use disorder\" OR TITLE_ABS:\"cocaine use disorder\" OR TITLE_ABS:\"major depressive disorder\" OR TITLE_ABS:\"major depression\" OR TITLE_ABS:\"treatment-resistant depression\" OR TITLE_ABS:\"bipolar disorder\" OR TITLE_ABS:\"schizophrenia\" OR TITLE_ABS:\"psychiatric disorders\" OR TITLE_ABS:\"addiction\" OR TITLE_ABS:\"Tourette\" OR TITLE_ABS:\"anorexia nervosa\" OR TITLE_ABS:\"compulsive\" OR TITLE_ABS:\"suicide\"))))",
+   "look_back_days": 45,
+   "papers_a_day": 5,
+   "send": "by POST, to the searchPOST address"
+  }
+ },
+ "trials": {
+  "note": "Optional. ClinicalTrials.gov, version 2 of its interface, no key. \"watched\" are the trials named on the question pages.",
+  "address": "https://clinicaltrials.gov/api/v2/studies?format=json&countTotal=true&pageSize=1000",
+  "query.cond": "(((\"obsessive-compulsive\" OR OCD) NOT osteochondritis) OR \"body dysmorphic\" OR trichotillomania OR excoriation OR \"hoarding disorder\" OR \"Tourette\") OR (\"substance use disorder\" OR \"substance-related disorders\" OR addiction OR \"opioid use disorder\" OR \"cocaine use disorder\" OR \"cocaine dependence\" OR \"methamphetamine\" OR \"alcohol use disorder\" OR \"alcohol dependence\" OR \"tobacco use disorder\" OR \"nicotine dependence\" OR \"smoking cessation\" OR \"cannabis use disorder\" OR gambling OR \"gaming disorder\" OR craving) OR (\"binge eating\" OR \"binge-eating disorder\" OR bulimia OR \"anorexia nervosa\") OR (depression OR \"depressive disorder\" OR \"treatment resistant depression\" OR \"bipolar depression\" OR \"suicidal ideation\")",
+  "query.intr": "\"deep brain stimulation\" OR DBS OR \"transcranial magnetic stimulation\" OR rTMS OR TMS OR \"theta burst\" OR \"focused ultrasound\" OR \"transcranial ultrasound\" OR \"ultrasound neuromodulation\" OR \"responsive neurostimulation\" OR \"responsive stimulation\" OR \"vagus nerve stimulation\" OR \"vagal nerve stimulation\" OR taVNS OR \"electroconvulsive therapy\" OR \"magnetic seizure therapy\" OR \"transcranial direct current stimulation\" OR tDCS OR \"transcranial alternating current stimulation\" OR tACS OR \"transcranial electrical stimulation\" OR \"temporal interference\" OR capsulotomy OR cingulotomy OR \"trigeminal nerve stimulation\" OR \"direct cortical stimulation\" OR \"epidural cortical stimulation\" OR \"temporally interfering\" OR radiosurgery OR \"closed-loop stimulation\"",
+  "fields": "NCTId,BriefTitle,OverallStatus,WhyStopped,Condition,InterventionName,Phase,EnrollmentCount,StudyFirstPostDate,LastUpdatePostDate,ResultsFirstPostDate,PrimaryCompletionDate,LeadSponsorName,LocationCountry",
+  "watched": [
+   "NCT06423430",
+   "NCT06096207",
+   "NCT06628752",
+   "NCT05623306",
+   "NCT06347978",
+   "NCT06660225",
+   "NCT07783906",
+   "NCT04004169",
+   "NCT04806516",
+   "NCT07341230",
+   "NCT07214467"
+  ]
+ },
+ "known_retraction": "16541076",
+ "limits": {
+  "pubmed_seconds": 240,
+  "watch_seconds": 120,
+  "references_seconds": 120,
+  "extra_seconds": 60,
+  "requests_a_run": 100,
+  "references_a_run": 40
+ }
+}

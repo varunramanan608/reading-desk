@@ -1,0 +1,496 @@
+{
+ "version": "6.9",
+ "hitCount": 6,
+ "nextCursorMark": "AoIIQEnNHig1NzAxNTYwMg==",
+ "request": {
+  "queryString": "SRC:PPR AND FIRST_PDATE:[2026-11-15 TO 2026-12-30] AND (TITLE_ABS:\"deep brain stimulation\" OR TITLE_ABS:\"capsulotomy\")",
+  "resultType": "core",
+  "cursorMark": "*",
+  "pageSize": 25,
+  "sort": "",
+  "synonym": false
+ },
+ "resultList": {
+  "result": [
+   {
+    "id": "PPR1379157",
+    "source": "PPR",
+    "doi": "10.64898/2026.11.23.768634",
+    "title": "Information Content of Cortical Recordings During Deep Brain Stimulation in Obsessive-Compulsive Disorder",
+    "authorString": "Kate SP, Pipia VL, Diehl GW, Hoenes BR, McInnes AN, Sullivan CR, Widge AS.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Kate SP",
+       "lastName": "Kate",
+       "firstName": "Sai",
+       "initials": "SP"
+      },
+      {
+       "fullName": "Pipia VL",
+       "lastName": "Pipia",
+       "firstName": "Victoria",
+       "initials": "VL"
+      },
+      {
+       "fullName": "Diehl GW",
+       "lastName": "Diehl",
+       "firstName": "Geoffrey",
+       "initials": "GW"
+      },
+      {
+       "fullName": "Widge AS",
+       "lastName": "Widge",
+       "firstName": "Alik",
+       "initials": "AS"
+      }
+     ]
+    },
+    "pubYear": "2026",
+    "abstractText": "<h4>Background</h4>Invented background sentence for the tests. <h4>Results</h4>Invented result sentence for the tests; the real abstract is not kept in this repository.",
+    "pubTypeList": {
+     "pubType": [
+      "Preprint"
+     ]
+    },
+    "bookOrReportDetails": {
+     "publisher": "bioRxiv",
+     "yearOfPublication": 2026
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.64898/2026.11.23.768634"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 0,
+    "hasReferences": "N",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "N",
+    "hasData": "N",
+    "license": "cc by-nd",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2026-11-27",
+    "firstPublicationDate": "2026-11-26",
+    "firstIndexDate": "2026-11-27",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "PPR1401708",
+    "source": "PPR",
+    "doi": "10.31234/7x3ju_v1",
+    "title": "Prognosis and Improved Outcomes in Major Depressive Disorder: An Updated Review",
+    "authorString": "Kadriu B, Deng Z, Kraus C, Zarate Jr CA.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Kadriu B",
+       "lastName": "Kadriu",
+       "firstName": "Bashkim",
+       "initials": "B"
+      },
+      {
+       "fullName": "Deng Z",
+       "lastName": "Deng",
+       "firstName": "Zhi-De",
+       "initials": "Z"
+      },
+      {
+       "fullName": "Kraus C",
+       "lastName": "Kraus",
+       "firstName": "Christoph",
+       "initials": "C"
+      },
+      {
+       "fullName": "Zarate Jr CA",
+       "lastName": "Zarate Jr",
+       "firstName": "Carlos",
+       "initials": "CA"
+      }
+     ]
+    },
+    "pubYear": "2026",
+    "abstractText": "Invented text for the tests. The real abstract is not kept in this repository.",
+    "pubTypeList": {
+     "pubType": [
+      "Preprint"
+     ]
+    },
+    "bookOrReportDetails": {
+     "publisher": "PsyArXiv",
+     "yearOfPublication": 2026
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.31234/7x3ju_v1"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 0,
+    "hasReferences": "N",
+    "hasTextMinedTerms": "N",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "N",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2026-12-24",
+    "firstPublicationDate": "2026-12-23",
+    "firstIndexDate": "2026-12-24",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "PPR1401707",
+    "source": "PPR",
+    "doi": "10.31234/7x3ju",
+    "title": "Prognosis and Improved Outcomes in Major Depressive Disorder: An Updated Review",
+    "authorString": "Kadriu B, Deng Z, Kraus C, Zarate Jr CA.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Kadriu B",
+       "lastName": "Kadriu",
+       "firstName": "Bashkim",
+       "initials": "B"
+      },
+      {
+       "fullName": "Deng Z",
+       "lastName": "Deng",
+       "firstName": "Zhi-De",
+       "initials": "Z"
+      },
+      {
+       "fullName": "Kraus C",
+       "lastName": "Kraus",
+       "firstName": "Christoph",
+       "initials": "C"
+      },
+      {
+       "fullName": "Zarate Jr CA",
+       "lastName": "Zarate Jr",
+       "firstName": "Carlos",
+       "initials": "CA"
+      }
+     ]
+    },
+    "pubYear": "2026",
+    "abstractText": "Invented text for the tests. The real abstract is not kept in this repository.",
+    "pubTypeList": {
+     "pubType": [
+      "Preprint"
+     ]
+    },
+    "bookOrReportDetails": {
+     "publisher": "PsyArXiv",
+     "yearOfPublication": 2026
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.31234/7x3ju"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 0,
+    "hasReferences": "N",
+    "hasTextMinedTerms": "N",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "N",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2026-12-24",
+    "firstPublicationDate": "2026-12-23",
+    "firstIndexDate": "2026-12-24",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "PPR1397647",
+    "source": "PPR",
+    "doi": "10.21203/rs.3.rs-12071227/v1",
+    "title": "Diurnal-nocturnal adaptive deep brain stimulation targets state-specific neural dynamics in Parkinson’s disease",
+    "authorString": "Yu H, Fan Y, Zhang G, Liu Y, Guan L, Wu Y, Tian H, Wang H, Yin Z, Han C, Yuan X, Zhang Y, Yin G, Shang M, Peng J, Ge D, Guo Y, Tan H, Meng F, Zhang J, Li L.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Yu H",
+       "lastName": "Yu",
+       "firstName": "Huiling",
+       "initials": "H"
+      },
+      {
+       "fullName": "Fan Y",
+       "lastName": "Fan",
+       "firstName": "Yu",
+       "initials": "Y"
+      },
+      {
+       "fullName": "Zhang G",
+       "lastName": "Zhang",
+       "firstName": "Guokun",
+       "initials": "G"
+      },
+      {
+       "fullName": "Li L",
+       "lastName": "Li",
+       "firstName": "Luming",
+       "initials": "L"
+      }
+     ]
+    },
+    "pubYear": "2026",
+    "abstractText": "Invented text for the tests. The real abstract is not kept in this repository.",
+    "pubTypeList": {
+     "pubType": [
+      "Preprint"
+     ]
+    },
+    "bookOrReportDetails": {
+     "publisher": "Research Square",
+     "yearOfPublication": 2026
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.21203/rs.3.rs-12071227/v1"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 0,
+    "hasReferences": "N",
+    "hasTextMinedTerms": "N",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2026-12-19",
+    "firstPublicationDate": "2026-12-18",
+    "firstIndexDate": "2026-12-19",
+    "versionList": {
+     "version": [
+      {
+       "id": "PPR1397647",
+       "source": "PPR",
+       "versionNumber": 1,
+       "firstPublishDate": "2026-12-18",
+       "pubTypeList": {
+        "pubType": [
+         "preprint"
+        ]
+       },
+       "hasEvaluations": "N"
+      }
+     ]
+    },
+    "versionNumber": 1,
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "PPR1389081",
+    "source": "PPR",
+    "doi": "10.64898/2026.12.08.26368981",
+    "title": "<i>PPP2R5D</i>  -related parkinsonism: results from a large global multi-ancestry analysis",
+    "authorString": "Sarmiento IJK, Bovenzi R, Cogan G, Peña VQ, Dilliott A, Alcalay RN, Ahmad-Annuar A, Balck A, Bauer P, Beetz C, Senel GB, Benhassine T, Bórnez MM, Bozi M, Bustos BI, Gajos A, Galvelis KG, Garre MdPG, Gunduz A, Gunzler S, Heutink P, Kamel WA, Kim H, Kleinz T, Lam E, Lange LM, Lim S, del Rey NLG, Meftahi S, Méneret A, Mir P, Moore H, Morris HR, Delgado LM, Nance M, Okubadejo N, Otmani HE, Papagiannakis N, Radefeldt M, Rider J, Sklerov M, Tan AH, Tay YW, Tesson C, Testa CM, Tserensodnom B, Tulgaa K, Valldeoriola F, Blauwendraat C, Singleton AB, Klein C, Trinh J, Brice A, Mencacci NE, the Global Parkinson’s Genetics Program (GP2).",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Sarmiento IJK",
+       "lastName": "Sarmiento",
+       "firstName": "Ignacio Keller",
+       "initials": "IJK"
+      },
+      {
+       "fullName": "Bovenzi R",
+       "lastName": "Bovenzi",
+       "firstName": "Roberta",
+       "initials": "R"
+      },
+      {
+       "fullName": "Cogan G",
+       "lastName": "Cogan",
+       "firstName": "Guillaume",
+       "initials": "G"
+      },
+      {
+       "collectiveName": "the Global Parkinson’s Genetics Program (GP2)"
+      }
+     ]
+    },
+    "pubYear": "2026",
+    "abstractText": "Invented text for the tests. The real abstract is not kept in this repository.",
+    "pubTypeList": {
+     "pubType": [
+      "Preprint"
+     ]
+    },
+    "bookOrReportDetails": {
+     "publisher": "medRxiv",
+     "yearOfPublication": 2026
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.64898/2026.12.08.26368981"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 0,
+    "hasReferences": "N",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2026-12-10",
+    "firstPublicationDate": "2026-12-08",
+    "firstIndexDate": "2026-12-10",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "PPR1391097",
+    "source": "PPR",
+    "doi": "10.64898/2026.12.10.26369886",
+    "title": "Longitudinal multimodal neural and behavioral monitoring in psychiatric disorders",
+    "authorString": "Merk T, Zhou J, Kutcher TP, Bezold G, Coon W, Ogg M, Hanish RR, Bao R, Hingorani R, Yi H, Belavadi V, Nitcheu GLT, Perry Z, Soubra S, Hamre TA, Mansourian K, Gobo VE, Zhou Y, Bechtold R, Jivnani L, Hildebrand A, Avendano-Ortega M, Giridharan N, Hayden BY, Heilbronner SR, Moukaddam N, Frączek TM, Herron JA, Goodman WK, Sheth SA, Provenza NR.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Merk T",
+       "lastName": "Merk",
+       "firstName": "Timon",
+       "initials": "T"
+      },
+      {
+       "fullName": "Zhou J",
+       "lastName": "Zhou",
+       "firstName": "Jeffrey",
+       "initials": "J"
+      },
+      {
+       "fullName": "Kutcher TP",
+       "lastName": "Kutcher",
+       "firstName": "Thomas",
+       "initials": "TP"
+      },
+      {
+       "fullName": "Provenza NR",
+       "lastName": "Provenza",
+       "firstName": "Nicole",
+       "initials": "NR"
+      }
+     ]
+    },
+    "pubYear": "2026",
+    "abstractText": "Invented text for the tests. The real abstract is not kept in this repository.",
+    "pubTypeList": {
+     "pubType": [
+      "Preprint"
+     ]
+    },
+    "bookOrReportDetails": {
+     "publisher": "medRxiv",
+     "yearOfPublication": 2026
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.64898/2026.12.10.26369886"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 0,
+    "hasReferences": "N",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "N",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2026-12-12",
+    "firstPublicationDate": "2026-12-10",
+    "firstIndexDate": "2026-12-12",
+    "hasEvaluations": "N"
+   }
+  ]
+ }
+}

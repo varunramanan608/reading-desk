@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- The same security rules as index.html, with one difference: this test page may run the
+     script written into it below. The real page may not. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://eutils.ncbi.nlm.nih.gov https://api.crossref.org http://localhost:* http://127.0.0.1:*; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types desk-data">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Reading Desk: the backup test</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../css/desk.css">
+<link rel="stylesheet" href="../../css/kept.css">
+</head>
+<body>
+<!-- The page for test 11 (the private backup). It is the Kept screen of the real page, with the
+     real js/core.js, js/store.js, js/sync.js, js/card.js and js/kept.js, and a small script that
+     does what tests/browser/backup_test.py tells it to: one browser stands for one device.
+     Opened by hand it shows an empty Kept screen and waits. Every paper it uses is invented. -->
+<header><div class="wrap">
+ <h1 id="date">Reading Desk</h1>
+ <p class="status" id="status"></p>
+ <nav aria-label="Pages"><a href="#kept" data-nav="kept">Kept</a></nav>
+</div></header>
+<p id="trouble" class="wrap trouble" role="alert" hidden></p>
+<main id="main" class="wrap" tabindex="-1"><p class="wait">Loading…</p></main>
+<p id="say" class="sr" role="status" aria-live="polite"></p>
+<p id="result" class="wrap"></p>
+
+<script>
+/* Before the page's own scripts: point the backup at the stand-in named in the address
+   (js/sync.js listens to this only on localhost and 127.0.0.1), and answer the one question
+   the Kept screen asks PubMed with invented authors, so that a test never calls PubMed. */
+(function () {
+  'use strict';
+  var api = new URLSearchParams(location.search).get('api');
+  try { if (api) { localStorage.setItem('rd.test.api', api); } } catch (e) { /* opened from disk in a browser without storage */ }
+  var realFetch = window.fetch;
+  window.TEST = {pubmedCalls: 0, pubmedDown: false};
+  window.fetch = function (address, options) {
+    if (String(address).indexOf('eutils.ncbi.nlm.nih.gov') < 0) { return realFetch.call(window, address, options); }
+    window.TEST.pubmedCalls += 1;
+    if (window.TEST.pubmedDown) { return Promise.reject(new TypeError('Failed to fetch')); }
+    var ids = (/[?&]id=([0-9,]+)/.exec(String(address)) || ['', ''])[1].split(',').filter(Boolean);
+    var result = {uids: ids};
+    ids.forEach(function (pmid) {
+      var n = Number(pmid) - 99000000;
+      result[pmid] = {uid: pmid, source: 'J Invent Stud', fulljournalname: 'Journal of Invented Studies', volume: String(10 + n % 5),
+        issue: String(1 + n % 4), pages: (100 + n) + '-' + (9 + n % 10),
+        authors: [{name: 'Firstauthor' + n + ' AB', authtype: 'Author'}, {name: 'van der Middle C', authtype: 'Author'},
+          {name: 'Invented Study Group', authtype: 'CollectiveName'}, {name: 'Lastauthor' + n + ' D Jr', authtype: 'Author'}]};
+    });
+    return Promise.resolve(new Response(JSON.stringify({result: result}), {status: 200, headers: {'Content-Type': 'application/json'}}));
+  };
+})();
+</script>
+<script src="../../js/core.js"></script>
+<script src="../../js/store.js"></script>
+<script src="../../js/sync.js"></script>
+<script src="../../js/card.js"></script>
+<script src="../../js/kept.js"></script>
+<script>
+/* The driver. It asks the stand-in for the next step, does it, and sends back what the page
+   then holds and shows. */
+(function () {
+  'use strict';
+  var device = new URLSearchParams(location.search).get('device') || '';
+  var RD = window.RD;
+
+  function sleep(ms) { return new Promise(function (go) { setTimeout(go, ms); }); }
+  function until(test, ms) {
+    var end = Date.now() + (ms || 10000);
+    return new Promise(function (done, fail) {
+      (function look() {
+        var ok = false;
+        try { ok = test(); } catch (e) { ok = false; }
+        if (ok) { done(); } else if (Date.now() > end) { fail(new Error('waited too long for: ' + test)); } else { setTimeout(look, 40); }
+      })();
+    });
+  }
+  function words(selector) {
+    var node = document.querySelector(selector);
+    return node ? node.textContent.replace(/\s+/g, ' ').trim() : '';
+  }
+
+  /* Invented papers, in the shape of the job's paper lines. */
+  function paper(n) {
+    return {id: '10.5555/invented.' + n, pmid: String(99000000 + n), t: 'Invented title number ' + n + ': a <i>test</i> of p &lt; 0.05',
+      fa: 'Firstauthor' + n, la: 'Lastauthor' + n, j: 'J Invent Stud', d: '2026-12-' + (10 + n % 18), cl: [], qs: n % 2 ? ['Q1'] : []};
+  }
+
+  async function showKept() {
+    if (location.hash !== '#kept') { location.hash = '#kept'; } else if (document.querySelector('section.kept')) { RD.refresh(); }
+    await until(function () { return document.querySelector('section.kept') && document.querySelector('section.kept').isConnected; });
+    await sleep(150);                          /* the wording of the questions arrives a moment later */
+  }
+
+  function snapshot() {
+    var box = document.querySelector('section.kept');
+    return {
+      device: RD.store.deviceId(),
+      kept: RD.store.kept().map(function (e) { return {id: e.paper.id, read: !!e.read, line: e.line || '', q: e.q || '', au: e.paper.au || []}; }),
+      cards: RD.store.seenCards(),
+      titles: RD.store.seenTitles(),
+      sync: RD.sync.state(),
+      hasKey: RD.sync._hasKey(),
+      hasVisit: RD.store.hasVisit(),
+      status: words('#kept-status'),
+      problem: words('#kept-problem'),
+      keySaid: words('#kept-key-said'),
+      said: words('#kept-said'),
+      importSaid: words('#kept-import-said'),
+      screen: box ? box.textContent.replace(/\s+/g, ' ') : '',
+      buttons: box ? Array.prototype.map.call(box.querySelectorAll('button, a'), function (b) { return b.textContent.replace(/\s+/g, ' ').trim(); }) : [],
+      formLink: (document.getElementById('kept-form') || {}).href || '',
+      wide: [window.innerWidth, document.documentElement.scrollWidth],
+      pubmedCalls: window.TEST.pubmedCalls
+    };
+  }
+
+  function find(text, row) {
+    var scope = document.querySelector('section.kept');
+    if (row) { scope = scope.querySelector('li[data-id="10.5555/invented.' + row + '"]'); }
+    if (!scope) { throw new Error('no such row: ' + row); }
+    var all = scope.querySelectorAll('button, a, summary');
+    for (var i = 0; i < all.length; i++) {
+      if (all[i].textContent.replace(/\s+/g, ' ').trim().indexOf(text) === 0 && !all[i].hidden) { return all[i]; }
+    }
+    throw new Error('nothing to press that starts with: ' + text);
+  }
+
+  var STEPS = {
+    show: async function () { await showKept(); return snapshot(); },
+    state: async function () { return snapshot(); },
+    keep: async function (a) { a.n.forEach(function (n) { RD.store.keep(paper(n), a.extra || {}); }); return snapshot(); },
+    saw: async function (a) {
+      (a.cards || []).forEach(function (id) { RD.store.sawCard(id, a.day); });
+      (a.titles || []).forEach(function (id) { RD.store.sawTitle(id, a.day); });
+      return snapshot();
+    },
+    set: async function (a) { RD.store.set(a.name, a.value); return snapshot(); },
+    unkeep: async function (a) { RD.store.unkeep('10.5555/invented.' + a.n); return snapshot(); },
+    sync: async function () { await RD.sync.now(); await sleep(50); return snapshot(); },
+    wait: async function (a) { await sleep(a.ms); return snapshot(); },
+    /* through the screen, as the reader does it: paste the key, press Connect */
+    connect: async function (a) {
+      await showKept();
+      var input = document.getElementById('kept-key');
+      if (!input) { throw new Error('the Kept screen shows no box for a key'); }
+      input.value = a.key;
+      document.getElementById('kept-connect').click();
+      await until(function () { return !/Checking the key/.test(words('#kept-key-said')) && !RD.sync._busy(); }, 20000);
+      await sleep(100);
+      return snapshot();
+    },
+    click: async function (a) {
+      find(a.text, a.row).click();
+      if (a.busy) { await sleep(100); await until(function () { return !RD.sync._busy(); }, 20000); }
+      await sleep(a.ms || 100);
+      return snapshot();
+    },
+    /* type into the box that now has the focus (the "I'd cite this for…" box), then press Enter */
+    typeLine: async function (a) {
+      var input = document.activeElement;
+      if (!input || input.tagName !== 'INPUT' || input.type !== 'text') { throw new Error('no text box has the focus'); }
+      var label = document.querySelector('label[for="' + input.id + '"]');
+      input.value = a.text;
+      input.dispatchEvent(new KeyboardEvent('keydown', {key: 'Enter', bubbles: true}));
+      await sleep(100);
+      var s = snapshot();
+      s.label = label ? label.textContent : '';
+      return s;
+    },
+    /* select papers for an export, as the reader does: by their boxes */
+    tick: async function (a) {
+      a.rows.forEach(function (n) {
+        var box = document.querySelector('li[data-id="10.5555/invented.' + n + '"] input.kept-tick');
+        if (!box) { throw new Error('no box to select paper ' + n); }
+        box.click();
+      });
+      await sleep(50);
+      return snapshot();
+    },
+    choose: async function (a) {
+      var select = document.querySelector('li[data-id="10.5555/invented.' + a.row + '"] select');
+      select.value = a.q;
+      select.dispatchEvent(new Event('change', {bubbles: true}));
+      await sleep(50);
+      var s = snapshot();
+      s.options = Array.prototype.map.call(select.options, function (o) { return o.textContent; });
+      return s;
+    },
+    importText: async function (a) {
+      await showKept();
+      var input = document.getElementById('kept-file');
+      var carrier = new DataTransfer();
+      carrier.items.add(new File([a.text], a.name || 'invented.json', {type: 'application/json'}));
+      input.files = carrier.files;
+      input.dispatchEvent(new Event('change', {bubbles: true}));
+      await until(function () { return words('#kept-import-said') !== ''; });
+      return snapshot();
+    },
+    exported: async function (a) {
+      var text = JSON.stringify(RD.store.exportAll());
+      return {text: text, holdsKey: a.key ? text.indexOf(a.key) >= 0 : false};
+    },
+    ris: async function () {
+      var items = RD.store.kept().map(function (e) { return {paper: e.paper, line: e.line, q: e.q}; });
+      return {ris: RD.kept.ris(items), count: items.length};
+    },
+    /* where on this device the key can be found: it must be "rd.key" and nowhere else */
+    leaks: async function (a) {
+      var where = [];
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (String(localStorage.getItem(k)).indexOf(a.key) >= 0) { where.push(k); }
+      }
+      return {where: where, inPage: document.documentElement.textContent.indexOf(a.key) >= 0, inAddress: location.href.indexOf(a.key) >= 0};
+    },
+    local: async function (a) {
+      if (a.value === null || a.value === undefined) { localStorage.removeItem(a.key); } else { localStorage.setItem(a.key, a.value); }
+      return {done: true};
+    },
+    pubmed: async function (a) { window.TEST.pubmedDown = !!a.down; return {done: true}; },
+    clear: async function () { localStorage.clear(); return {reload: true}; },
+    reload: async function () { RD.store._flush(); return {reload: true}; }
+  };
+
+  async function fromDisk() {
+    /* Opened from disk: there is no stand-in to talk to. Try to give the page a key and write down what it says. */
+    var out = document.getElementById('result'), said = '';
+    await showKept();
+    try { await RD.sync.connect('github_pat_invented_key_for_the_disk_test_0001'); said = 'ACCEPTED'; } catch (e) { said = e.message; }
+    var stored = false;
+    try { stored = !!localStorage.getItem('rd.key'); } catch (e) { stored = false; }
+    RD.store.keep(paper(1));
+    out.textContent = 'DISK-TEST refused=[' + said + '] stored=[' + stored + '] box=[' + !!document.getElementById('kept-key') +
+      '] note=[' + words('#kept-disk') + '] status=[' + words('#kept-status') + '] kept=[' + RD.store.kept().length + ']';
+  }
+
+  async function loop() {
+    await until(function () { return RD.store && RD.sync && RD.kept; });
+    for (;;) {
+      var command = null;
+      try {
+        command = await (await fetch('/control/next?device=' + encodeURIComponent(device), {cache: 'no-store'})).json();
+      } catch (e) {
+        await sleep(500);
+        continue;
+      }
+      if (!command || !STEPS[command.step]) { continue; }
+      var result = {id: command.id, device: device, ok: true, data: null, error: ''};
+      try {
+        result.data = await STEPS[command.step](command.args || {});
+      } catch (e) {
+        result.ok = false;
+        result.error = String((e && e.message) || e);
+      }
+      await fetch('/control/done', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(result)});
+      if (result.data && result.data.reload) { location.reload(); return; }
+    }
+  }
+
+  if (location.protocol === 'file:') { fromDisk(); } else if (device) { loop(); }
+})();
+</script>
+</body>
+</html>

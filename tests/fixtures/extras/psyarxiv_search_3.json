@@ -1,0 +1,419 @@
+{
+ "total": 4,
+ "page": 1,
+ "perPage": 50,
+ "results": [
+  {
+   "id": "wwpjb",
+   "title": "Negative emotion prediction errors are linked to maladaptive urges and behavior: Evidence from binge eating",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "snippet": "Invented snippet for the tests.",
+   "state": "published",
+   "version": 1,
+   "doi": "10.31234/wwpjb_v1",
+   "publicationDoi": null,
+   "firstPostedAt": "2026-12-24 13:26:56",
+   "versionPostedAt": "2026-12-24 13:26:56",
+   "license": {
+    "id": "563c1cf88c5e4a3877f9e96a",
+    "name": "CC BY 4.0"
+   },
+   "authors": [
+    {
+     "id": "",
+     "name": "Laura A. Berner",
+     "givenName": "Laura A.",
+     "familyName": "Berner",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Jiulin Dai",
+     "givenName": "Jiulin",
+     "familyName": "Dai",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Blair R. K. Shevlin",
+     "givenName": "Blair R. K.",
+     "familyName": "Shevlin",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Sila Sozeri",
+     "givenName": "Sila",
+     "familyName": "Sozeri",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Joseph Heffner",
+     "givenName": "Joseph",
+     "familyName": "Heffner",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Glen Forester",
+     "givenName": "Glen",
+     "familyName": "Forester",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Lauren Schaefer",
+     "givenName": "Lauren",
+     "familyName": "Schaefer",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Jeffrey S. Johnson",
+     "givenName": "Jeffrey S.",
+     "familyName": "Johnson",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Alexa Krugel",
+     "givenName": "Alexa",
+     "familyName": "Krugel",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Thalia Viranda",
+     "givenName": "Thalia",
+     "familyName": "Viranda",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    }
+   ],
+   "authorCount": 10,
+   "subjects": [
+    {
+     "id": "5b4e7425c6983001430b6c1e",
+     "name": "Social and Behavioral Sciences"
+    },
+    {
+     "id": "5b4e7425c6983001430b6c1f",
+     "name": "Clinical Psychology"
+    },
+    {
+     "id": "5b4e7427c6983001430b6c8c",
+     "name": "Cognitive Psychology"
+    },
+    {
+     "id": "5b4e7426c6983001430b6c58",
+     "name": "Emotion"
+    },
+    {
+     "id": "5b4e7425c6983001430b6c28",
+     "name": "Feeding and Eating Disorders"
+    },
+    {
+     "id": "5b4e7429c6983001430b6cfb",
+     "name": "Judgment and Decision Making"
+    }
+   ],
+   "tags": [],
+   "hasData": false,
+   "hasPrereg": false,
+   "language": "en",
+   "url": "/preprint/wwpjb"
+  },
+  {
+   "id": "h42q2",
+   "title": "Improving the measurement of asymmetric learning in computational psychiatry",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "snippet": "Invented snippet for the tests.",
+   "state": "published",
+   "version": 1,
+   "doi": "10.31234/h42q2_v1",
+   "publicationDoi": null,
+   "firstPostedAt": "2026-12-15 18:49:06",
+   "versionPostedAt": "2026-12-15 18:49:06",
+   "license": {
+    "id": "563c1cf88c5e4a3877f9e96a",
+    "name": "CC BY 4.0"
+   },
+   "authors": [
+    {
+     "id": "",
+     "name": "Samuel Zorowitz",
+     "givenName": "Samuel",
+     "familyName": "Zorowitz",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Gili Karni",
+     "givenName": "Gili",
+     "familyName": "Karni",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Jialing Ding",
+     "givenName": "Jialing",
+     "familyName": "Ding",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Livia Qoshe",
+     "givenName": "Livia",
+     "familyName": "Qoshe",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Yael Niv",
+     "givenName": "Yael",
+     "familyName": "Niv",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    }
+   ],
+   "authorCount": 5,
+   "subjects": [
+    {
+     "id": "5b4e7427c6983001430b6c8c",
+     "name": "Cognitive Psychology"
+    },
+    {
+     "id": "5b4e7429c6983001430b6cea",
+     "name": "Learning"
+    }
+   ],
+   "tags": [],
+   "hasData": false,
+   "hasPrereg": false,
+   "language": "en",
+   "url": "/preprint/h42q2"
+  },
+  {
+   "id": "jhgse",
+   "title": "Large language models map bodily experience across psychoactive drugs",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "snippet": "Invented snippet for the tests.",
+   "state": "published",
+   "version": 2,
+   "doi": "10.31234/jhgse_v2",
+   "publicationDoi": null,
+   "firstPostedAt": "2026-12-10 21:21:57",
+   "versionPostedAt": "2026-12-14 14:49:08",
+   "license": {
+    "id": "563c1cf88c5e4a3877f9e96a",
+    "name": "CC BY 4.0"
+   },
+   "authors": [
+    {
+     "id": "",
+     "name": "Francesco Bavato",
+     "givenName": "Francesco",
+     "familyName": "Bavato",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Francesca Fardo",
+     "givenName": "Francesca",
+     "familyName": "Fardo",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Ashley Tyrer",
+     "givenName": "Ashley",
+     "familyName": "Tyrer",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Natasha Mason",
+     "givenName": "Natasha",
+     "familyName": "Mason",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Johannes Ramaekers",
+     "givenName": "Johannes",
+     "familyName": "Ramaekers",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    },
+    {
+     "id": "",
+     "name": "Micah Allen",
+     "givenName": "Micah",
+     "familyName": "Allen",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    }
+   ],
+   "authorCount": 6,
+   "subjects": [
+    {
+     "id": "5b4e7425c6983001430b6c1b",
+     "name": "Neuroscience"
+    },
+    {
+     "id": "5b4e7424c6983001430b6c18",
+     "name": "Psychiatry"
+    },
+    {
+     "id": "5b4e7425c6983001430b6c23",
+     "name": "Cognitive Neuroscience"
+    },
+    {
+     "id": "5b4e7427c6983001430b6c8c",
+     "name": "Cognitive Psychology"
+    },
+    {
+     "id": "5b4e7425c6983001430b6c1c",
+     "name": "Computational Neuroscience"
+    },
+    {
+     "id": "5b4e7429c6983001430b6cf4",
+     "name": "Computational Linguistics"
+    },
+    {
+     "id": "5b4e7429c6983001430b6cf8",
+     "name": "Consciousness"
+    }
+   ],
+   "tags": [],
+   "hasData": false,
+   "hasPrereg": false,
+   "language": "en",
+   "url": "/preprint/jhgse"
+  },
+  {
+   "id": "pwgvn",
+   "title": "Allostasis as Anticipatory Hierarchical Control without Prediction: A Computational Model",
+   "abstract": "Invented text for the tests. The real abstract is not kept in this repository.",
+   "snippet": "Invented snippet for the tests.",
+   "state": "published",
+   "version": 1,
+   "doi": "10.31234/pwgvn_v1",
+   "publicationDoi": null,
+   "firstPostedAt": "2026-12-11 18:58:33",
+   "versionPostedAt": "2026-12-11 18:58:33",
+   "license": {
+    "id": "563c1cf88c5e4a3877f9e96a",
+    "name": "CC BY 4.0"
+   },
+   "authors": [
+    {
+     "id": "",
+     "name": "Warren Mansell",
+     "givenName": "Warren",
+     "familyName": "Mansell",
+     "orcid": null,
+     "orcidVerified": false,
+     "affiliation": null,
+     "affiliationRor": null
+    }
+   ],
+   "authorCount": 1,
+   "subjects": [
+    {
+     "id": "5b4e7424c6983001430b6c1a",
+     "name": "Engineering Psychology"
+    },
+    {
+     "id": "5b4e7425c6983001430b6c21",
+     "name": "Life Sciences"
+    },
+    {
+     "id": "5b4e7424c6983001430b6c19",
+     "name": "Meta-science"
+    },
+    {
+     "id": "5b4e7425c6983001430b6c1b",
+     "name": "Neuroscience"
+    },
+    {
+     "id": "5b4e7424c6983001430b6c18",
+     "name": "Psychiatry"
+    },
+    {
+     "id": "5b4e7425c6983001430b6c1e",
+     "name": "Social and Behavioral Sciences"
+    }
+   ],
+   "tags": [],
+   "hasData": true,
+   "hasPrereg": false,
+   "language": "en",
+   "url": "/preprint/pwgvn"
+  }
+ ],
+ "interpreted": "\"computational psychiatry\"",
+ "links": {
+  "self": "/api/v1/preprints?from=2026-11-15&per_page=50&q=%22computational+psychiatry%22&sort=newest&page=1"
+ }
+}

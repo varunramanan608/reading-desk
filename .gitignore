@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp
+# Files the reader exports from Kept. They must never be committed: this repository is public.
+reading-desk-copy-*.json
+reading-desk-my-lines-*.txt
+reading-desk-*.ris

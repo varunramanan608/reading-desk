@@ -1,0 +1,129 @@
+# Reading Desk: the health check, as a button.
+#
+# How to use it: on GitHub open the Actions tab, choose "Check" on the left, press "Run workflow".
+# There is nothing to install. A few minutes later the run's page says, in plain English,
+# what is wrong. A green tick means nothing is.
+#
+#   Offline half (under a minute, no network): is the code sound? Do the settings and the data parse?
+#   Live half (one small request to each source): has a source moved, changed shape or gone silent?
+#
+# This workflow changes nothing. It only reads: the files of this repository, and (with
+# "actions: read") when GitHub last started the schedule. It keeps the same rules as refresh.yml:
+# only "run:" steps, "ubuntu-latest", whatever python3 that has, no version header.
+
+name: Check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: check
+  cancel-in-progress: true
+
+env:
+  TZ: UTC
+  PYTHONDONTWRITEBYTECODE: '1'
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    # Longer than the step limits below added together.
+    timeout-minutes: 25
+    steps:
+
+      - name: Copy the repository
+        timeout-minutes: 5
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          set +e
+          # GitHub may refuse a download without a sign-in, even of a public repository, so the
+          # token is sent with the very first request. Keep "tr -d": base64 wraps long lines.
+          AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 | tr -d '\n')
+          echo "::add-mask::$AUTH"
+          for TRY in 1 2 3; do
+            rm -rf site
+            if git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $AUTH" \
+                clone --depth 1 "https://github.com/$GITHUB_REPOSITORY.git" site; then
+              echo "Copied $GITHUB_REPOSITORY."
+              exit 0
+            fi
+            echo "Could not copy the repository (try $TRY of 3)."
+            sleep $((TRY * 20))
+          done
+          echo "The repository could not be copied, so nothing can be checked."
+          exit 1
+
+      - name: Offline half - is the code sound?
+        timeout-minutes: 6
+        run: |
+          set -u
+          set +e
+          cd site || exit 1
+          python3 --version
+          python3 check/offline.py > "$RUNNER_TEMP/offline.txt" 2>&1
+          echo "$?" > "$RUNNER_TEMP/offline.status"
+          cat "$RUNNER_TEMP/offline.txt"
+          exit 0
+
+      - name: Live half - has a source moved or changed?
+        if: ${{ !cancelled() }}
+        timeout-minutes: 8
+        env:
+          # Used only for the questions to GitHub about this repository. Never printed.
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          set +e
+          cd site || exit 1
+          python3 check/live.py > "$RUNNER_TEMP/live.txt" 2>&1
+          echo "$?" > "$RUNNER_TEMP/live.status"
+          cat "$RUNNER_TEMP/live.txt"
+          exit 0
+
+      - name: Say what is wrong
+        if: ${{ !cancelled() }}
+        timeout-minutes: 2
+        run: |
+          set -u
+          set +e
+          OUT="$RUNNER_TEMP"
+          OFFLINE=$(cat "$OUT/offline.status" 2>/dev/null || echo none)
+          LIVE=$(cat "$OUT/live.status" 2>/dev/null || echo none)
+          SUMMARY="${GITHUB_STEP_SUMMARY:-/dev/null}"
+          BAD=0
+          # The same report goes to the log and to the run's summary page.
+          for HALF in offline live; do
+            {
+              echo "### The $HALF half"
+              echo
+              echo '```text'
+              cat "$OUT/$HALF.txt" 2>/dev/null || echo "This half did not run."
+              echo '```'
+              echo
+            } >> "$SUMMARY"
+          done
+          case "$OFFLINE" in
+            0)    echo "Offline half: nothing wrong." ;;
+            none) echo "PROBLEM: the offline half did not run."; BAD=1 ;;
+            *)    echo "PROBLEM: the offline half found something wrong. Its report is in the step above."; BAD=1 ;;
+          esac
+          case "$LIVE" in
+            0)    echo "Live half: nothing wrong." ;;
+            none) echo "PROBLEM: the live half did not run."; BAD=1 ;;
+            *)    echo "PROBLEM: the live half found something wrong. Its report is in the step above."; BAD=1 ;;
+          esac
+          if [ "$BAD" = "1" ]; then
+            echo "What to do with each problem is in README.md. REPAIR.md is a ready-made message"
+            echo "for an AI assistant: give it that file together with the two reports."
+          fi
+          exit "$BAD"
