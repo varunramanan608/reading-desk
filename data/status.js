@@ -1,10 +1,10 @@
 DESK.status({
- "run": "2026-12-30T12:21:54Z",
+ "run": "2026-12-31T01:46:20Z",
  "ok": true,
  "cause": "",
- "last_ok": "2026-12-30T12:21:54Z",
- "checked": 32,
- "newest_day": "2026-12-30",
+ "last_ok": "2026-12-31T01:46:20Z",
+ "checked": 37,
+ "newest_day": "2026-12-31",
  "sources": {
   "search:focus": {
    "label": "Your focus",
@@ -12,7 +12,7 @@ DESK.status({
    "essential": true,
    "ok": true,
    "newest": "2026-12-30",
-   "last_ok": "2026-12-30T12:21:54Z",
+   "last_ok": "2026-12-31T01:46:20Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -22,7 +22,7 @@ DESK.status({
    "essential": true,
    "ok": true,
    "newest": "2026-12-30",
-   "last_ok": "2026-12-30T12:21:54Z",
+   "last_ok": "2026-12-31T01:46:20Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -32,7 +32,7 @@ DESK.status({
    "essential": true,
    "ok": true,
    "newest": "2026-12-30",
-   "last_ok": "2026-12-30T12:21:54Z",
+   "last_ok": "2026-12-31T01:46:20Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -42,7 +42,7 @@ DESK.status({
    "essential": true,
    "ok": true,
    "newest": "2026-12-30",
-   "last_ok": "2026-12-30T12:21:54Z",
+   "last_ok": "2026-12-31T01:46:20Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -52,7 +52,7 @@ DESK.status({
    "essential": true,
    "ok": true,
    "newest": "2026-12-30",
-   "last_ok": "2026-12-30T12:21:54Z",
+   "last_ok": "2026-12-31T01:46:20Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -62,7 +62,7 @@ DESK.status({
    "essential": true,
    "ok": true,
    "newest": "2026-12-30",
-   "last_ok": "2026-12-30T12:21:54Z",
+   "last_ok": "2026-12-31T01:46:20Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -72,7 +72,7 @@ DESK.status({
    "essential": true,
    "ok": true,
    "newest": "2026-12-30",
-   "last_ok": "2026-12-30T12:21:54Z",
+   "last_ok": "2026-12-31T01:46:20Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -81,8 +81,8 @@ DESK.status({
    "kind": "search",
    "essential": true,
    "ok": true,
-   "newest": "2026-12-29",
-   "last_ok": "2026-12-30T12:21:54Z",
+   "newest": "2026-12-30",
+   "last_ok": "2026-12-31T01:46:20Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -91,8 +91,8 @@ DESK.status({
    "kind": "watch",
    "essential": true,
    "ok": true,
-   "newest": "2026-12-30",
-   "last_ok": "2026-12-30T12:21:54Z",
+   "newest": "2026-12-31",
+   "last_ok": "2026-12-31T01:46:20Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -100,11 +100,11 @@ DESK.status({
    "label": "Reference lists",
    "kind": "extra",
    "essential": false,
-   "ok": false,
+   "ok": true,
    "newest": "",
-   "last_ok": "",
+   "last_ok": "2026-12-31T01:46:20Z",
    "incomplete_since": null,
-   "why": "Has not run yet."
+   "why": ""
   },
   "preprints": {
    "label": "Preprint servers",
@@ -112,7 +112,7 @@ DESK.status({
    "essential": false,
    "ok": true,
    "newest": "2026-12-30",
-   "last_ok": "2026-12-30T12:21:54Z",
+   "last_ok": "2026-12-31T01:46:20Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -122,7 +122,7 @@ DESK.status({
    "essential": false,
    "ok": true,
    "newest": "2026-12-29",
-   "last_ok": "2026-12-30T12:21:54Z",
+   "last_ok": "2026-12-31T01:46:20Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -140,23 +140,23 @@ DESK.status({
  "bars": {
   "card": {
    "focus": [
-    8.38,
+    8.37,
     4
    ],
    "ephys": [
-    8.8,
-    6
+    8.77,
+    4
    ],
    "neuromod": [
-    9.89,
+    9.86,
     2
    ],
    "neurosurgery": [
-    8.52,
-    3
+    8.27,
+    4
    ],
    "molecular": [
-    8.37,
+    8.28,
     3
    ],
    "task": [
@@ -164,12 +164,12 @@ DESK.status({
     3
    ],
    "comp": [
-    7.58,
+    7.47,
     3
    ],
    "leading": [
-    5.46,
-    3
+    5.26,
+    4
    ]
   },
   "list": {
@@ -179,45 +179,45 @@ DESK.status({
    ],
    "ephys": [
     5.88,
-    2
+    1
    ],
    "neuromod": [
-    8.4,
+    8.35,
     3
    ],
    "neurosurgery": [
-    6.13,
-    2
+    6.1,
+    3
    ],
    "molecular": [
-    5.9,
-    1
+    5.89,
+    3
    ],
    "task": [
     5.27,
     1
    ],
    "comp": [
-    3.84,
-    2
+    3.81,
+    1
    ],
    "leading": [
-    3.36,
+    3.28,
     3
    ]
   },
   "sd": {
-   "focus": 3.143,
-   "ephys": 1.086,
-   "neuromod": 0.778,
-   "neurosurgery": 0.982,
-   "molecular": 1.045,
+   "focus": 3.157,
+   "ephys": 1.075,
+   "neuromod": 0.703,
+   "neurosurgery": 0.942,
+   "molecular": 1.05,
    "task": 1.216,
-   "comp": 1.315,
-   "leading": 1.879
+   "comp": 1.267,
+   "leading": 1.835
   },
   "history_days": 90,
-  "preprint_cards": 0
+  "preprint_cards": 2
  },
  "files": {
   "days": [
@@ -250,7 +250,8 @@ DESK.status({
    "2026-12-27",
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "months": [
    "2025-01",

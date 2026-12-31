@@ -15,26 +15,33 @@
    "10.1186/s12888-026-08745-z": "2026-12-30",
    "10.1186/s12888-026-08812-5": "2026-12-30"
   },
-  "newest": "2026-12-30",
+  "newest": "2026-12-31",
   "references": {
-   "waiting": {}
+   "waiting": {
+    "10.3791/71309": {
+     "asked": 1,
+     "doi": "10.3791/71309",
+     "next": "2027-01-30",
+     "since": "2026-12-31"
+    }
+   }
   },
-  "through": "2026-12-30"
+  "through": "2026-12-31"
  },
  "preprints": {
   "biorxiv": {
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "newest": "2026-12-30",
    "seen": {
     "biorxiv/neuroscience": "2026-12-30",
-    "medrxiv/addiction_medicine": "2026-12-28",
-    "medrxiv/genetic_and_genomic_medicine": "2026-12-29",
-    "medrxiv/neurology": "2026-12-29",
-    "medrxiv/psychiatry_and_clinical_psychology": "2026-12-29"
+    "medrxiv/addiction_medicine": "2026-12-30",
+    "medrxiv/genetic_and_genomic_medicine": "2026-12-30",
+    "medrxiv/neurology": "2026-12-30",
+    "medrxiv/psychiatry_and_clinical_psychology": "2026-12-30"
    }
   },
   "europepmc": {
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "newest": "2026-12-28",
    "newest_by_server": {
     "F1000Res": "2026-12-24",
@@ -46,9 +53,9 @@
    }
   },
   "incomplete_since": null,
-  "last_ok": "2026-12-30",
+  "last_ok": "2026-12-31",
   "psyarxiv": {
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "newest": "2026-12-24"
   },
   "why": ""
@@ -58,64 +65,72 @@
   "searches": {
    "comp": {
     "counts": {
-     "2026-12-30": 5.98
+     "2026-12-30": 5.98,
+     "2026-12-31": 4.0
     },
     "newest": "2026-12-30",
-    "through": "2026-12-30"
+    "through": "2026-12-31"
    },
    "ephys": {
     "counts": {
-     "2026-12-30": 13.55
+     "2026-12-30": 13.55,
+     "2026-12-31": 12.38
     },
     "newest": "2026-12-30",
-    "through": "2026-12-30"
+    "through": "2026-12-31"
    },
    "focus": {
     "counts": {
-     "2026-12-30": 9.88
+     "2026-12-30": 9.88,
+     "2026-12-31": 7.69
     },
     "newest": "2026-12-30",
-    "through": "2026-12-30"
+    "through": "2026-12-31"
    },
    "leading": {
     "counts": {
-     "2026-12-30": 19.5
+     "2026-12-30": 19.5,
+     "2026-12-31": 12.5
     },
-    "newest": "2026-12-29",
-    "through": "2026-12-30"
+    "newest": "2026-12-30",
+    "through": "2026-12-31"
    },
    "molecular": {
     "counts": {
-     "2026-12-30": 16.18
+     "2026-12-30": 16.18,
+     "2026-12-31": 11.06
     },
     "newest": "2026-12-30",
-    "through": "2026-12-30"
+    "through": "2026-12-31"
    },
    "neuromod": {
     "counts": {
-     "2026-12-30": 16.89
+     "2026-12-30": 16.89,
+     "2026-12-31": 16.06
     },
     "newest": "2026-12-30",
-    "through": "2026-12-30"
+    "through": "2026-12-31"
    },
    "neurosurgery": {
     "counts": {
-     "2026-12-30": 9.72
+     "2026-12-30": 9.72,
+     "2026-12-31": 9.19
     },
     "newest": "2026-12-30",
-    "through": "2026-12-30"
+    "through": "2026-12-31"
    },
    "task": {
     "counts": {
-     "2026-12-30": 9.03
+     "2026-12-30": 9.03,
+     "2026-12-31": 7.38
     },
     "newest": "2026-12-30",
-    "through": "2026-12-30"
+    "through": "2026-12-31"
    }
   }
  },
  "refresh": {
-  "last_good": "2026-12-30"
+  "last_good": "2026-12-31"
  },
  "trials": {
   "count": 624,
@@ -482,7 +497,7 @@
     "2026-12-30"
    ]
   },
-  "last_ok": "2026-12-30",
+  "last_ok": "2026-12-31",
   "newest": "2026-12-29",
   "notices": [],
   "since": "2026-11-30",
@@ -522,11 +537,14 @@
    "yearly": false
   },
   "journals": {
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "done": [
     "Brain Stimulation",
     "Biological Psychiatry",
-    "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging"
+    "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
+    "Molecular Psychiatry",
+    "Neuropsychopharmacology",
+    "Neurosurgery"
    ],
    "dropped": {},
    "month": "2026-12",
@@ -539,26 +557,23 @@
     ],
     "Brain Stimulation": [
      0.98
+    ],
+    "Molecular Psychiatry": [
+     1.0
+    ],
+    "Neuropsychopharmacology": [
+     1.0
+    ],
+    "Neurosurgery": [
+     0.97
     ]
    },
    "today": 3
   },
   "lists": {
    "asked": 12,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "queue": [
-    "10.1016/j.clinph.2026.2112507",
-    "10.1016/j.brs.2026.103291",
-    "10.3390/ejihpe16120193",
-    "10.1016/j.nicl.2026.104105",
-    "10.62641/aep.2372",
-    "10.62641/aep.2312",
-    "10.1109/embc60369.2026.11837012",
-    "10.1093/brain/awag455",
-    "10.1016/j.bpsc.2026.12.003",
-    "10.1093/brain/awag454",
-    "10.1016/j.brs.2026.103290",
-    "10.1002/cns.71334",
     "10.1017/cjn.2026.10716",
     "10.1016/j.josat.2026.210181",
     "10.1016/j.neubiorev.2026.107152",
@@ -693,9 +708,25 @@
     "10.1016/j.neurot.2026.e01104"
    ],
    "wait": {
+    "10.1093/brain/awag454": [
+     "2026-12-22",
+     "2026-12-31"
+    ],
+    "10.1093/brain/awag455": [
+     "2026-12-23",
+     "2026-12-31"
+    ],
     "10.20944/preprints202611.2473.v1": [
      "2026-12-30",
      "2026-12-30"
+    ],
+    "10.62641/aep.2312": [
+     "2026-12-23",
+     "2026-12-31"
+    ],
+    "10.62641/aep.2372": [
+     "2026-12-23",
+     "2026-12-31"
     ],
     "10.64898/2026.12.22.26371199": [
      "2026-12-30",
@@ -770,11 +801,11 @@
     "ok": true
    },
    "issue": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "ok": true
    },
    "journals": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "ok": true
    },
    "missed": {
@@ -782,15 +813,15 @@
     "ok": true
    },
    "old_references": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "ok": true
    },
    "questions": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "ok": true
    },
    "references": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "ok": true
    },
    "retractions": {
