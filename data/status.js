@@ -1,9 +1,9 @@
 DESK.status({
- "run": "2026-12-31T01:46:20Z",
+ "run": "2026-12-31T20:36:55Z",
  "ok": true,
  "cause": "",
- "last_ok": "2026-12-31T01:46:20Z",
- "checked": 37,
+ "last_ok": "2026-12-31T20:36:55Z",
+ "checked": 106,
  "newest_day": "2026-12-31",
  "sources": {
   "search:focus": {
@@ -11,8 +11,8 @@ DESK.status({
    "kind": "search",
    "essential": true,
    "ok": true,
-   "newest": "2026-12-30",
-   "last_ok": "2026-12-31T01:46:20Z",
+   "newest": "2026-12-31",
+   "last_ok": "2026-12-31T20:36:55Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -21,8 +21,8 @@ DESK.status({
    "kind": "search",
    "essential": true,
    "ok": true,
-   "newest": "2026-12-30",
-   "last_ok": "2026-12-31T01:46:20Z",
+   "newest": "2026-12-31",
+   "last_ok": "2026-12-31T20:36:55Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -31,8 +31,8 @@ DESK.status({
    "kind": "search",
    "essential": true,
    "ok": true,
-   "newest": "2026-12-30",
-   "last_ok": "2026-12-31T01:46:20Z",
+   "newest": "2026-12-31",
+   "last_ok": "2026-12-31T20:36:55Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -41,8 +41,8 @@ DESK.status({
    "kind": "search",
    "essential": true,
    "ok": true,
-   "newest": "2026-12-30",
-   "last_ok": "2026-12-31T01:46:20Z",
+   "newest": "2026-12-31",
+   "last_ok": "2026-12-31T20:36:55Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -51,8 +51,8 @@ DESK.status({
    "kind": "search",
    "essential": true,
    "ok": true,
-   "newest": "2026-12-30",
-   "last_ok": "2026-12-31T01:46:20Z",
+   "newest": "2026-12-31",
+   "last_ok": "2026-12-31T20:36:55Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -61,8 +61,8 @@ DESK.status({
    "kind": "search",
    "essential": true,
    "ok": true,
-   "newest": "2026-12-30",
-   "last_ok": "2026-12-31T01:46:20Z",
+   "newest": "2026-12-31",
+   "last_ok": "2026-12-31T20:36:55Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -71,8 +71,8 @@ DESK.status({
    "kind": "search",
    "essential": true,
    "ok": true,
-   "newest": "2026-12-30",
-   "last_ok": "2026-12-31T01:46:20Z",
+   "newest": "2026-12-31",
+   "last_ok": "2026-12-31T20:36:55Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -81,8 +81,8 @@ DESK.status({
    "kind": "search",
    "essential": true,
    "ok": true,
-   "newest": "2026-12-30",
-   "last_ok": "2026-12-31T01:46:20Z",
+   "newest": "2026-12-31",
+   "last_ok": "2026-12-31T20:36:55Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -92,7 +92,7 @@ DESK.status({
    "essential": true,
    "ok": true,
    "newest": "2026-12-31",
-   "last_ok": "2026-12-31T01:46:20Z",
+   "last_ok": "2026-12-31T20:36:55Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -101,8 +101,8 @@ DESK.status({
    "kind": "extra",
    "essential": false,
    "ok": true,
-   "newest": "",
-   "last_ok": "2026-12-31T01:46:20Z",
+   "newest": "2026-12-31",
+   "last_ok": "2026-12-31T20:36:55Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -111,8 +111,8 @@ DESK.status({
    "kind": "extra",
    "essential": false,
    "ok": true,
-   "newest": "2026-12-30",
-   "last_ok": "2026-12-31T01:46:20Z",
+   "newest": "2026-12-31",
+   "last_ok": "2026-12-31T20:36:55Z",
    "incomplete_since": null,
    "why": ""
   },
@@ -122,7 +122,7 @@ DESK.status({
    "essential": false,
    "ok": true,
    "newest": "2026-12-29",
-   "last_ok": "2026-12-31T01:46:20Z",
+   "last_ok": "2026-12-31T20:36:55Z",
    "incomplete_since": null,
    "why": ""
   },
