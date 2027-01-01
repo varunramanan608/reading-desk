@@ -100,13 +100,13 @@ DESK.living({
   "Q5": {
    "newest": [
     "10.1016/j.nicl.2026.104105",
+    "10.1016/j.biopsych.2026.12.008",
     "10.21203/rs.3.rs-11736537/v1",
     "10.2147/ndt.s647520",
     "10.3389/fpsyt.2026.2017990",
     "10.1016/j.bas.2026.107745",
     "10.1002/advs.78775",
-    "10.1016/j.neurot.2026.e01104",
-    "10.1016/j.neurot.2026.e01094"
+    "10.1016/j.neurot.2026.e01104"
    ],
    "not_in_table": [],
    "to_report": []
@@ -154,14 +154,14 @@ DESK.living({
   },
   "Q8": {
    "newest": [
+    "10.1016/j.josat.2026.210181",
+    "10.1016/j.neubiorev.2026.107152",
+    "10.1016/j.neuropharm.2026.111320",
     "10.3389/fpsyt.2026.1968424",
     "10.3389/fpsyt.2026.1928163",
     "10.1002/cns.71166",
     "10.1038/s41380-026-03846-3",
-    "10.3389/fneur.2026.1866761",
-    "10.1016/j.drugalcdep.2026.113297",
-    "10.1002/brb3.71605",
-    "10.3389/fneur.2026.1810254"
+    "10.3389/fneur.2026.1866761"
    ],
    "not_in_table": [
     "10.3389/fpsyt.2026.1928163",
@@ -266,9 +266,9 @@ DESK.living({
     "10.1016/j.clinph.2026.2112507",
     "10.21203/rs.3.rs-10640923/v1",
     "10.1016/j.nicl.2026.104105",
-    "10.3389/fpsyt.2026.1968424",
-    "10.3389/fpsyt.2026.1931768",
-    "10.31083/ap53272"
+    "10.1016/j.josat.2026.210181",
+    "10.1016/j.neubiorev.2026.107152",
+    "10.1016/j.biopsych.2026.12.008"
    ],
    "not_in_table": [
     "10.21203/rs.3.rs-11164315/v1",
@@ -369,11 +369,165 @@ DESK.living({
   }
  },
  "builds_on_now": {
-  "made": "2026-12-30",
-  "works": []
+  "made": "2027-01-01",
+  "works": [
+   {
+    "pmid": "38985492",
+    "doi": "10.1001/jamapsychiatry.2024.1787",
+    "t": "Accelerated Intermittent Theta-Burst Stimulation and Treatment-Refractory Bipolar Depression: A Randomized Clinical Trial.",
+    "fa": "Sheline",
+    "year": 2024,
+    "j": "JAMA Psychiatry",
+    "cited_by": 3
+   },
+   {
+    "pmid": "37201381",
+    "doi": "10.1016/j.ajp.2023.103618",
+    "t": "Accelerated intermittent theta burst stimulation for major depressive disorder or bipolar depression: A systematic review and meta-analysis.",
+    "fa": "Cai",
+    "year": 2023,
+    "j": "Asian J Psychiatr",
+    "cited_by": 3
+   },
+   {
+    "pmid": "42501968",
+    "doi": "10.1016/j.brs.2026.103173",
+    "t": "Proximity to an SGC-DLPFC individualized functional target and electric-field modeling do not predict clinical outcomes of rTMS for treatment-resistant depression.",
+    "fa": "Gregory",
+    "year": 2026,
+    "j": "Brain Stimul",
+    "cited_by": 2
+   },
+   {
+    "pmid": "42340706",
+    "doi": "10.1001/jamapsychiatry.2026.1100",
+    "t": "Connectivity- vs Scalp-Based Targeting of Accelerated Transcranial Magnetic Stimulation for Depression: A Randomized Clinical Trial.",
+    "fa": "Taylor",
+    "year": 2026,
+    "j": "JAMA Psychiatry",
+    "cited_by": 2
+   },
+   {
+    "pmid": "41981337",
+    "doi": "10.1038/s41593-026-02248-6",
+    "t": "White matter pathways mediating dorsolateral prefrontal TMS therapy for depression.",
+    "fa": "Seguin",
+    "year": 2026,
+    "j": "Nat Neurosci",
+    "cited_by": 2
+   },
+   {
+    "pmid": "41540261",
+    "doi": "10.1038/s41593-025-02196-7",
+    "t": "Investigating the methodological foundation of lesion network mapping.",
+    "fa": "van den Heuvel",
+    "year": 2026,
+    "j": "Nat Neurosci",
+    "cited_by": 2
+   },
+   {
+    "pmid": "41176898",
+    "doi": "10.1016/j.jpsychires.2025.10.043",
+    "t": "Meta-regression insights for optimizing accelerated neuromodulation protocols in major depression.",
+    "fa": "Pettorruso",
+    "year": 2026,
+    "j": "J Psychiatr Res",
+    "cited_by": 2
+   },
+   {
+    "pmid": "40847007",
+    "doi": "10.1038/s41380-025-03153-3",
+    "t": "Predictive value of subgenual cingulate normative connectivity to TMS treatment site for antidepressant response in routine clinical practice: a prospective, multisite cohort study.",
+    "fa": "Khosravani",
+    "year": 2026,
+    "j": "Mol Psychiatry",
+    "cited_by": 2
+   },
+   {
+    "pmid": "40653187",
+    "doi": "10.1016/j.biopsych.2025.06.034",
+    "t": "Effects of Accelerated Intermittent Theta Burst Stimulation Targeting the Superior Frontal Gyrus on Cognitive Function in Patients With Schizophrenia: A Double-Blind, Randomized, Sham-Controlled Clinical Trial.",
+    "fa": "Peng",
+    "year": 2026,
+    "j": "Biol Psychiatry",
+    "cited_by": 2
+   },
+   {
+    "pmid": "40252882",
+    "doi": "10.1016/j.neubiorev.2025.106140",
+    "t": "Comparison between accelerated and standard or sham rTMS in the treatment of depression: A systematic review.",
+    "fa": "Lefaucheur",
+    "year": 2025,
+    "j": "Neurosci Biobehav Rev",
+    "cited_by": 2
+   },
+   {
+    "pmid": "39695496",
+    "doi": "10.1186/s12888-024-06346-2",
+    "t": "Antidepressant response time across intermittent theta burst stimulation regimens and efficacy indicators in adolescents depression: a secondary analysis from a randomized controlled trial.",
+    "fa": "Zhang",
+    "year": 2024,
+    "j": "BMC Psychiatry",
+    "cited_by": 2
+   },
+   {
+    "pmid": "39613040",
+    "doi": "10.1016/j.bbr.2024.115361",
+    "t": "Four weeks standard vs. one week accelerated intermittent Theta Burst Stimulation for the treatment of depression - A retrospective analysis.",
+    "fa": "Dragon",
+    "year": 2025,
+    "j": "Behav Brain Res",
+    "cited_by": 2
+   },
+   {
+    "pmid": "38844532",
+    "doi": "10.1038/s41380-024-02630-5",
+    "t": "Theta burst stimulation for depression: a systematic review and network and pairwise meta-analysis.",
+    "fa": "Kishi",
+    "year": 2024,
+    "j": "Mol Psychiatry",
+    "cited_by": 2
+   },
+   {
+    "pmid": "38199983",
+    "doi": "10.1038/s41398-023-02707-9",
+    "t": "Targeting suicidal ideation in major depressive disorder with MRI-navigated Stanford accelerated intelligent neuromodulation therapy.",
+    "fa": "Li",
+    "year": 2024,
+    "j": "Transl Psychiatry",
+    "cited_by": 2
+   },
+   {
+    "pmid": "37625365",
+    "doi": "10.1016/j.psychres.2023.115429",
+    "t": "Accelerated intermittent theta burst stimulation in major depressive disorder: A systematic review.",
+    "fa": "Neuteboom",
+    "year": 2023,
+    "j": "Psychiatry Res",
+    "cited_by": 2
+   },
+   {
+    "pmid": "36855880",
+    "doi": "10.1176/appi.ajp.20220306",
+    "t": "Functional Connectivity Mapping for rTMS Target Selection in Depression.",
+    "fa": "Elbau",
+    "year": 2023,
+    "j": "Am J Psychiatry",
+    "cited_by": 2
+   },
+   {
+    "pmid": "35026139",
+    "doi": "10.1016/s2215-0366(21)00395-3",
+    "t": "Global, regional, and national burden of 12 mental disorders in 204 countries and territories, 1990-2019: a systematic analysis for the Global Burden of Disease Study 2019.",
+    "fa": "GBD 2019 Mental Disorders Collaborators",
+    "year": 2022,
+    "j": "Lancet Psychiatry",
+    "cited_by": 2
+   }
+  ]
  },
  "may_have_missed": {
-  "made": "2026-10-01",
+  "made": "2027-01-01",
   "papers": []
  },
  "meetings": [
@@ -810,7 +964,7 @@ DESK.living({
   }
  ],
  "never_found": {
-  "made": "",
+  "made": "2027-01-01",
   "works": []
  },
  "journals_dropped": []

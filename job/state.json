@@ -32,7 +32,7 @@
     }
    }
   },
-  "through": "2026-12-31"
+  "through": "2027-01-01"
  },
  "preprints": {
   "biorxiv": {
@@ -47,24 +47,24 @@
    }
   },
   "europepmc": {
-   "last_ok": "2026-12-31",
-   "newest": "2026-12-30",
+   "last_ok": "2027-01-01",
+   "newest": "2026-12-31",
    "newest_by_server": {
     "F1000Res": "2026-12-24",
     "Preprints.org": "2026-12-29",
     "PsyArXiv": "2026-12-28",
-    "Research Square": "2026-12-30",
-    "bioRxiv": "2026-12-30",
-    "medRxiv": "2026-12-30"
+    "Research Square": "2026-12-31",
+    "bioRxiv": "2026-12-31",
+    "medRxiv": "2026-12-31"
    }
   },
-  "incomplete_since": null,
-  "last_ok": "2026-12-31",
+  "incomplete_since": "2027-01-01",
+  "last_ok": "2027-01-01",
   "psyarxiv": {
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "newest": "2026-12-24"
   },
-  "why": ""
+  "why": "bioRxiv and medRxiv: bioRxiv neuroscience: no full reply within 20 seconds (the connection to api.biorxiv.org broke (TimeoutError)); medRxiv neurology: the time allowed ran out after 0 rows; medRxiv genetic and genomic medicine: the time allowed ran out after 0 rows"
  },
  "pubmed": {
   "owed": {},
@@ -72,71 +72,79 @@
    "comp": {
     "counts": {
      "2026-12-30": 5.98,
-     "2026-12-31": 4.0
+     "2026-12-31": 4.0,
+     "2027-01-01": 4.44
     },
     "newest": "2026-12-31",
-    "through": "2026-12-31"
+    "through": "2027-01-01"
    },
    "ephys": {
     "counts": {
      "2026-12-30": 13.55,
-     "2026-12-31": 12.38
+     "2026-12-31": 12.38,
+     "2027-01-01": 12.56
     },
     "newest": "2026-12-31",
-    "through": "2026-12-31"
+    "through": "2027-01-01"
    },
    "focus": {
     "counts": {
      "2026-12-30": 9.88,
-     "2026-12-31": 7.69
+     "2026-12-31": 7.69,
+     "2027-01-01": 7.25
     },
     "newest": "2026-12-31",
-    "through": "2026-12-31"
+    "through": "2027-01-01"
    },
    "leading": {
     "counts": {
      "2026-12-30": 19.5,
-     "2026-12-31": 12.5
+     "2026-12-31": 12.5,
+     "2027-01-01": 9.56
     },
-    "newest": "2026-12-31",
-    "through": "2026-12-31"
+    "newest": "2027-01-01",
+    "through": "2027-01-01"
    },
    "molecular": {
     "counts": {
      "2026-12-30": 16.18,
-     "2026-12-31": 11.06
+     "2026-12-31": 11.06,
+     "2027-01-01": 11.25
     },
     "newest": "2026-12-31",
-    "through": "2026-12-31"
+    "through": "2027-01-01"
    },
    "neuromod": {
     "counts": {
      "2026-12-30": 16.89,
-     "2026-12-31": 16.06
+     "2026-12-31": 16.06,
+     "2027-01-01": 16.06
     },
     "newest": "2026-12-31",
-    "through": "2026-12-31"
+    "through": "2027-01-01"
    },
    "neurosurgery": {
     "counts": {
      "2026-12-30": 9.72,
-     "2026-12-31": 9.19
+     "2026-12-31": 9.19,
+     "2027-01-01": 9.06
     },
-    "newest": "2026-12-31",
-    "through": "2026-12-31"
+    "newest": "2027-01-01",
+    "through": "2027-01-01"
    },
    "task": {
     "counts": {
      "2026-12-30": 9.03,
-     "2026-12-31": 7.38
+     "2026-12-31": 7.38,
+     "2027-01-01": 7.56
     },
     "newest": "2026-12-31",
-    "through": "2026-12-31"
+    "through": "2027-01-01"
    }
   }
  },
  "refresh": {
-  "last_good": "2026-12-31"
+  "last_good": "2027-01-01"
  },
  "trials": {
   "count": 624,
@@ -503,7 +511,7 @@
     "2026-12-30"
    ]
   },
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "newest": "2026-12-29",
   "notices": [],
   "since": "2026-11-30",
@@ -512,12 +520,12 @@
  "upkeep": {
   "announced": [],
   "due": {
-   "builds_on": "2027-01-01",
+   "builds_on": "2027-02-01",
    "journals": "2025-01-01",
-   "missed": "2027-01-01",
+   "missed": "2027-04-01",
    "old_references": "2025-01-01",
    "retractions": "2027-01-06",
-   "yearly": "2027-01-01"
+   "yearly": "2028-01-01"
   },
   "issue": {
    "given": "2026-12-30T09:37:03Z",
@@ -543,25 +551,25 @@
    "yearly": false
   },
   "journals": {
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "done": [
     "Brain Stimulation",
     "Biological Psychiatry",
-    "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
-    "Molecular Psychiatry",
-    "Neuropsychopharmacology",
-    "Neurosurgery"
+    "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging"
    ],
    "dropped": {},
-   "month": "2026-12",
+   "month": "2027-01",
    "shares": {
     "Biological Psychiatry": [
-     0.88
+     0.88,
+     0.86
     ],
     "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging": [
+     0.88,
      0.88
     ],
     "Brain Stimulation": [
+     0.98,
      0.98
     ],
     "Molecular Psychiatry": [
@@ -578,20 +586,8 @@
   },
   "lists": {
    "asked": 12,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "queue": [
-    "10.1017/cjn.2026.10716",
-    "10.1016/j.josat.2026.210181",
-    "10.1016/j.neubiorev.2026.107152",
-    "10.1016/j.brs.2026.103288",
-    "10.1093/braincomms/fcag485",
-    "10.1016/j.brs.2026.103286",
-    "10.1016/j.brs.2026.103285",
-    "10.1016/j.biopsych.2026.12.008",
-    "10.3389/fpsyt.2026.1968733",
-    "10.30773/pi.2026.0134",
-    "10.21203/rs.3.rs-11736537/v1",
-    "10.1016/j.neuropharm.2026.111320",
     "10.1126/scitranslmed.aed4744",
     "10.1038/s41398-026-04480-x",
     "10.1016/j.psychres.2026.117679",
@@ -803,35 +799,39 @@
   },
   "pieces": {
    "builds_on": {
-    "day": "2026-12-30",
+    "day": "2027-01-01",
     "ok": true
    },
    "issue": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "ok": true
    },
    "journals": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "ok": true
    },
    "missed": {
-    "day": "2026-10-01",
+    "day": "2027-01-01",
     "ok": true
    },
    "old_references": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "ok": true
    },
    "questions": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "ok": true
    },
    "references": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "ok": true
    },
    "retractions": {
     "day": "2026-12-30",
+    "ok": true
+   },
+   "yearly": {
+    "day": "2027-01-01",
     "ok": true
    }
   },
@@ -844,6 +844,14 @@
    "papers": 2253,
    "why": ""
   },
-  "since": "2026-12-30"
+  "since": "2026-12-30",
+  "yearly": {
+   "lost": [],
+   "made": "2027-01-01",
+   "quiet": [],
+   "sent": "",
+   "unchecked": [],
+   "year": 2027
+  }
  }
 }
