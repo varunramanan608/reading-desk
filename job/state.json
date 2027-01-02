@@ -15,7 +15,7 @@
    "10.1186/s12888-026-08745-z": "2026-12-30",
    "10.1186/s12888-026-08812-5": "2026-12-30"
   },
-  "newest": "2026-12-31",
+  "newest": "2027-01-01",
   "references": {
    "waiting": {
     "10.1523/jneurosci.2088-25.2026": {
@@ -32,22 +32,22 @@
     }
    }
   },
-  "through": "2027-01-01"
+  "through": "2027-01-02"
  },
  "preprints": {
   "biorxiv": {
    "last_ok": "2026-12-31",
-   "newest": "2026-12-31",
+   "newest": "2027-01-01",
    "seen": {
     "biorxiv/neuroscience": "2026-12-31",
     "medrxiv/addiction_medicine": "2026-12-30",
     "medrxiv/genetic_and_genomic_medicine": "2026-12-31",
     "medrxiv/neurology": "2026-12-31",
-    "medrxiv/psychiatry_and_clinical_psychology": "2026-12-31"
+    "medrxiv/psychiatry_and_clinical_psychology": "2027-01-01"
    }
   },
   "europepmc": {
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "newest": "2026-12-31",
    "newest_by_server": {
     "F1000Res": "2026-12-24",
@@ -59,12 +59,12 @@
    }
   },
   "incomplete_since": "2027-01-01",
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "psyarxiv": {
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "newest": "2026-12-24"
   },
-  "why": "bioRxiv and medRxiv: bioRxiv neuroscience: no full reply within 20 seconds (the connection to api.biorxiv.org broke (TimeoutError)); medRxiv neurology: the time allowed ran out after 0 rows; medRxiv genetic and genomic medicine: the time allowed ran out after 0 rows"
+  "why": "bioRxiv and medRxiv: bioRxiv neuroscience: a row lacks its date, DOI or title"
  },
  "pubmed": {
   "owed": {},
@@ -73,78 +73,86 @@
     "counts": {
      "2026-12-30": 5.98,
      "2026-12-31": 4.0,
-     "2027-01-01": 4.44
+     "2027-01-01": 4.44,
+     "2027-01-02": 4.12
     },
-    "newest": "2026-12-31",
-    "through": "2027-01-01"
+    "newest": "2027-01-01",
+    "through": "2027-01-02"
    },
    "ephys": {
     "counts": {
      "2026-12-30": 13.55,
      "2026-12-31": 12.38,
-     "2027-01-01": 12.56
+     "2027-01-01": 12.56,
+     "2027-01-02": 12.06
     },
-    "newest": "2026-12-31",
-    "through": "2027-01-01"
+    "newest": "2027-01-01",
+    "through": "2027-01-02"
    },
    "focus": {
     "counts": {
      "2026-12-30": 9.88,
      "2026-12-31": 7.69,
-     "2027-01-01": 7.25
+     "2027-01-01": 7.25,
+     "2027-01-02": 6.81
     },
-    "newest": "2026-12-31",
-    "through": "2027-01-01"
+    "newest": "2027-01-01",
+    "through": "2027-01-02"
    },
    "leading": {
     "counts": {
      "2026-12-30": 19.5,
      "2026-12-31": 12.5,
-     "2027-01-01": 9.56
+     "2027-01-01": 9.56,
+     "2027-01-02": 8.94
     },
     "newest": "2027-01-01",
-    "through": "2027-01-01"
+    "through": "2027-01-02"
    },
    "molecular": {
     "counts": {
      "2026-12-30": 16.18,
      "2026-12-31": 11.06,
-     "2027-01-01": 11.25
+     "2027-01-01": 11.25,
+     "2027-01-02": 10.19
     },
-    "newest": "2026-12-31",
-    "through": "2027-01-01"
+    "newest": "2027-01-01",
+    "through": "2027-01-02"
    },
    "neuromod": {
     "counts": {
      "2026-12-30": 16.89,
      "2026-12-31": 16.06,
-     "2027-01-01": 16.06
+     "2027-01-01": 16.06,
+     "2027-01-02": 14.62
     },
-    "newest": "2026-12-31",
-    "through": "2027-01-01"
+    "newest": "2027-01-01",
+    "through": "2027-01-02"
    },
    "neurosurgery": {
     "counts": {
      "2026-12-30": 9.72,
      "2026-12-31": 9.19,
-     "2027-01-01": 9.06
+     "2027-01-01": 9.06,
+     "2027-01-02": 8.06
     },
     "newest": "2027-01-01",
-    "through": "2027-01-01"
+    "through": "2027-01-02"
    },
    "task": {
     "counts": {
      "2026-12-30": 9.03,
      "2026-12-31": 7.38,
-     "2027-01-01": 7.56
+     "2027-01-01": 7.56,
+     "2027-01-02": 6.88
     },
-    "newest": "2026-12-31",
-    "through": "2027-01-01"
+    "newest": "2027-01-01",
+    "through": "2027-01-02"
    }
   }
  },
  "refresh": {
-  "last_good": "2027-01-01"
+  "last_good": "2027-01-02"
  },
  "trials": {
   "count": 624,
@@ -511,7 +519,7 @@
     "2026-12-30"
    ]
   },
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "newest": "2026-12-29",
   "notices": [],
   "since": "2026-11-30",
@@ -551,11 +559,14 @@
    "yearly": false
   },
   "journals": {
-   "day": "2027-01-01",
+   "day": "2027-01-02",
    "done": [
     "Brain Stimulation",
     "Biological Psychiatry",
-    "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging"
+    "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
+    "Molecular Psychiatry",
+    "Neuropsychopharmacology",
+    "Neurosurgery"
    ],
    "dropped": {},
    "month": "2027-01",
@@ -573,12 +584,15 @@
      0.98
     ],
     "Molecular Psychiatry": [
+     1.0,
      1.0
     ],
     "Neuropsychopharmacology": [
+     1.0,
      1.0
     ],
     "Neurosurgery": [
+     0.97,
      0.97
     ]
    },
@@ -586,20 +600,8 @@
   },
   "lists": {
    "asked": 12,
-   "day": "2027-01-01",
+   "day": "2027-01-02",
    "queue": [
-    "10.1126/scitranslmed.aed4744",
-    "10.1038/s41398-026-04480-x",
-    "10.1016/j.psychres.2026.117679",
-    "10.1016/j.pnpbp.2026.112040",
-    "10.1088/1741-2552/aece39",
-    "10.1016/j.psychres.2026.117683",
-    "10.1016/j.jpsychires.2026.12.030",
-    "10.2147/ndt.s647520",
-    "10.21203/rs.3.rs-11064135/v1",
-    "10.1016/j.euroneuro.2026.113929",
-    "10.3389/fpsyt.2026.2017990",
-    "10.1038/s44220-026-00769-4",
     "10.1016/j.psychres.2026.117694",
     "10.1186/s12888-026-08646-1",
     "10.1111/pcn.70142",
@@ -722,6 +724,10 @@
      "2026-12-30",
      "2026-12-30"
     ],
+    "10.2147/ndt.s647520": [
+     "2026-12-13",
+     "2027-01-02"
+    ],
     "10.62641/aep.2312": [
      "2026-12-23",
      "2026-12-31"
@@ -803,11 +809,11 @@
     "ok": true
    },
    "issue": {
-    "day": "2027-01-01",
+    "day": "2027-01-02",
     "ok": true
    },
    "journals": {
-    "day": "2027-01-01",
+    "day": "2027-01-02",
     "ok": true
    },
    "missed": {
@@ -815,15 +821,15 @@
     "ok": true
    },
    "old_references": {
-    "day": "2027-01-01",
+    "day": "2027-01-02",
     "ok": true
    },
    "questions": {
-    "day": "2027-01-01",
+    "day": "2027-01-02",
     "ok": true
    },
    "references": {
-    "day": "2027-01-01",
+    "day": "2027-01-02",
     "ok": true
    },
    "retractions": {
